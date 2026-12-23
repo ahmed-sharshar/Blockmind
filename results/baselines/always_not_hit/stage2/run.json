@@ -1,0 +1,70 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "stage2",
+ "model": "baseline:always_not_hit",
+ "model_version": "always_not_hit",
+ "provider": "local",
+ "date_started": "2026-12-09T21:54:54.102797+00:00",
+ "temperature": null,
+ "sampling": "deterministic",
+ "thinking": false,
+ "reasoning_cap": 0,
+ "effort": null,
+ "answer_budgets": null,
+ "image_resolution": null,
+ "dataset_sha256": null,
+ "prompt_sha256": null,
+ "code_sha256": "f7d3b7d5c1f88497eae0616fe0f292feec66e487aa36316f0ff0b397e8f0a677",
+ "key_source": [
+  "final keys"
+ ],
+ "split": "test (majorities and lookup tables from the test key)",
+ "majority_values": {
+  "P_surface": {
+   "finish": "painted",
+   "reference_entry": "plaster_cement",
+   "reference_type": "plaster_gypsum",
+   "reflectance": "non_reflective",
+   "shelter": "overhead"
+  },
+  "P_opening": {
+   "blocking": "none",
+   "kind": "door",
+   "see_through": "clear",
+   "state": "open",
+   "width": "double_door"
+  },
+  "A_exposure": {
+   "cell": "not_hit"
+  },
+  "B_passage": {
+   "passes": [
+    "sunlight",
+    "visible_light"
+   ]
+  },
+  "V_reseen": {
+   "images": [
+    "none"
+   ]
+  },
+  "D_same_type": {
+   "answer": "different"
+  },
+  "C_heating": {
+   "answer": "about_the_same"
+  },
+  "M_recall": {
+   "reference_entry": "gypsum_board",
+   "reference_type": "plaster_gypsum",
+   "reflectance": "non_reflective"
+  },
+  "M_applyA": {
+   "cell": "not_hit"
+  },
+  "M_applyD": {
+   "answer": "different"
+  }
+ },
+ "note": "always_not_hit"
+}

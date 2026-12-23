@@ -1,0 +1,23 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "baseline:side_rule",
+ "model_version": "side_rule",
+ "provider": "local",
+ "date_started": "2026-12-09T21:54:54.131025+00:00",
+ "temperature": null,
+ "sampling": "deterministic",
+ "thinking": false,
+ "reasoning_cap": 0,
+ "effort": null,
+ "answer_budgets": null,
+ "image_resolution": null,
+ "dataset_sha256": null,
+ "prompt_sha256": null,
+ "code_sha256": "f7d3b7d5c1f88497eae0616fe0f292feec66e487aa36316f0ff0b397e8f0a677",
+ "key_source": [
+  "final keys"
+ ],
+ "split": "test (majorities and lookup tables from the test key)",
+ "note": "side_rule"
+}

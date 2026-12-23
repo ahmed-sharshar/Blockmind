@@ -1,0 +1,3243 @@
+{
+ "version": "final-20261209-ranges-v1",
+ "created": "2026-12-09",
+ "catalogue_sha256": "c0523e26c4faa1a7ea48ca34b4e8be2b15809e13b39e1f7c855fac996e0d327b",
+ "cutoffs": {
+  "vhc": [
+   0.72,
+   1.9
+  ]
+ },
+ "porosity_rule": "Porosity is the bulk substrate's: glazed ceramic tile = the body underneath, not the glaze; porcelain = non-porous; sealed or polished concrete = the concrete, not the sealer; varnished or lacquered wood = the wood; paint and other coatings are ignored.",
+ "entries": {
+  "aac_block_chinese": {
+   "vhc_range": [
+    0.331,
+    0.8
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Aerated concrete (oven-dried): 430-800 kg/m3 x 840 J/(kg K) = 0.361-0.672",
+    "CSTB: cellular concrete 1-3: 400-800 kg/m3 x 1000 J/(kg K) = 0.400-0.800",
+    "AAUREV: Autoclaved aerated concrete (Xella): 390 kg/m3 x 850 J/(kg K) = 0.332",
+    "AAUREV: Aerated concrete YTONG: 386 kg/m3 x 1000 J/(kg K) = 0.386",
+    "IESVE: Aerated Concrete Block: 750 kg/m3 x 1000 J/(kg K) = 0.750",
+    "IESVE: Aerated Concrete Slab: 500 kg/m3 x 840 J/(kg K) = 0.420",
+    "CAT: ISO 10456 aerated concrete / GB/T 11968 grade B05: 500 kg/m3 x 1000 J/(kg K) = 0.500 (catalogue citation, not re-verified)",
+    "AAC block grades span ~300-800 kg/m3 (GB/T 11968 B03-B08, catalogue note); the 600-800 grades are medium.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.44,
+    0.74
+   ],
+   "sr_sources": [
+    "RA79: Colored slump block, plain (light cementitious masonry): SR 0.44",
+    "RA79: Painted slump block / masonry, white shades: SR 0.65-0.74",
+    "CAT: fresh cream/white cementitious (attributed to Berdahl & Bretz 1997; that paper has no such row): SR 0.65 (catalogue citation, not re-verified)",
+    "No measured SR of bare AAC found; bounded by light cementitious masonry (RA79).",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Autoclaved aerated concrete: 65-80 % open porosity, capillary-absorbent; porous in every source. (catalogue legacy label: porous)"
+  },
+  "acoustic_ceiling_tile": {
+   "vhc_range": [
+    0.171,
+    0.386
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Acoustical tile: 340-370 kg/m3 x 600-800 J/(kg K) = 0.204-0.296",
+    "ASHRAE21-T1: Tile and lay-in panels, plain or acoustic: 290 kg/m3 x 590 J/(kg K) = 0.171",
+    "EPLUS-HOF05: F16 Acoustic tile: 368 kg/m3 x 590 J/(kg K) = 0.217",
+    "IESVE: Acoustical Tile - Mineral Fibreboard: 290 kg/m3 x 800 J/(kg K) = 0.232",
+    "BEPAC: Acoustic tile (DOE-2, D): 288 kg/m3 x 1340 J/(kg K) = 0.386",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.74,
+    0.86
+   ],
+   "sr_sources": [
+    "CAT: Armstrong light reflectance of white ACT 0.80-0.86 (visible LR used as SR proxy): SR 0.78-0.86 (catalogue citation, not re-verified)",
+    "BB97: white TiO2 coatings (analog for a white painted face): SR 0.74-0.85",
+    "Solar reflectance of ceiling tiles not found; visible light reflectance and white coatings used as proxies.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Mineral-fibre or glass-fibre board, >80 % open porosity. (catalogue legacy label: porous)"
+  },
+  "adobe": {
+   "vhc_range": [
+    0.974,
+    2.04
+   ],
+   "vhc_sources": [
+    "CAT: Parra-Saldivar & Batty 2006: rho ~1700, cp 880-1200: 1700 kg/m3 x 880-1200 J/(kg K) = 1.496-2.040 (catalogue citation, not re-verified)",
+    "CAT: Meza et al. 2021: 1570 kg/m3 x 1209 J/(kg K) = 1.898 (catalogue citation, not re-verified)",
+    "BEPAC: Brick, mud (India, I, at 50 C): 1731 kg/m3 x 880 J/(kg K) = 1.523",
+    "AAU: Clay for unfired bricks (measured): 1788 kg/m3 x 545 J/(kg K) = 0.974",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.18,
+    0.45
+   ],
+   "sr_sources": [
+    "not used (includes dark wet soils): OKE87: soils (dark wet 0.05 to light dry 0.40): SR 0.05-0.40",
+    "OKE87: desert: SR 0.20-0.45",
+    "RA79: Burnt adobe block walls 0.34-0.36; desert soil 0.29: SR 0.29-0.36",
+    "CAT: regional adobe 0.18-0.32 (catalogue region notes): SR 0.18-0.32 (catalogue citation, not re-verified)",
+    "Dry earth: the catalogue's regional values for the dark end, Oke's desert surfaces for the light end.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Unfired earth, 28-38 % open porosity. (catalogue legacy label: porous)"
+  },
+  "aluminum": {
+   "vhc_range": [
+    2.125,
+    2.509
+   ],
+   "vhc_sources": [
+    "ISO12524: Aluminum: 2800 kg/m3 x 880 J/(kg K) = 2.464",
+    "ASHRAE21-33: Aluminum (alloy 1100): 2740 kg/m3 x 896 J/(kg K) = 2.455",
+    "ANNEX14: Aluminum: 2700 kg/m3 x 880 J/(kg K) = 2.376",
+    "IESVE: Aluminium: 2800 kg/m3 x 896 J/(kg K) = 2.509",
+    "BEPAC: Aluminium (ESP, NBN, SPPS): 2700 kg/m3 x 880 J/(kg K) = 2.376",
+    "INC: Aluminium 6061: 2700 kg/m3 x 896 J/(kg K) = 2.419",
+    "AAU: Aluminum (25 C): 2761 kg/m3 x 770 J/(kg K) = 2.126",
+    "not used (cp 580 is inconsistent with every other Al-alloy value (770-905)): BEPAC: Duraluminium (SPPS): 2800 kg/m3 x 580 J/(kg K) = 1.624",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.35,
+    0.9
+   ],
+   "sr_sources": [
+    "BEPAC: Aluminium (polished): absorptance 0.1-0.4 -> SR 0.60-0.90",
+    "BEPAC: Aluminium (dull, rough polish): absorptance 0.4-0.65 -> SR 0.35-0.60",
+    "ETB: Aluminum, polished 0.30; anodized 0.15: absorptance 0.15-0.3 -> SR 0.70-0.85",
+    "CAT: Berdahl & Bretz 1997 'bare aluminum 0.60-0.65' (not in that paper): SR 0.55-0.65 (catalogue citation, not re-verified)",
+    "Bare aluminium, dull to polished. Painted or powder-coated frames take the coating's SR.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Dense metal. (catalogue legacy label: non-porous)"
+  },
+  "aluminum_composite_panel": {
+   "vhc_range": [
+    1.918,
+    2.509
+   ],
+   "vhc_sources": [
+    "ISO12524: Aluminum: 2800 kg/m3 x 880 J/(kg K) = 2.464",
+    "ASHRAE21-33: Aluminum (alloy 1100): 2740 kg/m3 x 896 J/(kg K) = 2.455",
+    "ANNEX14: Aluminum: 2700 kg/m3 x 880 J/(kg K) = 2.376",
+    "IESVE: Aluminium: 2800 kg/m3 x 896 J/(kg K) = 2.509",
+    "BEPAC: Aluminium (ESP, NBN, SPPS): 2700 kg/m3 x 880 J/(kg K) = 2.376",
+    "INC: Aluminium 6061: 2700 kg/m3 x 896 J/(kg K) = 2.419",
+    "AAU: Aluminum (25 C): 2761 kg/m3 x 770 J/(kg K) = 2.126",
+    "not used (cp 580 is inconsistent with every other Al-alloy value (770-905)): BEPAC: Duraluminium (SPPS): 2800 kg/m3 x 580 J/(kg K) = 1.624",
+    "ISO12524: Polyethylene (low density) core: 920 kg/m3 x 2200 J/(kg K) = 2.024",
+    "INC: Polyethylene, HD (at ~300K) core: 959 kg/m3 x 2000 J/(kg K) = 1.918",
+    "CAT: volume-weighted 4 mm panel (0.3 Al + 3.4 PE + 0.3 Al): 2.200 MJ/(m3 K) (catalogue citation, not re-verified)",
+    "Both the aluminium skins and the polyethylene core are above 1.90; fire-retardant mineral-filled cores were not sourced. The catalogue's 'classified LOW because 4 mm' remark is areal reasoning; its stored class is high.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.08,
+    0.82
+   ],
+   "sr_sources": [
+    "CAT: CRRC metal-wall panels: white PVDF 0.70-0.82 ... dark anodized 0.08-0.15: SR 0.08-0.82 (catalogue citation, not re-verified)",
+    "not used (roofing products, kept as context only): EPA08: ENERGY STAR steep-slope metal products, initial SR: SR 0.20-0.90",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Aluminium skins and a non-cellular polymer core. (catalogue legacy label: non-porous)"
+  },
+  "asphalt_bitumen": {
+   "vhc_range": [
+    1.682,
+    1.947
+   ],
+   "vhc_sources": [
+    "ASHRAE21-33: Asphalt: 2110 kg/m3 x 920 J/(kg K) = 1.941",
+    "OKE87: asphalt (2110 kg/m3), heat capacity: 1.940 MJ/(m3 K)",
+    "IESVE: Asphalt: 1700 kg/m3 x 1000 J/(kg K) = 1.700",
+    "IESVE: Asphalt Mastic Roofing: 2325 kg/m3 x 837 J/(kg K) = 1.946",
+    "BEPAC: Poured asphalt (NBN, T): 2100 kg/m3 x 920 J/(kg K) = 1.932",
+    "CAT: ASHRAE 'Asphalt (bitumen with inert fill)' 1602 kg/m3 x cp ~1050: 1602 kg/m3 x 1050 J/(kg K) = 1.682 (catalogue citation, not re-verified)",
+    "not used (cp 1700 is far above every other asphalt value): BEPAC: Asphalt (ESP, E): 2300 kg/m3 x 1700 J/(kg K) = 3.910",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.05,
+    0.2
+   ],
+   "sr_sources": [
+    "EPA08: new asphalt ~0.05 rising to 0.15-0.20 with age: SR 0.05-0.20",
+    "OKE87: asphalt: SR 0.05-0.20",
+    "BEPAC: Asphalt (new) 0.91-0.93; weathered 0.82-0.89: absorptance 0.82-0.93 -> SR 0.07-0.18",
+    "RA79: Weathered asphalt driveway: SR 0.19",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Dense-graded mixes (3-8 % air voids) are near-impermeable; porous asphalt (18-22 %) is porous. (catalogue legacy label: semi-porous)"
+  },
+  "bamboo_finish": {
+   "vhc_range": [
+    1.19,
+    1.98
+   ],
+   "vhc_sources": [
+    "CAT: Shah et al. 2016: laminated bamboo rho 700-1100, cp 1700-1800: 700-1100 kg/m3 x 1700-1800 J/(kg K) = 1.190-1.980 (catalogue citation, not re-verified)",
+    "Only the catalogue's source; strand-woven flooring at the dense end reaches the high band.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.25,
+    0.42
+   ],
+   "sr_sources": [
+    "CAT: light-tan bamboo finish 0.42; carbonised ~0.25: SR 0.25-0.42 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Factory lacquer ignored (rule). Compressed bamboo: catalogue 4-8 % cell-wall porosity; lignocellulosic like wood, which the catalogue keys porous. (catalogue legacy label: semi-porous)"
+  },
+  "bamboo_structural": {
+   "vhc_range": [
+    1.02,
+    1.62
+   ],
+   "vhc_sources": [
+    "CAT: Shah et al. 2016: Guadua rho 600-900, cp 1700-1800: 600-900 kg/m3 x 1700-1800 J/(kg K) = 1.020-1.620 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.35,
+    0.45
+   ],
+   "sr_sources": [
+    "CAT: natural bamboo 0.35-0.45: SR 0.35-0.45 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Culm wall 8-12 % porosity (catalogue); wood-like hygroscopic material. (catalogue legacy label: semi-porous)"
+  },
+  "brick_clay_facing": {
+   "vhc_range": [
+    1.28,
+    1.92
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Brick, fired clay (1600-2400 rows; cp 0.80): 1600-2400 kg/m3 x 800 J/(kg K) = 1.280-1.920",
+    "not used (lightweight / hollow-unit densities, not a solid facing or load-bearing brick): ASHRAE21-T1: Brick, fired clay 1120-1440 rows: 1120-1440 kg/m3 x 800 J/(kg K) = 0.896-1.152",
+    "EPLUS-HOF05: M01 100mm brick / Brick fired clay 1920-2080: 1920-2080 kg/m3 x 790 J/(kg K) = 1.517-1.643",
+    "ASHRAE21-33: Brick, building: 1970 kg/m3 x 800 J/(kg K) = 1.576",
+    "ANNEX14: heavy brick: 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "IESVE: Brickwork (Outer Leaf): 1700 kg/m3 x 800 J/(kg K) = 1.360",
+    "IESVE: Face Brick - BK04 (DOE-2): 2083 kg/m3 x 921 J/(kg K) = 1.918",
+    "BEPAC: Brick, outer leaf (ESP, E): 2000 kg/m3 x 650 J/(kg K) = 1.300",
+    "BEPAC: Brickwork, outer leaf (Netherlands, S): 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "BEPAC: Brick (ASHRAE, A): 1920 kg/m3 x 796 J/(kg K) = 1.528",
+    "OKE87: brick (1830 kg/m3), heat capacity: 1.370 MJ/(m3 K)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.2,
+    0.51
+   ],
+   "sr_sources": [
+    "RA79: brick walls (brown scratch 0.28 ... buff plain 0.51): SR 0.28-0.51",
+    "OKE87: brick walls: SR 0.20-0.40",
+    "ETB: Brick, common light red 0.55; common red 0.68; wire cut red 0.52: absorptance 0.52-0.68 -> SR 0.32-0.48",
+    "CAT: red clay brick 0.25-0.35: SR 0.25-0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": true,
+   "porosity_note": "Fired clay facing brick absorbs 4.5-17 % by mass (ASTM C216 per catalogue); dense wire-cut units are semi-porous, common bricks porous. (catalogue legacy label: porous)"
+  },
+  "brick_exterior_masonry": {
+   "vhc_range": [
+    1.28,
+    1.92
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Brick, fired clay (1600-2400 rows; cp 0.80): 1600-2400 kg/m3 x 800 J/(kg K) = 1.280-1.920",
+    "not used (lightweight / hollow-unit densities, not a solid facing or load-bearing brick): ASHRAE21-T1: Brick, fired clay 1120-1440 rows: 1120-1440 kg/m3 x 800 J/(kg K) = 0.896-1.152",
+    "EPLUS-HOF05: M01 100mm brick / Brick fired clay 1920-2080: 1920-2080 kg/m3 x 790 J/(kg K) = 1.517-1.643",
+    "ASHRAE21-33: Brick, building: 1970 kg/m3 x 800 J/(kg K) = 1.576",
+    "ANNEX14: heavy brick: 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "IESVE: Brickwork (Outer Leaf): 1700 kg/m3 x 800 J/(kg K) = 1.360",
+    "IESVE: Face Brick - BK04 (DOE-2): 2083 kg/m3 x 921 J/(kg K) = 1.918",
+    "BEPAC: Brick, outer leaf (ESP, E): 2000 kg/m3 x 650 J/(kg K) = 1.300",
+    "BEPAC: Brickwork, outer leaf (Netherlands, S): 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "BEPAC: Brick (ASHRAE, A): 1920 kg/m3 x 796 J/(kg K) = 1.528",
+    "OKE87: brick (1830 kg/m3), heat capacity: 1.370 MJ/(m3 K)",
+    "Hollow clay block (catalogue region note, ~0.81) is a different product and is not included.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.11,
+    0.4
+   ],
+   "sr_sources": [
+    "OKE87: brick walls: SR 0.20-0.40",
+    "BEPAC: Brick (dark): absorptance 0.63-0.89 -> SR 0.11-0.37",
+    "RA79: brown brick walls: SR 0.28-0.36",
+    "CAT: red/brown load-bearing brick 0.22-0.32: SR 0.22-0.32 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Catalogue: 0.12-0.18 m3/m3 open porosity; other sources key solid brick porous. (catalogue legacy label: semi-porous)"
+  },
+  "brick_sand_lime_calcium_silicate": {
+   "vhc_range": [
+    1.44,
+    2.2
+   ],
+   "vhc_sources": [
+    "BEPAC: Calcium silicate brick (Netherlands, S): 2000 kg/m3 x 840 J/(kg K) = 1.680",
+    "CAT: ISO 10456 / EN 771-2 calcium silicate brick rho 1600-2200, cp 900-1000: 1600-2200 kg/m3 x 900-1000 J/(kg K) = 1.440-2.200 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.44,
+    0.74
+   ],
+   "sr_sources": [
+    "RA79: light cementitious masonry: plain slump block 0.44; white-painted masonry 0.65-0.74: SR 0.44-0.74",
+    "CAT: white/cream masonry 0.55-0.68 (attributed to Berdahl & Bretz 1997; not in that paper): SR 0.55-0.68 (catalogue citation, not re-verified)",
+    "No measured SR of bare calcium-silicate brick found; light-masonry analogs.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "CHANGED from non-porous: the catalogue's own notes give 8-14 % water absorption by mass (volumetric ~15-22 %), so the unit is not impermeable; the 'dense class convention' it used is not the review's liquid-absorption definition. Porous is also credible. (catalogue legacy label: non-porous)"
+  },
+  "carpet": {
+   "vhc_range": [
+    0.252,
+    0.4
+   ],
+   "vhc_sources": [
+    "ISO12524: Carpet or textile flooring (as listed by Johra): 260 kg/m3 x 1300 J/(kg K) = 0.338",
+    "EPLUS-HOF05: F17 Carpet: 288 kg/m3 x 1380 J/(kg K) = 0.397",
+    "IESVE: Wilton Carpet: 186 kg/m3 x 1360 J/(kg K) = 0.253",
+    "BEPAC: Carpet, synthetic (ESP, E): 160 kg/m3 x 2500 J/(kg K) = 0.400",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.02,
+    0.44
+   ],
+   "sr_sources": [
+    "BEPAC: Cloth, cotton, black / deep blue / red; wool black; felt black: absorptance 0.562-0.98 -> SR 0.02-0.44",
+    "CAT: IES Lighting Handbook medium-gray carpet luminous reflectance ~0.20 (proxy): SR 0.15-0.22 (catalogue citation, not re-verified)",
+    "Colour-dependent; textile absorptances (BEPAC/CIBSE) cover black to red cloth.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Fibrous pile, 80-95 % voids. (catalogue legacy label: porous)"
+  },
+  "ceramic_tile_glazed": {
+   "vhc_range": [
+    1.428,
+    1.7
+   ],
+   "vhc_sources": [
+    "BEPAC: Ceramic tiles, dry (CSTC, T): 2000 kg/m3 x 850 J/(kg K) = 1.700",
+    "BEPAC: Floor tiles, dry (SPPS, T): 1700 kg/m3 x 850 J/(kg K) = 1.445",
+    "BEPAC: Floor bricks, ceramic tiles (Netherlands, S): 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "BEPAC: Terracotta tiles (NBN, T): 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "BEPAC: Clay tile paver (DOE-2, D): 1920 kg/m3 x 837 J/(kg K) = 1.607",
+    "not used (porcelain row; porcelain has its own entry): ISO12524: Porcelain ceramic: 2300 kg/m3 x 840 J/(kg K) = 1.932",
+    "CAT: Garcia et al. 2011 ceramic body: 2000 kg/m3 x 840 J/(kg K) = 1.680 (catalogue citation, not re-verified)",
+    "Body only (rule). Denser BIb stoneware (near porcelain) was not sourced; porcelain has its own entry.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.25,
+    0.82
+   ],
+   "sr_sources": [
+    "ETB: White Dutch tile 0.18; brick, glazed 0.35: absorptance 0.18-0.35 -> SR 0.65-0.82",
+    "BEPAC: Tile (light): absorptance 0.3-0.5 -> SR 0.50-0.70",
+    "CAT: LBNL Cool Colors white glazed ceramic 0.75-0.80: SR 0.70-0.80 (catalogue citation, not re-verified)",
+    "CAT: coloured glazes: cobalt ~0.25, green ~0.35 (catalogue, glazed roof tile): SR 0.25-0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Rule: the body, not the glaze. Non-porcelain bodies span ISO 13006 BIb-BIII (0.5->10 % absorption): semi-porous for floor-grade BIIa/BIIb, porous for BIII wall tile. (catalogue legacy label: semi-porous)"
+  },
+  "ceramic_tile_porcelain": {
+   "vhc_range": [
+    1.932,
+    2.058
+   ],
+   "vhc_sources": [
+    "ISO12524: Porcelain ceramic: 2300 kg/m3 x 840 J/(kg K) = 1.932",
+    "CAT: EPD S-P-06762 rho 2380-2450 x Garcia et al. 2011 cp 840: 2380-2450 kg/m3 x 840 J/(kg K) = 1.999-2.058 (catalogue citation, not re-verified)",
+    "ASHRAE21-33 'Porcelain' (cp 750, source unknown; density printed 260 kg/m3, evidently a misprint) not used.",
+    "All sourced values sit just above 1.90 (1.93-2.06); the catalogue marks the class contested.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.25,
+    0.7
+   ],
+   "sr_sources": [
+    "ETB: Porcelain: absorptance 0.5 -> SR 0.50",
+    "BEPAC: Tile (light): absorptance 0.3-0.5 -> SR 0.50-0.70",
+    "CAT: Daltile cool-roof porcelain paver ~0.55: SR 0.50-0.55 (catalogue citation, not re-verified)",
+    "CAT: coloured glazes: cobalt ~0.25 (catalogue, glazed roof tile): SR 0.25 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "ANSI A137.1 / ISO 13006: <=0.5 % absorption (rule: porcelain = non-porous). (catalogue legacy label: non-porous)"
+  },
+  "ceramic_tile_unglazed": {
+   "vhc_range": [
+    1.428,
+    1.7
+   ],
+   "vhc_sources": [
+    "BEPAC: Ceramic tiles, dry (CSTC, T): 2000 kg/m3 x 850 J/(kg K) = 1.700",
+    "BEPAC: Floor tiles, dry (SPPS, T): 1700 kg/m3 x 850 J/(kg K) = 1.445",
+    "BEPAC: Floor bricks, ceramic tiles (Netherlands, S): 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "BEPAC: Terracotta tiles (NBN, T): 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "BEPAC: Clay tile paver (DOE-2, D): 1920 kg/m3 x 837 J/(kg K) = 1.607",
+    "not used (porcelain row; porcelain has its own entry): ISO12524: Porcelain ceramic: 2300 kg/m3 x 840 J/(kg K) = 1.932",
+    "IESVE: Clay Tile: 1900 kg/m3 x 800 J/(kg K) = 1.520",
+    "ANNEX14: terra cotta: 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "CAT: Garcia et al. 2011: 2000 kg/m3 x 840 J/(kg K) = 1.680 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.26,
+    0.4
+   ],
+   "sr_sources": [
+    "BB97: red clay tile: SR 0.33",
+    "RA79: Red clay mission tile: SR 0.26",
+    "BEPAC: Clay tiles (red/brown): absorptance 0.6-0.69 -> SR 0.31-0.40",
+    "ETB: Tile, clay red: absorptance 0.64 -> SR 0.36",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Quarry tile 3-7 % absorption (semi-porous); terracotta / saltillo >10 % (porous). (catalogue legacy label: semi-porous)"
+  },
+  "charred_wood_shou_sugi_ban": {
+   "vhc_range": [
+    0.56,
+    1.122
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Western red cedar 350; Eastern white pine 400 (softwood substrates): 350-400 kg/m3 x 1600-1700 J/(kg K) = 0.560-0.680 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "ASHRAE21-T1: Douglas fir/larch 535-580; Southern pine 570-660: 535-660 kg/m3 x 1600-1700 J/(kg K) = 0.856-1.122 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "CAT: substrate Cryptomeria (sugi) rho 380-400 x cp 1630: 380-400 kg/m3 x 1630 J/(kg K) = 0.619-0.652 (catalogue citation, not re-verified)",
+    "not used (the char is a 2-10 mm surface layer; the bulk substrate is the wood): CAT: char layer only (Friquin 2010): rho 200-400 x cp ~1000: 300 kg/m3 x 1000 J/(kg K) = 0.300 (catalogue citation, not re-verified)",
+    "FLAG: catalogue value 0.30 is the char layer, not the bulk substrate (softwood). Range = the substrate woods named by the catalogue (sugi, pine, larch, cedar).",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.04,
+    0.16
+   ],
+   "sr_sources": [
+    "CAT: near-black carbon surface 0.04-0.12 (attributed to Berdahl & Bretz 1997; not in that paper): SR 0.04-0.12 (catalogue citation, not re-verified)",
+    "not used (paint analog only): OKE87: black paint (analog for a carbon-black surface): SR 0.02-0.15",
+    "ETB: Graphite: absorptance 0.84 -> SR 0.16",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "CHANGED from semi-porous: the catalogue's class described the char skin; the rule takes the bulk substrate, a softwood, which the catalogue keys porous. (catalogue legacy label: semi-porous)"
+  },
+  "chinese_glazed_roof_tile": {
+   "vhc_range": [
+    1.428,
+    1.77
+   ],
+   "vhc_sources": [
+    "IESVE: Clay Tile: 1900 kg/m3 x 800 J/(kg K) = 1.520",
+    "BEPAC: Roof tile / Tiles, hanging (CIBSE, C): 1900 kg/m3 x 800 J/(kg K) = 1.520",
+    "BEPAC: Tiles, clay (ESP, E): 1900 kg/m3 x 837 J/(kg K) = 1.590",
+    "BEPAC: Well burnt clay tiles (Netherlands, S): 2000 kg/m3 x 840 J/(kg K) = 1.680",
+    "BEPAC: Roof tiles, dry, rho 1800-2000 (SPPS, T): 1800-2000 kg/m3 x 850 J/(kg K) = 1.530-1.700",
+    "not used (moist condition): BEPAC: Roof tiles, moist (SPPS, T): 1900 kg/m3 x 1010 J/(kg K) = 1.919",
+    "ANNEX14: terra cotta: 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "OKE87: tile (1920 kg/m3), heat capacity: 1.770 MJ/(m3 K)",
+    "not used (cp 1.26 is ASHRAE's 13 mm slate-shingle row; not a fired-clay value (the catalogue rejects it too)): EPLUS-HOF05: F14 Slate or tile: 1920 kg/m3 x 1260 J/(kg K) = 2.419",
+    "CAT: GB/T 21149-2017 rho 1900-2100 x cp 840: 1900-2100 kg/m3 x 840 J/(kg K) = 1.596-1.764 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.25,
+    0.62
+   ],
+   "sr_sources": [
+    "CAT: CRRC glazed clay tile aged 0.35-0.62; yellow ~0.60, green ~0.35, cobalt ~0.25: SR 0.25-0.62 (catalogue citation, not re-verified)",
+    "not used (cool-pigment products, context only): EPA08: cool-coloured tiles (initial): SR 0.25-0.70",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Rule: the body. Fired body 6-12 % absorption (catalogue): semi-porous to porous. (catalogue legacy label: semi-porous)"
+  },
+  "chinese_gray_brick_qingzhuan": {
+   "vhc_range": [
+    1.36,
+    1.53
+   ],
+   "vhc_sources": [
+    "CAT: Wang et al. 2017 qingzhuan rho 1700 x cp 900 (alt. ASHRAE cp 800): 1700 kg/m3 x 800-900 J/(kg K) = 1.360-1.530 (catalogue citation, not re-verified)",
+    "OKE87: brick (1830 kg/m3), heat capacity: 1.370 MJ/(m3 K)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.2,
+    0.4
+   ],
+   "sr_sources": [
+    "OKE87: brick walls: SR 0.20-0.40",
+    "not used (includes blue-black engineering bricks): BEPAC: Brick (dark): absorptance 0.63-0.89 -> SR 0.11-0.37",
+    "CAT: medium-gray mineral surface 0.30-0.40: SR 0.30-0.40 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "GB 5101: 8-15 % absorption by mass; fired common brick. (catalogue legacy label: porous)"
+  },
+  "clay_brick_tropical": {
+   "vhc_range": [
+    1.092,
+    1.602
+   ],
+   "vhc_sources": [
+    "CAT: Hall & Hamilton 2015: rho 1500-1800 x ASHRAE cp 800: 1500-1800 kg/m3 x 800 J/(kg K) = 1.200-1.440 (catalogue citation, not re-verified)",
+    "EPLUS-HOF05: Brick - fired clay 1440-1760 kg/m3: 1440-1760 kg/m3 x 790 J/(kg K) = 1.138-1.390",
+    "BEPAC: Brick, burned (Netherlands, S): 1300-1700 kg/m3 x 840 J/(kg K) = 1.092-1.428",
+    "BEPAC: Brick, burnt (India, I, at 50 C): 1820 kg/m3 x 880 J/(kg K) = 1.602",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.2,
+    0.45
+   ],
+   "sr_sources": [
+    "OKE87: brick walls: SR 0.20-0.40",
+    "RA79: light red scratch brick 0.38; orange ruffled brick 0.41: SR 0.38-0.41",
+    "ETB: Brick, common light red 0.55; common red 0.68: absorptance 0.55-0.68 -> SR 0.32-0.45",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "IS 1077: up to 20 % absorption by mass; low-fired brick. (catalogue legacy label: porous)"
+  },
+  "clay_roof_tile": {
+   "vhc_range": [
+    1.428,
+    1.77
+   ],
+   "vhc_sources": [
+    "IESVE: Clay Tile: 1900 kg/m3 x 800 J/(kg K) = 1.520",
+    "BEPAC: Roof tile / Tiles, hanging (CIBSE, C): 1900 kg/m3 x 800 J/(kg K) = 1.520",
+    "BEPAC: Tiles, clay (ESP, E): 1900 kg/m3 x 837 J/(kg K) = 1.590",
+    "BEPAC: Well burnt clay tiles (Netherlands, S): 2000 kg/m3 x 840 J/(kg K) = 1.680",
+    "BEPAC: Roof tiles, dry, rho 1800-2000 (SPPS, T): 1800-2000 kg/m3 x 850 J/(kg K) = 1.530-1.700",
+    "not used (moist condition): BEPAC: Roof tiles, moist (SPPS, T): 1900 kg/m3 x 1010 J/(kg K) = 1.919",
+    "ANNEX14: terra cotta: 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "OKE87: tile (1920 kg/m3), heat capacity: 1.770 MJ/(m3 K)",
+    "not used (cp 1.26 is ASHRAE's 13 mm slate-shingle row; not a fired-clay value (the catalogue rejects it too)): EPLUS-HOF05: F14 Slate or tile: 1920 kg/m3 x 1260 J/(kg K) = 2.419",
+    "CAT: ASHRAE 'Brick, fired clay' analog: 1920 kg/m3 x 800 J/(kg K) = 1.536 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.1,
+    0.4
+   ],
+   "sr_sources": [
+    "BB97: red clay tile: SR 0.33",
+    "RA79: Red clay mission tile: SR 0.26",
+    "EPA08: traditional clay or concrete tiles: SR 0.10-0.30",
+    "BEPAC: Clay tiles (red/brown) 0.60-0.69; (purple, dark) 0.81-0.82: absorptance 0.6-0.82 -> SR 0.18-0.40",
+    "ETB: Tile, clay red: absorptance 0.64 -> SR 0.36",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": true,
+   "porosity_note": "ASTM C1167 grades: 6-20 % absorption by mass, semi-porous to porous. (catalogue legacy label: porous)"
+  },
+  "cob": {
+   "vhc_range": [
+    1.283,
+    1.5
+   ],
+   "vhc_sources": [
+    "CAT: Goodhew & Griffiths 2005: rho ~1500 x cp ~1000: 1500 kg/m3 x 1000 J/(kg K) = 1.500 (catalogue citation, not re-verified)",
+    "BEPAC: Earth, common (ESP, E): 1460 kg/m3 x 879 J/(kg K) = 1.283",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.2,
+    0.45
+   ],
+   "sr_sources": [
+    "not used (includes dark wet soils): OKE87: soils: SR 0.05-0.40",
+    "OKE87: desert: SR 0.20-0.45",
+    "CAT: earth wall 0.28 (lime-washed cob ~0.60 is the coating): SR 0.28 (catalogue citation, not re-verified)",
+    "RA79: Desert soil, natural: SR 0.29",
+    "Bare earth only; a lime-wash coat (~0.60) is excluded (coating).",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Open porosity 30-42 % (catalogue). (catalogue legacy label: porous)"
+  },
+  "compressed_earth_block": {
+   "vhc_range": [
+    1.449,
+    1.975
+   ],
+   "vhc_sources": [
+    "CAT: Ben Mansour et al. 2016 rho 1610-2194 x cp 900: 1610-2194 kg/m3 x 900 J/(kg K) = 1.449-1.975 (catalogue citation, not re-verified)",
+    "CAT: Turco et al. 2024 average rho ~1800 x cp 900: 1800 kg/m3 x 900 J/(kg K) = 1.620 (catalogue citation, not re-verified)",
+    "Only the catalogue's sources; the densest pressed blocks reach the high band.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.25,
+    0.4
+   ],
+   "sr_sources": [
+    "CAT: EPA stabilised earth 0.25-0.38: SR 0.25-0.38 (catalogue citation, not re-verified)",
+    "OKE87: soils (light dry): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Mean open porosity ~24 % (catalogue). (catalogue legacy label: porous)"
+  },
+  "concrete_cast_in_place": {
+   "vhc_range": [
+    1.664,
+    2.4
+   ],
+   "vhc_sources": [
+    "ISO12524: medium density concrete 1-3: 1800-2200 kg/m3 x 1000 J/(kg K) = 1.800-2.200",
+    "ISO12524: high density concrete / reinforced concrete (1-2 %): 2300-2400 kg/m3 x 1000 J/(kg K) = 2.300-2.400",
+    "ASHRAE21-T1: Sand and gravel or stone aggregate concretes: 2080-2400 kg/m3 x 800-1000 J/(kg K) = 1.664-2.400",
+    "EPLUS-HOF05: Concrete: sand and gravel or stone aggregate: 2080-2400 kg/m3 x 900 J/(kg K) = 1.872-2.160",
+    "ANNEX14: heavy concrete / heavy reinforced concrete: 2200-2400 kg/m3 x 840 J/(kg K) = 1.848-2.016",
+    "IESVE: Cast Concrete (Dense): 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "IESVE: Cast Concrete: 2000 kg/m3 x 1000 J/(kg K) = 2.000",
+    "EC2: Standard Eurocode 2 concrete: 2200 kg/m3 x 900 J/(kg K) = 1.980",
+    "OKE87: concrete (2400 kg/m3), heat capacity: 2.110 MJ/(m3 K)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.1,
+    0.4
+   ],
+   "sr_sources": [
+    "OKE87: concrete walls: SR 0.10-0.35",
+    "RA79: Concrete slab, grey, smooth: SR 0.36",
+    "LBL31721: Threlkeld: new concrete 0.33, old concrete 0.22 (LBL-31721 text, Fig. 10): SR 0.22-0.33",
+    "BEPAC: Concrete and plain concrete tile: absorptance 0.65-0.8 -> SR 0.20-0.35",
+    "ETB: Concrete: absorptance 0.6 -> SR 0.40",
+    "CAT: Levinson & Akbari 2001 LBNL-48334: new OPC 0.35-0.40, weathered grey 0.25: SR 0.25-0.40 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Normal-weight concrete is capillary-active (catalogue: ~10-18 % open porosity); the catalogue keys it semi-porous, the review calls it porous, so two classes are credible. (catalogue legacy label: semi-porous)"
+  },
+  "concrete_pavement": {
+   "vhc_range": [
+    1.664,
+    2.4
+   ],
+   "vhc_sources": [
+    "ISO12524: medium density concrete 1-3: 1800-2200 kg/m3 x 1000 J/(kg K) = 1.800-2.200",
+    "ISO12524: high density concrete / reinforced concrete (1-2 %): 2300-2400 kg/m3 x 1000 J/(kg K) = 2.300-2.400",
+    "ASHRAE21-T1: Sand and gravel or stone aggregate concretes: 2080-2400 kg/m3 x 800-1000 J/(kg K) = 1.664-2.400",
+    "EPLUS-HOF05: Concrete: sand and gravel or stone aggregate: 2080-2400 kg/m3 x 900 J/(kg K) = 1.872-2.160",
+    "ANNEX14: heavy concrete / heavy reinforced concrete: 2200-2400 kg/m3 x 840 J/(kg K) = 1.848-2.016",
+    "IESVE: Cast Concrete (Dense): 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "IESVE: Cast Concrete: 2000 kg/m3 x 1000 J/(kg K) = 2.000",
+    "EC2: Standard Eurocode 2 concrete: 2200 kg/m3 x 900 J/(kg K) = 1.980",
+    "OKE87: concrete (2400 kg/m3), heat capacity: 2.110 MJ/(m3 K)",
+    "Pervious concrete (~1800 kg/m3, catalogue region note) lies inside the range.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.1,
+    0.4
+   ],
+   "sr_sources": [
+    "not used (the 0.05 end is new asphalt): EPA08: conventional pavements, asphalt and concrete together: SR 0.05-0.40",
+    "CAT: EPA Cool Pavements Fig. 4: new concrete ~0.40, aged ~0.25: SR 0.25-0.40 (catalogue citation, not re-verified)",
+    "OKE87: concrete walls: SR 0.10-0.35",
+    "RA79: Concrete slab, grey, smooth: SR 0.36",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Dense pavement concrete 10-15 % (catalogue, semi-porous); pervious concrete 15-35 % porous; the review calls concrete porous. (catalogue legacy label: semi-porous)"
+  },
+  "concrete_precast": {
+   "vhc_range": [
+    1.664,
+    2.4
+   ],
+   "vhc_sources": [
+    "ISO12524: medium density concrete 1-3: 1800-2200 kg/m3 x 1000 J/(kg K) = 1.800-2.200",
+    "ISO12524: high density concrete / reinforced concrete (1-2 %): 2300-2400 kg/m3 x 1000 J/(kg K) = 2.300-2.400",
+    "ASHRAE21-T1: Sand and gravel or stone aggregate concretes: 2080-2400 kg/m3 x 800-1000 J/(kg K) = 1.664-2.400",
+    "EPLUS-HOF05: Concrete: sand and gravel or stone aggregate: 2080-2400 kg/m3 x 900 J/(kg K) = 1.872-2.160",
+    "ANNEX14: heavy concrete / heavy reinforced concrete: 2200-2400 kg/m3 x 840 J/(kg K) = 1.848-2.016",
+    "IESVE: Cast Concrete (Dense): 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "IESVE: Cast Concrete: 2000 kg/m3 x 1000 J/(kg K) = 2.000",
+    "EC2: Standard Eurocode 2 concrete: 2200 kg/m3 x 900 J/(kg K) = 1.980",
+    "OKE87: concrete (2400 kg/m3), heat capacity: 2.110 MJ/(m3 K)",
+    "AAC panels called 'precast' in some regions belong to aac_block_chinese.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.1,
+    0.45
+   ],
+   "sr_sources": [
+    "OKE87: concrete walls: SR 0.10-0.35",
+    "RA79: Concrete slab, grey, smooth: SR 0.36",
+    "LBL31721: Threlkeld: new concrete 0.33, old concrete 0.22 (LBL-31721 text, Fig. 10): SR 0.22-0.33",
+    "BEPAC: Concrete and plain concrete tile: absorptance 0.65-0.8 -> SR 0.20-0.35",
+    "ETB: Concrete: absorptance 0.6 -> SR 0.40",
+    "CAT: Levinson & Akbari 2001 LBNL-48334: new OPC 0.35-0.40, weathered grey 0.25: SR 0.25-0.40 (catalogue citation, not re-verified)",
+    "CAT: Levinson & Akbari 2001: new precast with OPC 0.35-0.45: SR 0.35-0.45 (catalogue citation, not re-verified)",
+    "RA79: colored / plain concrete masonry units 0.31-0.44: SR 0.31-0.44",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Normal-weight concrete is capillary-active (catalogue: ~10-18 % open porosity); the catalogue keys it semi-porous, the review calls it porous, so two classes are credible. (catalogue legacy label: semi-porous)"
+  },
+  "concrete_roof_tile": {
+   "vhc_range": [
+    1.757,
+    1.953
+   ],
+   "vhc_sources": [
+    "IESVE: Concrete Tiles: 2100 kg/m3 x 837 J/(kg K) = 1.758",
+    "BEPAC: Conc. tiles (ESP, E): 2100 kg/m3 x 837 J/(kg K) = 1.758",
+    "BEPAC: Conc. roof tiles, dry (SPPS, T): 2100 kg/m3 x 930 J/(kg K) = 1.953",
+    "not used (moist condition): BEPAC: Conc. roof tiles, moist (SPPS, T): 2100 kg/m3 x 1000 J/(kg K) = 2.100",
+    "CAT: rho ~2100 x cp 840 (ASHRAE concrete rows): 2100 kg/m3 x 840 J/(kg K) = 1.764 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.09,
+    0.35
+   ],
+   "sr_sources": [
+    "BB97: red concrete tile (Parker et al.): SR 0.18",
+    "EPA08: traditional clay or concrete tiles: SR 0.10-0.30",
+    "BEPAC: Concrete and plain concrete tile: absorptance 0.65-0.8 -> SR 0.20-0.35",
+    "ETB: Tile, concrete uncolored 0.65; black 0.91: absorptance 0.65-0.91 -> SR 0.09-0.35",
+    "CAT: CRRC gray concrete tile ~0.25 (aged 0.20): SR 0.20-0.28 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "EN 490 / ASTM C1492: 6-13 % porosity (catalogue); concrete is also keyed porous. (catalogue legacy label: semi-porous)"
+  },
+  "coral_aggregate_concrete": {
+   "vhc_range": [
+    1.53,
+    1.8
+   ],
+   "vhc_sources": [
+    "CAT: Da et al. 2016 rho 1700-2000 x Hao et al. 2021 cp ~900: 1700-2000 kg/m3 x 900 J/(kg K) = 1.530-1.800 (catalogue citation, not re-verified)",
+    "Only the catalogue's source.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.4,
+    0.55
+   ],
+   "sr_sources": [
+    "CAT: Levinson et al. 2010 weathered light concrete 0.40-0.55: SR 0.40-0.55 (catalogue citation, not re-verified)",
+    "ETB: Concrete: absorptance 0.6 -> SR 0.40",
+    "RA79: Colored slump block, plain: SR 0.44",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Open porosity 16-24 % plus vesicular coral clasts (catalogue). (catalogue legacy label: porous)"
+  },
+  "cork": {
+   "vhc_range": [
+    0.883,
+    0.954
+   ],
+   "vhc_sources": [
+    "BEPAC: Cork tiles (ESP, E): 530 kg/m3 x 1800 J/(kg K) = 0.954",
+    "IESVE: Cork Tiles: 530 kg/m3 x 1800 J/(kg K) = 0.954",
+    "CAT: ASHRAE 'Linoleum/cork tile' 465 kg/m3 x cp ~1900: 465 kg/m3 x 1900 J/(kg K) = 0.883 (catalogue citation, not re-verified)",
+    "not used (insulation cork board, not the cork tile the entry describes): BEPAC: Cork / cork board (insulation, 100-160 kg/m3): 100-160 kg/m3 x 1760-1888 J/(kg K) = 0.176-0.302",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.22,
+    0.55
+   ],
+   "sr_sources": [
+    "ETB: Cork: absorptance 0.45 -> SR 0.55",
+    "CAT: natural cork ~0.30 (attributed to Oke; not in Oke's table): SR 0.22-0.32 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "CHANGED from porous: the catalogue's class rested on air porosity of closed suberin cells while its own note gives <3 % water absorption (EN 12087); the rule asks for liquid uptake. Agglomerated tiles absorb at granule boundaries, so porous remains credible. (catalogue legacy label: porous)"
+  },
+  "corrugated_metal_tropical": {
+   "vhc_range": [
+    3.21,
+    4.134
+   ],
+   "vhc_sources": [
+    "ISO12524: steel: 7800 kg/m3 x 450 J/(kg K) = 3.510",
+    "ASHRAE21-33: Steel (mild): 7830 kg/m3 x 500 J/(kg K) = 3.915",
+    "EPLUS-HOF05: F08 Metal surface: 7824 kg/m3 x 500 J/(kg K) = 3.912",
+    "ANNEX14: Steel 1-2: 7800 kg/m3 x 480-530 J/(kg K) = 3.744-4.134",
+    "IESVE: Steel: 7800 kg/m3 x 480 J/(kg K) = 3.744",
+    "BEPAC: Steel (ESP E; Netherlands S): 7800 kg/m3 x 502-505 J/(kg K) = 3.916-3.939",
+    "BEPAC: Aluminium or steel siding (DOE-2, D): 7680 kg/m3 x 418 J/(kg K) = 3.210",
+    "AAU: steel (25 C): 7104 kg/m3 x 500 J/(kg K) = 3.552",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.08,
+    0.67
+   ],
+   "sr_sources": [
+    "BEPAC: Iron, galvanised (new) 0.64-0.66; (aged/very dirty) 0.89-0.92: absorptance 0.64-0.92 -> SR 0.08-0.36",
+    "ETB: Iron, galvanized new 0.64; dirty 0.92: absorptance 0.64-0.92 -> SR 0.08-0.36",
+    "LBL31721: measured corrugated metal roof albedo 0.17 (LBL-31721 text): SR 0.17",
+    "CAT: CRRC bare galvanized/Zincalume new 0.60-0.67, 3-yr 0.25-0.40: SR 0.25-0.67 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Galvanised / Zincalume steel sheet. (catalogue legacy label: non-porous)"
+  },
+  "cross_laminated_timber_clt": {
+   "vhc_range": [
+    0.624,
+    0.986
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Hem/fir, spruce/pine/fir 390-500; Spruce 400: 390-500 kg/m3 x 1600-1700 J/(kg K) = 0.624-0.850 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "ASHRAE21-T1: Douglas fir/larch: 535-580 kg/m3 x 1600-1700 J/(kg K) = 0.856-0.986 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "CAT: FPInnovations CLT Handbook rho 490 x cp 1600: 490 kg/m3 x 1600 J/(kg K) = 0.784 (catalogue citation, not re-verified)",
+    "CAT: ETA-11/0190 rho 480 x cp 1600: 480 kg/m3 x 1600 J/(kg K) = 0.768 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.25,
+    0.5
+   ],
+   "sr_sources": [
+    "CAT: fresh softwood 0.35-0.50; weathered CLT 0.25-0.30: SR 0.25-0.50 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Softwood lamellae. (catalogue legacy label: porous)"
+  },
+  "eifs_stucco": {
+   "vhc_range": [
+    0.016,
+    0.142
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Expanded polystyrene, molded beads (cp 1.5): 16-29 kg/m3 x 1500 J/(kg K) = 0.024-0.043",
+    "EPLUS-HOF05: Expanded polystyrene, molded beads 16-32 kg/m3: 16-32 kg/m3 x 1210 J/(kg K) = 0.019-0.039",
+    "ANNEX14: EPS 1-5: 11-30 kg/m3 x 1470 J/(kg K) = 0.016-0.044",
+    "AAUREV: Mineral wool boards (DELPHIN 646-648) for mineral-wool ETICS: 112-168 kg/m3 x 840 J/(kg K) = 0.094-0.141",
+    "CAT: assembly average: 75 mm EPS + 10 mm render (area-weighted): 0.080 MJ/(m3 K) (catalogue citation, not re-verified)",
+    "not used (the lamina is the applied finish system (rule: coatings ignored)): EPLUS-HOF05: F06 EIFS finish (lamina): 1856 kg/m3 x 840 J/(kg K) = 1.559",
+    "not used (the lamina is the applied finish system (rule: coatings ignored)): BEPAC: Decorative render (synthetic resin), SPPS: 1100 kg/m3 x 900 J/(kg K) = 0.990",
+    "DECISION + FLAG: 'bulk substrate' of EIFS = the insulation board; the 2-10 mm base/finish lamina is an applied coating system and is ignored by the rule. The catalogue's 0.08 is an area-weighted assembly value (not a material value) that happens to lie in the same (low) band. Read as the render instead, the material would be medium (E+ F06 1.56).",
+    "Caution for final_common.PLASTER_GROUP: it includes eifs_stucco, so a painted wall/ceiling's group union reaches 0.016; interior painted surfaces are never EIFS.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.21,
+    0.74
+   ],
+   "sr_sources": [
+    "CAT: LBNL Cool Walls light EIFS 0.55-0.65 (aged 0.45): SR 0.45-0.65 (catalogue citation, not re-verified)",
+    "RA79: coloured / painted masonry and stucco 0.21-0.74 (adobe red ... pearl white): SR 0.21-0.74",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": true,
+   "porosity_note": "CHANGED from semi-porous: the catalogue class described the assembly (render over foam). Bulk substrate = the insulation board: closed-cell EPS (non-porous, as the catalogue keys foam); mineral-wool ETICS boards are porous. (catalogue legacy label: semi-porous)"
+  },
+  "engineered_wood": {
+   "vhc_range": [
+    0.48,
+    1.6
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Plywood (douglas fir) / plywood-wood panels: 450-540 kg/m3 x 1880 J/(kg K) = 0.846-1.015",
+    "ASHRAE21-T1: Oriented strand board (OSB): 650 kg/m3 x 1880 J/(kg K) = 1.222",
+    "EPLUS-HOF05: Plywood (Douglas Fir) / G02 16mm plywood: 540-544 kg/m3 x 1210 J/(kg K) = 0.653-0.658",
+    "ISO12524: Plywood 4-8: 300-1000 kg/m3 x 1600 J/(kg K) = 0.480-1.600",
+    "ISO12524: Oriented strand board (OSB) 1: 650 kg/m3 x 1700 J/(kg K) = 1.105",
+    "BR443: plywood typical density 500 x BR443 plywood cp: 500 kg/m3 x 1700 J/(kg K) = 0.850",
+    "IESVE: Plywood - PW01 (DOE-2): 545 kg/m3 x 1213 J/(kg K) = 0.661",
+    "BEPAC: Plywood, dry (NBN, T): 600 kg/m3 x 1880 J/(kg K) = 1.128",
+    "BEPAC: Plywood (Netherlands, S): 700 kg/m3 x 1880 J/(kg K) = 1.316",
+    "BEPAC: Plywood (ESP, E): 700 kg/m3 x 1420 J/(kg K) = 0.994",
+    "BEPAC: Plywood (India, I): 640 kg/m3 x 1760 J/(kg K) = 1.126",
+    "not used (cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC): BEPAC: Plywood (ESP, E): 560 kg/m3 x 2500 J/(kg K) = 1.400",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.28,
+    0.4
+   ],
+   "sr_sources": [
+    "CAT: plywood ~0.35 (attributed to ASHRAE HOF 2021 ch.26 Table 2, which is an air-space emittance table): SR 0.28-0.38 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "Unfinished plywood/OSB. Painted doors and panels take the paint's SR.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Veneers / strands of wood, ~55 % void fraction (catalogue). (catalogue legacy label: porous)"
+  },
+  "exposed_aggregate_concrete": {
+   "vhc_range": [
+    1.664,
+    2.4
+   ],
+   "vhc_sources": [
+    "ISO12524: medium density concrete 1-3: 1800-2200 kg/m3 x 1000 J/(kg K) = 1.800-2.200",
+    "ISO12524: high density concrete / reinforced concrete (1-2 %): 2300-2400 kg/m3 x 1000 J/(kg K) = 2.300-2.400",
+    "ASHRAE21-T1: Sand and gravel or stone aggregate concretes: 2080-2400 kg/m3 x 800-1000 J/(kg K) = 1.664-2.400",
+    "EPLUS-HOF05: Concrete: sand and gravel or stone aggregate: 2080-2400 kg/m3 x 900 J/(kg K) = 1.872-2.160",
+    "ANNEX14: heavy concrete / heavy reinforced concrete: 2200-2400 kg/m3 x 840 J/(kg K) = 1.848-2.016",
+    "IESVE: Cast Concrete (Dense): 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "IESVE: Cast Concrete: 2000 kg/m3 x 1000 J/(kg K) = 2.000",
+    "EC2: Standard Eurocode 2 concrete: 2200 kg/m3 x 900 J/(kg K) = 1.980",
+    "OKE87: concrete (2400 kg/m3), heat capacity: 2.110 MJ/(m3 K)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.1,
+    0.55
+   ],
+   "sr_sources": [
+    "OKE87: concrete walls: SR 0.10-0.35",
+    "RA79: Concrete slab, grey, smooth: SR 0.36",
+    "LBL31721: Threlkeld: new concrete 0.33, old concrete 0.22 (LBL-31721 text, Fig. 10): SR 0.22-0.33",
+    "BEPAC: Concrete and plain concrete tile: absorptance 0.65-0.8 -> SR 0.20-0.35",
+    "ETB: Concrete: absorptance 0.6 -> SR 0.40",
+    "CAT: Levinson & Akbari 2001 LBNL-48334: new OPC 0.35-0.40, weathered grey 0.25: SR 0.25-0.40 (catalogue citation, not re-verified)",
+    "CAT: Levinson et al. 2010 aggregate-exposed 0.30-0.55; dark basalt ~0.20: SR 0.20-0.55 (catalogue citation, not re-verified)",
+    "RA79: Pea gravel covered roofs, dark to light blend: SR 0.12-0.34",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Normal-weight concrete is capillary-active (catalogue: ~10-18 % open porosity); the catalogue keys it semi-porous, the review calls it porous, so two classes are credible. (catalogue legacy label: semi-porous)"
+  },
+  "fabric_upholstery": {
+   "vhc_range": [
+    0.169,
+    0.499
+   ],
+   "vhc_sources": [
+    "TEXT: Cotton 1 / hemp / viscose fabrics: 326.74-398.47 kg/m3 x 1250 J/(kg K) = 0.408-0.498",
+    "CAT: Hens 'Building Physics' upholstery rho ~130 x cp ~1300: 130 kg/m3 x 1300 J/(kg K) = 0.169 (catalogue citation, not re-verified)",
+    "IESVE: Simulated Sheeps Wool: 198 kg/m3 x 1360 J/(kg K) = 0.269",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.02,
+    0.44
+   ],
+   "sr_sources": [
+    "BEPAC: Cloth, cotton, black / deep blue / red; wool black; felt black: absorptance 0.562-0.98 -> SR 0.02-0.44",
+    "CAT: IES fabric luminous reflectance ~0.30 (proxy): SR 0.25-0.32 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Woven textile over foam, >80 % voids. (catalogue legacy label: porous)"
+  },
+  "fiber_cement_board": {
+   "vhc_range": [
+    0.84,
+    1.176
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Fiber/cement board 1000-1400: 1000-1400 kg/m3 x 840 J/(kg K) = 0.840-1.176",
+    "ASHRAE21-T1: Cement board: 1150 kg/m3 x 840 J/(kg K) = 0.966",
+    "CAT: ISO 10456 fibre cement rho 1200-1400 x cp 840: 1200-1400 kg/m3 x 840 J/(kg K) = 1.008-1.176 (catalogue citation, not re-verified)",
+    "not used (cement-bonded wood-fibre board, not fibre-cement siding/board): ASHRAE21-T1: Fiber/cement board 300-400 (cp 1.88): 300-400 kg/m3 x 1880 J/(kg K) = 0.564-0.752",
+    "not used (legacy asbestos-cement product): ASHRAE21-T1: Asbestos/cement board: 1900 kg/m3 x 1000 J/(kg K) = 1.900",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.06,
+    0.8
+   ],
+   "sr_sources": [
+    "CAT: CRRC fibre-cement: white 0.70-0.80 ... dark 0.06-0.15; unprimed grey ~0.30: SR 0.06-0.80 (catalogue citation, not re-verified)",
+    "BEPAC: Asbestos cement (new) 0.61; (very dirty) 0.83: absorptance 0.61-0.83 -> SR 0.17-0.39",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": false,
+   "porosity_note": "ASTM C1185 water absorption 10-12 % by mass (catalogue). (catalogue legacy label: semi-porous)"
+  },
+  "foam_insulation_exposed": {
+   "vhc_range": [
+    0.016,
+    0.087
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Expanded polystyrene, molded beads: 16-29 kg/m3 x 1500 J/(kg K) = 0.024-0.043",
+    "ASHRAE21-T1: Extruded polystyrene: 22-58 kg/m3 x 1500 J/(kg K) = 0.033-0.087",
+    "ASHRAE21-T1: Polyisocyanurate: 26-37 kg/m3 x 1500 J/(kg K) = 0.039-0.056",
+    "EPLUS-HOF05: Expanded polystyrene, molded beads / extruded: 16-32 kg/m3 x 1210 J/(kg K) = 0.019-0.039",
+    "ANNEX14: EPS 1-5: 11-30 kg/m3 x 1470 J/(kg K) = 0.016-0.044",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.25,
+    0.65
+   ],
+   "sr_sources": [
+    "CAT: white EPS 0.65; pink XPS ~0.35; blue XPS ~0.25: SR 0.25-0.65 (catalogue citation, not re-verified)",
+    "Manufacturer values only (catalogue); foil-faced boards would be much higher.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Closed-cell XPS / PIR; molded EPS takes up 2-4 % by volume between beads. (catalogue legacy label: non-porous)"
+  },
+  "glass_block": {
+   "vhc_range": [
+    1.66,
+    2.269
+   ],
+   "vhc_sources": [
+    "OKE87: glass (2480 kg/m3), heat capacity: 1.660 MJ/(m3 K)",
+    "ASHRAE21-33: Glass, crown (soda-lime): 2470 kg/m3 x 750 J/(kg K) = 1.853",
+    "ISO12524: Glass 2 (soda-lime): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "ASHRAE21-T1: Architectural (soda-lime float) glass: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "ANNEX14: Glass 1: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass (India, I): 2350 kg/m3 x 880 J/(kg K) = 2.068",
+    "BEPAC: Glass, mirror and float (Netherlands, S): 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass 4mm clear float (ESP, E): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "EPLUS-HOF05: F09 Opaque spandrel glass: 2528 kg/m3 x 880 J/(kg K) = 2.225",
+    "IESVE: Plate-Glass Cladding: 2710 kg/m3 x 837 J/(kg K) = 2.268",
+    "IESVE: Glass Block: 2500 kg/m3 x 837 J/(kg K) = 2.092",
+    "BEPAC: Glass bricks (SBR, T): 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "not used (assembly volume (cavity included); the material is soda-lime glass): CAT: assembly with cavity on full-block volume: rho ~400 x cp 879 = 0.352, representative 0.38: 0.352-0.380 MJ/(m3 K) (catalogue citation, not re-verified)",
+    "FLAG: catalogue value 0.38 is on assembly volume (hollow unit, ~400 kg/m3). The material is glass, so the range is the soda-lime glass range. BR443: default cp of glass 750 J/(kg K) (same as ISO), so the ISO/ASHRAE ch.33 values fall below 1.90.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.06,
+    0.15
+   ],
+   "sr_sources": [
+    "EPLUS-GLASS: CLEAR 2.5-12MM / LOW IRON front SR (one pane): SR 0.06-0.08",
+    "CAT: LBNL IGDB / EN 410 glass-block records ~0.15: SR 0.15 (catalogue citation, not re-verified)",
+    "No measured SR of a glass block found; bounded by single clear panes and the catalogue value.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Soda-lime glass; the hermetic cavity is not porosity. (catalogue legacy label: non-porous)"
+  },
+  "glass_clear_float": {
+   "vhc_range": [
+    1.66,
+    2.269
+   ],
+   "vhc_sources": [
+    "OKE87: glass (2480 kg/m3), heat capacity: 1.660 MJ/(m3 K)",
+    "ASHRAE21-33: Glass, crown (soda-lime): 2470 kg/m3 x 750 J/(kg K) = 1.853",
+    "ISO12524: Glass 2 (soda-lime): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "ASHRAE21-T1: Architectural (soda-lime float) glass: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "ANNEX14: Glass 1: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass (India, I): 2350 kg/m3 x 880 J/(kg K) = 2.068",
+    "BEPAC: Glass, mirror and float (Netherlands, S): 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass 4mm clear float (ESP, E): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "EPLUS-HOF05: F09 Opaque spandrel glass: 2528 kg/m3 x 880 J/(kg K) = 2.225",
+    "IESVE: Plate-Glass Cladding: 2710 kg/m3 x 837 J/(kg K) = 2.268",
+    "BR443: default cp of glass 750 J/(kg K) (same as ISO), so the ISO/ASHRAE ch.33 values fall below 1.90.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.06,
+    0.08
+   ],
+   "sr_sources": [
+    "EPLUS-GLASS: CLEAR 2.5MM-12MM, LOW IRON 2.5-5MM: SR 0.06-0.08",
+    "IESVE: Clear Float 4-12mm: SR 0.06-0.07",
+    "OKE87: glass, zenith angle <40 deg: SR 0.08",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Soda-lime glass; coatings and etching do not change the bulk. (catalogue legacy label: non-porous)"
+  },
+  "glass_curtain_wall": {
+   "vhc_range": [
+    1.66,
+    2.269
+   ],
+   "vhc_sources": [
+    "OKE87: glass (2480 kg/m3), heat capacity: 1.660 MJ/(m3 K)",
+    "ASHRAE21-33: Glass, crown (soda-lime): 2470 kg/m3 x 750 J/(kg K) = 1.853",
+    "ISO12524: Glass 2 (soda-lime): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "ASHRAE21-T1: Architectural (soda-lime float) glass: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "ANNEX14: Glass 1: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass (India, I): 2350 kg/m3 x 880 J/(kg K) = 2.068",
+    "BEPAC: Glass, mirror and float (Netherlands, S): 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass 4mm clear float (ESP, E): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "EPLUS-HOF05: F09 Opaque spandrel glass: 2528 kg/m3 x 880 J/(kg K) = 2.225",
+    "IESVE: Plate-Glass Cladding: 2710 kg/m3 x 837 J/(kg K) = 2.268",
+    "BR443: default cp of glass 750 J/(kg K) (same as ISO), so the ISO/ASHRAE ch.33 values fall below 1.90.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.09,
+    0.35
+   ],
+   "sr_sources": [
+    "EPLUS-GLASS: LoE CLEAR/TINT, PYR, REF A-D CLEAR/TINT 6MM (front): SR 0.09-0.34",
+    "IESVE: Stopsol 0.20-0.27, Suncool 0.09-0.32, Kappafloat 0.16-0.20: SR 0.09-0.32",
+    "CAT: LBNL IGDB typical low-e IGU exterior 0.15-0.30: SR 0.15-0.30 (catalogue citation, not re-verified)",
+    "Exterior (front) reflectance of coated / low-e / reflective units.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Soda-lime glass; coatings and etching do not change the bulk. (catalogue legacy label: non-porous)"
+  },
+  "glass_frosted": {
+   "vhc_range": [
+    1.66,
+    2.269
+   ],
+   "vhc_sources": [
+    "OKE87: glass (2480 kg/m3), heat capacity: 1.660 MJ/(m3 K)",
+    "ASHRAE21-33: Glass, crown (soda-lime): 2470 kg/m3 x 750 J/(kg K) = 1.853",
+    "ISO12524: Glass 2 (soda-lime): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "ASHRAE21-T1: Architectural (soda-lime float) glass: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "ANNEX14: Glass 1: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass (India, I): 2350 kg/m3 x 880 J/(kg K) = 2.068",
+    "BEPAC: Glass, mirror and float (Netherlands, S): 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass 4mm clear float (ESP, E): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "EPLUS-HOF05: F09 Opaque spandrel glass: 2528 kg/m3 x 880 J/(kg K) = 2.225",
+    "IESVE: Plate-Glass Cladding: 2710 kg/m3 x 837 J/(kg K) = 2.268",
+    "BR443: default cp of glass 750 J/(kg K) (same as ISO), so the ISO/ASHRAE ch.33 values fall below 1.90.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.06,
+    0.1
+   ],
+   "sr_sources": [
+    "EPLUS-GLASS: CLEAR 2.5MM-12MM (float before etching): SR 0.06-0.07",
+    "CAT: LBNL IGDB/NFRC 300 hemispherical ~0.10: SR 0.10 (catalogue citation, not re-verified)",
+    "No measured SR of acid-etched glass found; bounded by clear float and the catalogue value.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Soda-lime glass; coatings and etching do not change the bulk. (catalogue legacy label: non-porous)"
+  },
+  "glass_tempered": {
+   "vhc_range": [
+    1.66,
+    2.269
+   ],
+   "vhc_sources": [
+    "OKE87: glass (2480 kg/m3), heat capacity: 1.660 MJ/(m3 K)",
+    "ASHRAE21-33: Glass, crown (soda-lime): 2470 kg/m3 x 750 J/(kg K) = 1.853",
+    "ISO12524: Glass 2 (soda-lime): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "ASHRAE21-T1: Architectural (soda-lime float) glass: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "ANNEX14: Glass 1: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass (India, I): 2350 kg/m3 x 880 J/(kg K) = 2.068",
+    "BEPAC: Glass, mirror and float (Netherlands, S): 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass 4mm clear float (ESP, E): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "EPLUS-HOF05: F09 Opaque spandrel glass: 2528 kg/m3 x 880 J/(kg K) = 2.225",
+    "IESVE: Plate-Glass Cladding: 2710 kg/m3 x 837 J/(kg K) = 2.268",
+    "BR443: default cp of glass 750 J/(kg K) (same as ISO), so the ISO/ASHRAE ch.33 values fall below 1.90.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.06,
+    0.08
+   ],
+   "sr_sources": [
+    "EPLUS-GLASS: CLEAR 2.5MM-12MM: SR 0.06-0.07",
+    "IESVE: Clear Float 4-12mm: SR 0.06-0.07",
+    "CAT: NFRC 300 clear tempered rho_e 0.08: SR 0.08 (catalogue citation, not re-verified)",
+    "Tempering does not change the optics of float glass.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Soda-lime glass; coatings and etching do not change the bulk. (catalogue legacy label: non-porous)"
+  },
+  "glass_tinted": {
+   "vhc_range": [
+    1.66,
+    2.269
+   ],
+   "vhc_sources": [
+    "OKE87: glass (2480 kg/m3), heat capacity: 1.660 MJ/(m3 K)",
+    "ASHRAE21-33: Glass, crown (soda-lime): 2470 kg/m3 x 750 J/(kg K) = 1.853",
+    "ISO12524: Glass 2 (soda-lime): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "ASHRAE21-T1: Architectural (soda-lime float) glass: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "ANNEX14: Glass 1: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass (India, I): 2350 kg/m3 x 880 J/(kg K) = 2.068",
+    "BEPAC: Glass, mirror and float (Netherlands, S): 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass 4mm clear float (ESP, E): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "EPLUS-HOF05: F09 Opaque spandrel glass: 2528 kg/m3 x 880 J/(kg K) = 2.225",
+    "IESVE: Plate-Glass Cladding: 2710 kg/m3 x 837 J/(kg K) = 2.268",
+    "BR443: default cp of glass 750 J/(kg K) (same as ISO), so the ISO/ASHRAE ch.33 values fall below 1.90.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.04,
+    0.1
+   ],
+   "sr_sources": [
+    "EPLUS-GLASS: BRONZE/GREY/GREEN/BLUE 3-12MM: SR 0.04-0.06",
+    "IESVE: 'Antisun' float bronze/grey/green/blue 0.04-0.06; 'Spectrafloat' bronze 0.10: SR 0.04-0.10",
+    "CAT: LBNL IGDB tinted float ~0.05: SR 0.05 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Soda-lime glass; coatings and etching do not change the bulk. (catalogue legacy label: non-porous)"
+  },
+  "glulam": {
+   "vhc_range": [
+    0.624,
+    0.986
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Hem/fir, spruce/pine/fir 390-500; Spruce 400: 390-500 kg/m3 x 1600-1700 J/(kg K) = 0.624-0.850 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "ASHRAE21-T1: Douglas fir/larch: 535-580 kg/m3 x 1600-1700 J/(kg K) = 0.856-0.986 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "CAT: ASHRAE Douglas fir/larch 530 x cp 1630 (GL24h/GL28h): 530 kg/m3 x 1630 J/(kg K) = 0.864 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.28,
+    0.45
+   ],
+   "sr_sources": [
+    "CAT: oiled/natural softwood 0.30-0.45: SR 0.30-0.45 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Softwood laminations. (catalogue legacy label: porous)"
+  },
+  "grass_turf": {
+   "vhc_range": [
+    1.2,
+    3.1
+   ],
+   "vhc_sources": [
+    "ASHRAE21-33: Sand: 1520 kg/m3 x 800 J/(kg K) = 1.216",
+    "BEPAC: Earth, common (ESP, E): 1460 kg/m3 x 879 J/(kg K) = 1.283",
+    "BEPAC: Alluvial clay, 40 % sands (India, I): 1958 kg/m3 x 840 J/(kg K) = 1.645",
+    "BEPAC: Black cotton clay (India, I): 1683-1899 kg/m3 x 880 J/(kg K) = 1.481-1.671",
+    "IESVE: Soil: 1842 kg/m3 x 837 J/(kg K) = 1.542",
+    "IESVE: Cultivated sandy soil 12.5-25 % moisture: 1800-2000 kg/m3 x 1190-1480 J/(kg K) = 2.142-2.960",
+    "IESVE: Cultivated clay soil 12.5-25 % moisture: 1800-2000 kg/m3 x 1250-1550 J/(kg K) = 2.250-3.100",
+    "IESVE: London Clay: 1900 kg/m3 x 1000 J/(kg K) = 1.900",
+    "not used (organic peat, not the mineral soil the entry describes): IESVE: Cultivated peat soil 133-366 % moisture: 700-1100 kg/m3 x 3300-3650 J/(kg K) = 2.310-4.015",
+    "CAT: ASHRAE HOF 2021 ch.26 'Soils' (Salomone & Marlowe 1989): dry loam: 1500 kg/m3 x 900 J/(kg K) = 1.350 (catalogue citation, not re-verified)",
+    "CAT: Sailor & Hagos 2011: moist soil substrate rho ~1200 x cp ~1000: 1200 kg/m3 x 1000 J/(kg K) = 1.200 (catalogue citation, not re-verified)",
+    "Bulk substrate = the rooted soil; moist soils reach the high band.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.15,
+    0.26
+   ],
+   "sr_sources": [
+    "OKE87: grass (long to short): SR 0.16-0.26",
+    "CAT: Oke Table 1.1 short green vegetation 0.20-0.25; dormant turf 0.15: SR 0.15-0.25 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Rooted mineral soil >=40 % porosity. (catalogue legacy label: porous)"
+  },
+  "gravel_crushed_stone": {
+   "vhc_range": [
+    1.44,
+    2.8
+   ],
+   "vhc_sources": [
+    "IESVE: Gravel (loose bed): 1840 kg/m3 x 840 J/(kg K) = 1.546",
+    "IESVE: Stone Chippings: 1800 kg/m3 x 1000 J/(kg K) = 1.800",
+    "IESVE: Roof Gravel/Slag - RG01: 1674 kg/m3 x 881 J/(kg K) = 1.475",
+    "CAT: bulk gravel rho ~1600 x cp ~900: 1600 kg/m3 x 900 J/(kg K) = 1.440 (catalogue citation, not re-verified)",
+    "ISO12524: source rock: sedimentary 2600 / crystalline 2800 kg/m3: 2600-2800 kg/m3 x 1000 J/(kg K) = 2.600-2.800",
+    "DECISION: the definition ('a thick, solid block of this material') reads as the source rock (high), the catalogue's value is the loose bed (medium); both are in the range, so it is borderline.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.12,
+    0.49
+   ],
+   "sr_sources": [
+    "RA79: Pea gravel covered, dark to light blend 0.12-0.34; white marble chips 0.49: SR 0.12-0.49",
+    "CAT: EPA gravel ballast 0.20-0.35: SR 0.20-0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": true,
+   "porosity_note": "A loose bed is permeable (30-40 % inter-particle voids); the grains themselves range from non-porous (granite, basalt) to semi-porous (limestone). (catalogue legacy label: porous)"
+  },
+  "green_roof": {
+   "vhc_range": [
+    1.32,
+    2.31
+   ],
+   "vhc_sources": [
+    "CAT: EnergyPlus Material:RoofVegetation default substrate rho 1100 x cp 1200 (Sailor & Hagos 2011): 1100 kg/m3 x 1200 J/(kg K) = 1.320 (catalogue citation, not re-verified)",
+    "IESVE: Cultivated peat soil 133 % moisture (moist organic growing medium): 700 kg/m3 x 3300 J/(kg K) = 2.310",
+    "Dry lightweight media would sit lower (not sourced). Water content dominates the value.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.15,
+    0.26
+   ],
+   "sr_sources": [
+    "OKE87: grass; agricultural crops: SR 0.16-0.26",
+    "CAT: extensive green roof ~0.25 (0.20-0.25): SR 0.20-0.25 (catalogue citation, not re-verified)",
+    "CAT: intensive roof gardens 0.15-0.22: SR 0.15-0.22 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Growing media >=45 % porosity (FLL, catalogue). (catalogue legacy label: porous)"
+  },
+  "gypsum_board": {
+   "vhc_range": [
+    0.588,
+    0.924
+   ],
+   "vhc_sources": [
+    "BR443: standard wallboard, density up to 700 kg/m3 x BR443 default cp: 700 kg/m3 x 840 J/(kg K) = 0.588",
+    "BR443: higher density board, up to 900 kg/m3 x BR443 default cp: 900 kg/m3 x 840 J/(kg K) = 0.756",
+    "ISO12524: Gypsum plasterboard: 900 kg/m3 x 1000 J/(kg K) = 0.900",
+    "ASHRAE21-T1: Gypsum or plaster board: 640 kg/m3 x 1150 J/(kg K) = 0.736",
+    "EPLUS-HOF05: G01a 19mm gypsum board: 800 kg/m3 x 1090 J/(kg K) = 0.872",
+    "IESVE: Gypsum Plasterboard: 950 kg/m3 x 840 J/(kg K) = 0.798",
+    "BEPAC: Gypsum or plaster board (DOE-2, D): 800 kg/m3 x 837 J/(kg K) = 0.670",
+    "BEPAC: Gypsum plaster board (ASHRAE, A): 800 kg/m3 x 1088 J/(kg K) = 0.870",
+    "BEPAC: Gypsum plaster board, rho 800-1400 (Netherlands, S): 1100 kg/m3 x 840 J/(kg K) = 0.924",
+    "FLAG (citation): the catalogue's note 'ASHRAE HOF 2021 Ch 26 Gypsum or plaster board rho=641, cp=879 -> 564' does not match that table, which gives 640 kg/m3 and 1.15 kJ/(kg K) (0.736).",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.5,
+    0.7
+   ],
+   "sr_sources": [
+    "BEPAC: Plaster: absorptance 0.3-0.5 -> SR 0.50-0.70",
+    "CAT: paper-faced gypsum white 0.60-0.70 (attributed to ASHRAE ch.26 Table 2, an air-space table): SR 0.60-0.70 (catalogue citation, not re-verified)",
+    "Bare paper face; gypsum board is nearly always painted, and a painted face takes the paint's SR.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Gypsum core, ~65 % open porosity (catalogue). (catalogue legacy label: porous)"
+  },
+  "gypsum_plaster_juss": {
+   "vhc_range": [
+    0.797,
+    1.3
+   ],
+   "vhc_sources": [
+    "ANNEX14: Gypsum plaster: 975 kg/m3 x 840 J/(kg K) = 0.819",
+    "ISO12524: Gypsum plastering 1-2: 1000-1300 kg/m3 x 1000 J/(kg K) = 1.000-1.300",
+    "ASHRAE21-33: Gypsum: 1200 kg/m3 x 1080 J/(kg K) = 1.296",
+    "IESVE: Gypsum Plastering: 1200 kg/m3 x 837 J/(kg K) = 1.004",
+    "BEPAC: Gypsum plaster (Netherlands, S): 1120 kg/m3 x 960 J/(kg K) = 1.075",
+    "BEPAC: Gypsum plastering (Netherlands, S): 1300 kg/m3 x 840 J/(kg K) = 1.092",
+    "BEPAC: Plaster, with or without light granules, rho 800-1099 (NBN, T): 949 kg/m3 x 840 J/(kg K) = 0.797",
+    "not used (citation could not be found or verified (CBM 54 / doi 10.1016/j.conbuildmat.2013.12.046); if accepted its 0.714 lower end would make this entry and the Stage 1 'plaster' group borderline): CAT: Binici et al. 2014: traditional gypsum-earth plasters rho 850-1100 x cp 840: 850-1100 kg/m3 x 840 J/(kg K) = 0.714-0.924 (catalogue citation, not re-verified)",
+    "not used (lightweight-aggregate insulating plaster): ISO12524: Gypsum insulating plaster: 600 kg/m3 x 1000 J/(kg K) = 0.600",
+    "not used (lightweight-granule plaster): BEPAC: Plaster with light granules, rho <800 (NBN, T): 800 kg/m3 x 840 J/(kg K) = 0.672",
+    "Juss = traditional gypsum plaster; lightweight (perlite/vermiculite, light-granule) plasters excluded.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.5,
+    0.7
+   ],
+   "sr_sources": [
+    "BEPAC: Plaster: absorptance 0.3-0.5 -> SR 0.50-0.70",
+    "CAT: cream/off-white plaster 0.50-0.60: SR 0.50-0.60 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Low-calcined gypsum, 25-40 % open porosity (catalogue). (catalogue legacy label: porous)"
+  },
+  "hardwood_maple": {
+   "vhc_range": [
+    0.904,
+    1.504
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Maple (12 % MC): 635-700 kg/m3 x 1600-1700 J/(kg K) = 1.016-1.190 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "EPLUS-HOF05: Maple - 25mm: 671 kg/m3 x 1630 J/(kg K) = 1.094",
+    "ISO12524: Timber 2 (hardwood): 700 kg/m3 x 1600 J/(kg K) = 1.120",
+    "IESVE: Hard Wood - WD11 (DOE-2): 721 kg/m3 x 1255 J/(kg K) = 0.905",
+    "BEPAC: Maple, oak and similar hard woods (ASHRAE, A): 720 kg/m3 x 1256 J/(kg K) = 0.904",
+    "BEPAC: Hard wood (Netherlands, S): 800 kg/m3 x 1880 J/(kg K) = 1.504",
+    "not used (specific-gravity basis (ovendry weight), not density at 12 % MC): FPL99: Maple sugar / red / black / silver (12 % MC): 500-660 kg/m3 x 1600 J/(kg K) = 0.800-1.056",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.28,
+    0.48
+   ],
+   "sr_sources": [
+    "CAT: LBNL Cool Walls light wood species ~0.45 (new 0.48, aged 0.35): SR 0.35-0.48 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Diffuse-porous hardwood; varnish ignored (rule). (catalogue legacy label: porous)"
+  },
+  "hardwood_oak": {
+   "vhc_range": [
+    0.904,
+    1.504
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Oak (12 % MC): 660-750 kg/m3 x 1600-1700 J/(kg K) = 1.056-1.275 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "EPLUS-HOF05: Oak - 25mm: 704 kg/m3 x 1630 J/(kg K) = 1.148",
+    "ISO12524: Timber 2 (hardwood): 700 kg/m3 x 1600 J/(kg K) = 1.120",
+    "IESVE: Hard Wood - WD11 (DOE-2): 721 kg/m3 x 1255 J/(kg K) = 0.905",
+    "BEPAC: Maple, oak and similar hard woods (ASHRAE, A): 720 kg/m3 x 1256 J/(kg K) = 0.904",
+    "BEPAC: Hard wood, dry (NBN, T): 700 kg/m3 x 1880 J/(kg K) = 1.316",
+    "BEPAC: Hard wood (Netherlands, S): 800 kg/m3 x 1880 J/(kg K) = 1.504",
+    "BEPAC: Timber (India, I, at 50 C): 720 kg/m3 x 1680 J/(kg K) = 1.210",
+    "not used (cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC): ASHRAE21-33: Oak, white: 750 kg/m3 x 2390 J/(kg K) = 1.792",
+    "not used (cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC): IESVE: Oak (Radial): 700 kg/m3 x 2390 J/(kg K) = 1.673",
+    "not used (cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC): BEPAC: Oak, beech, ash, walnut, meranti, dry (SPPS): 649 kg/m3 x 2120 J/(kg K) = 1.376",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.25,
+    0.4
+   ],
+   "sr_sources": [
+    "CAT: medium wood ~0.30 (new 0.32, aged 0.25): SR 0.25-0.32 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Ring-porous hardwood; varnish ignored (rule). (catalogue legacy label: porous)"
+  },
+  "hempcrete": {
+   "vhc_range": [
+    0.363,
+    0.687
+   ],
+   "vhc_sources": [
+    "CAT: Collet & Pretot 2014 rho 291-336 x cp 1250-1557: 291-336 kg/m3 x 1250-1557 J/(kg K) = 0.364-0.523 (catalogue citation, not re-verified)",
+    "AAUREV: Hemp lime 2: 300 kg/m3 x 1560 J/(kg K) = 0.468",
+    "AAUREV: Hemp lime 1: 602.6 kg/m3 x 1068 J/(kg K) = 0.644",
+    "AAUREV: Hemp insulation: 440 kg/m3 x 1560 J/(kg K) = 0.686",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.35,
+    0.55
+   ],
+   "sr_sources": [
+    "RA79: tan / buff masonry 0.39-0.44 (analog): SR 0.39-0.44",
+    "CAT: light tan-cream mineral surface 0.45: SR 0.45 (catalogue citation, not re-verified)",
+    "BEPAC: Plaster (lime-rendered finish, analog): absorptance 0.45-0.65 -> SR 0.35-0.55",
+    "No measured SR of bare hempcrete found; analogs.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "72-78 % total porosity (catalogue). (catalogue legacy label: porous)"
+  },
+  "kawara_tile_japanese": {
+   "vhc_range": [
+    1.428,
+    1.77
+   ],
+   "vhc_sources": [
+    "IESVE: Clay Tile: 1900 kg/m3 x 800 J/(kg K) = 1.520",
+    "BEPAC: Roof tile / Tiles, hanging (CIBSE, C): 1900 kg/m3 x 800 J/(kg K) = 1.520",
+    "BEPAC: Tiles, clay (ESP, E): 1900 kg/m3 x 837 J/(kg K) = 1.590",
+    "BEPAC: Well burnt clay tiles (Netherlands, S): 2000 kg/m3 x 840 J/(kg K) = 1.680",
+    "BEPAC: Roof tiles, dry, rho 1800-2000 (SPPS, T): 1800-2000 kg/m3 x 850 J/(kg K) = 1.530-1.700",
+    "not used (moist condition): BEPAC: Roof tiles, moist (SPPS, T): 1900 kg/m3 x 1010 J/(kg K) = 1.919",
+    "ANNEX14: terra cotta: 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "OKE87: tile (1920 kg/m3), heat capacity: 1.770 MJ/(m3 K)",
+    "not used (cp 1.26 is ASHRAE's 13 mm slate-shingle row; not a fired-clay value (the catalogue rejects it too)): EPLUS-HOF05: F14 Slate or tile: 1920 kg/m3 x 1260 J/(kg K) = 2.419",
+    "CAT: JIS A 5208 rho ~1900 x cp 840: 1900 kg/m3 x 840 J/(kg K) = 1.596 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.1,
+    0.3
+   ],
+   "sr_sources": [
+    "BEPAC: Clay tiles (purple, dark): absorptance 0.81-0.82 -> SR 0.18-0.19",
+    "EPA08: traditional clay or concrete tiles: SR 0.10-0.30",
+    "CAT: dark unglazed clay tile aged 0.15-0.25; kawara ~0.18: SR 0.15-0.25 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": true,
+   "porosity_note": "JIS A 5208: <=12 % absorption (smoked ibushi tiles 11-13 %): semi-porous to porous. (catalogue legacy label: porous)"
+  },
+  "laterite_stone_block": {
+   "vhc_range": [
+    1.344,
+    1.68
+   ],
+   "vhc_sources": [
+    "CAT: IS 3620 rho 1600-2000 x ASHRAE porous-limestone cp ~840: 1600-2000 kg/m3 x 840 J/(kg K) = 1.344-1.680 (catalogue citation, not re-verified)",
+    "ISO12524: light sedimentary rock / porous lava: 1500-1600 kg/m3 x 1000 J/(kg K) = 1.500-1.600",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.18,
+    0.35
+   ],
+   "sr_sources": [
+    "OKE87: stone: SR 0.20-0.35",
+    "ETB: Sandstone, red: absorptance 0.73 -> SR 0.27",
+    "CAT: deep-red mineral surface 0.18-0.28: SR 0.18-0.28 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "28-42 % open porosity (catalogue). (catalogue legacy label: porous)"
+  },
+  "lime_surkhi_plaster": {
+   "vhc_range": [
+    1.152,
+    1.728
+   ],
+   "vhc_sources": [
+    "EPLUS-HOF05: Concrete: Cement/lime - mortar - and stucco: 1280-1920 kg/m3 x 900 J/(kg K) = 1.152-1.728",
+    "BEPAC: Cement and lime plastering (Netherlands, S): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "BEPAC: Limestone mortar (NBN, T): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "not used (moist condition (same product)): BEPAC: Limestone mortar, moist (NBN, T): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "CAT: Assael et al. 2010 rho 1700-1850 x Cerny et al. 2014 cp ~900: 1700-1850 kg/m3 x 900 J/(kg K) = 1.530-1.665 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.45,
+    0.7
+   ],
+   "sr_sources": [
+    "BEPAC: Plaster: absorptance 0.3-0.5 -> SR 0.50-0.70",
+    "CAT: pale-pink mineral plaster 0.45-0.60: SR 0.45-0.60 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Open porosity 18-28 % (catalogue keys semi-porous; plaster_lime at ~30 % is keyed porous). (catalogue legacy label: semi-porous)"
+  },
+  "lime_wash": {
+   "vhc_range": [
+    1.152,
+    1.728
+   ],
+   "vhc_sources": [
+    "EPLUS-HOF05: Concrete: Cement/lime - mortar - and stucco: 1280-1920 kg/m3 x 900 J/(kg K) = 1.152-1.728",
+    "BEPAC: Cement and lime plastering (Netherlands, S): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "BEPAC: Limestone mortar (NBN, T): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "not used (moist condition (same product)): BEPAC: Limestone mortar, moist (NBN, T): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "CAT: ISO 10456 lime plaster rho 1600 x cp 1000 (bulk of the coat): 1600 kg/m3 x 1000 J/(kg K) = 1.600 (catalogue citation, not re-verified)",
+    "COATING ENTRY (removed from final enums, not scored): range of the lime material itself, as the catalogue's bulk value.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.5,
+    0.9
+   ],
+   "sr_sources": [
+    "OKE87: whitewash: SR 0.50-0.90",
+    "CAT: fresh white lime 0.75; Santamouris lime-wash 0.70-0.85: SR 0.70-0.85 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Carbonated lime, 30-50 % residual microporosity. Coating entry: removed from every final enum and never scored; the class is the coat material's. (catalogue legacy label: porous)"
+  },
+  "mdf": {
+   "vhc_range": [
+    0.75,
+    1.36
+   ],
+   "vhc_sources": [
+    "ISO12524: Fiberboard 3-4 (600-800 kg/m3): 600-800 kg/m3 x 1700 J/(kg K) = 1.020-1.360",
+    "ASHRAE21-T1: Hardboard, medium density: 800 kg/m3 x 1300 J/(kg K) = 1.040",
+    "BEPAC: Hardboard, medium density siding (DOE-2, D): 640 kg/m3 x 1172 J/(kg K) = 0.750",
+    "not used (cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC): BEPAC: Hardboard, medium density (ESP, E): 600 kg/m3 x 2000 J/(kg K) = 1.200",
+    "CAT: ASHRAE 'Particleboard, medium density' 801 x 1178 (ASHRAE 2021 prints cp 1.30): 801 kg/m3 x 1178 J/(kg K) = 0.944 (catalogue citation, not re-verified)",
+    "not used (low-density softboard, not MDF): ISO12524: Fiberboard 1-2 (250-400 kg/m3): 250-400 kg/m3 x 1700 J/(kg K) = 0.425-0.680",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.3,
+    0.42
+   ],
+   "sr_sources": [
+    "CAT: light-brown engineered wood ~0.40 (0.30-0.42): SR 0.30-0.42 (catalogue citation, not re-verified)",
+    "Industry values only (catalogue); MDF is nearly always painted or laminated.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Fibre web with 30-45 % voids (catalogue). (catalogue legacy label: porous)"
+  },
+  "metal_roofing_copper": {
+   "vhc_range": [
+    3.237,
+    3.721
+   ],
+   "vhc_sources": [
+    "ISO12524: copper: 8900 kg/m3 x 380 J/(kg K) = 3.382",
+    "ASHRAE21-33: Copper (electrolytic): 8910 kg/m3 x 390 J/(kg K) = 3.475",
+    "ANNEX14: Copper 1-2: 8300-8900 kg/m3 x 390 J/(kg K) = 3.237-3.471",
+    "IESVE: Copper: 8900 kg/m3 x 418 J/(kg K) = 3.720",
+    "BEPAC: Copper (Netherlands, S): 9000 kg/m3 x 390 J/(kg K) = 3.510",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.35,
+    0.82
+   ],
+   "sr_sources": [
+    "BEPAC: Copper (polished) 0.18-0.50; (dull) 0.40-0.65: absorptance 0.18-0.65 -> SR 0.35-0.82",
+    "ETB: Copper, polished 0.18; tarnished 0.64: absorptance 0.18-0.64 -> SR 0.36-0.82",
+    "CAT: new polished copper 0.74; green patina 0.35: SR 0.35-0.74 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Copper sheet. (catalogue legacy label: non-porous)"
+  },
+  "metal_roofing_galvanized": {
+   "vhc_range": [
+    3.21,
+    4.134
+   ],
+   "vhc_sources": [
+    "ISO12524: steel: 7800 kg/m3 x 450 J/(kg K) = 3.510",
+    "ASHRAE21-33: Steel (mild): 7830 kg/m3 x 500 J/(kg K) = 3.915",
+    "EPLUS-HOF05: F08 Metal surface: 7824 kg/m3 x 500 J/(kg K) = 3.912",
+    "ANNEX14: Steel 1-2: 7800 kg/m3 x 480-530 J/(kg K) = 3.744-4.134",
+    "IESVE: Steel: 7800 kg/m3 x 480 J/(kg K) = 3.744",
+    "BEPAC: Steel (ESP E; Netherlands S): 7800 kg/m3 x 502-505 J/(kg K) = 3.916-3.939",
+    "BEPAC: Aluminium or steel siding (DOE-2, D): 7680 kg/m3 x 418 J/(kg K) = 3.210",
+    "AAU: steel (25 C): 7104 kg/m3 x 500 J/(kg K) = 3.552",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.08,
+    0.61
+   ],
+   "sr_sources": [
+    "BEPAC: Iron, galvanised (new) 0.64-0.66; (aged/very dirty) 0.89-0.92: absorptance 0.64-0.92 -> SR 0.08-0.36",
+    "ETB: Iron, galvanized new 0.64; dirty 0.92: absorptance 0.64-0.92 -> SR 0.08-0.36",
+    "WG66: Bright galvanized iron: SR 0.35",
+    "CAT: ORNL/CRRC galvanized steel new 0.61; weathered 0.30: SR 0.30-0.61 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Hot-dip galvanised steel. (catalogue legacy label: non-porous)"
+  },
+  "metal_roofing_zinc": {
+   "vhc_range": [
+    2.73,
+    2.808
+   ],
+   "vhc_sources": [
+    "ISO12524: zinc: 7200 kg/m3 x 380 J/(kg K) = 2.736",
+    "ASHRAE21-33: Zinc, cast / hot-rolled: 7130 kg/m3 x 390 J/(kg K) = 2.781",
+    "ANNEX14: Zinc: 7000 kg/m3 x 390 J/(kg K) = 2.730",
+    "BEPAC: Zinc (Netherlands, S): 7200 kg/m3 x 390 J/(kg K) = 2.808",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.15,
+    0.45
+   ],
+   "sr_sources": [
+    "BEPAC: Zinc (polished): absorptance 0.55 -> SR 0.45",
+    "CAT: VMZINC / Rheinzink pre-weathered zinc 0.15-0.25: SR 0.15-0.25 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Rolled titanium-zinc. (catalogue legacy label: non-porous)"
+  },
+  "mineral_wool_stone_wool": {
+   "vhc_range": [
+    0.015,
+    0.164
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Rock and slag wool batts (cp 0.8): 32-45 kg/m3 x 800 J/(kg K) = 0.026-0.036",
+    "ASHRAE21-T1: Rock wool board, floors/walls/roofing: 64-180 kg/m3 x 800 J/(kg K) = 0.051-0.144",
+    "LANGMANS: Mineral wool (perpendicular to fibres) 2: 18.3 kg/m3 x 840 J/(kg K) = 0.015",
+    "AAUREV: Mineral wool DELPHIN 644 ... 649: 37-195 kg/m3 x 840 J/(kg K) = 0.031-0.164",
+    "CAT: EN 13162 stone wool rho 40 x cp 840: 40 kg/m3 x 840 J/(kg K) = 0.034 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.65,
+    0.75
+   ],
+   "sr_sources": [
+    "CAT: light-cream/yellow-gray fibrous mineral 0.65-0.75: SR 0.65-0.75 (catalogue citation, not re-verified)",
+    "Catalogue values only; no open measured source found.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "95-98 % open porosity. (catalogue legacy label: porous)"
+  },
+  "mirror_reflective_glass": {
+   "vhc_range": [
+    1.66,
+    2.269
+   ],
+   "vhc_sources": [
+    "OKE87: glass (2480 kg/m3), heat capacity: 1.660 MJ/(m3 K)",
+    "ASHRAE21-33: Glass, crown (soda-lime): 2470 kg/m3 x 750 J/(kg K) = 1.853",
+    "ISO12524: Glass 2 (soda-lime): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "ASHRAE21-T1: Architectural (soda-lime float) glass: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "ANNEX14: Glass 1: 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass (India, I): 2350 kg/m3 x 880 J/(kg K) = 2.068",
+    "BEPAC: Glass, mirror and float (Netherlands, S): 2500 kg/m3 x 840 J/(kg K) = 2.100",
+    "BEPAC: Glass 4mm clear float (ESP, E): 2500 kg/m3 x 750 J/(kg K) = 1.875",
+    "EPLUS-HOF05: F09 Opaque spandrel glass: 2528 kg/m3 x 880 J/(kg K) = 2.225",
+    "IESVE: Plate-Glass Cladding: 2710 kg/m3 x 837 J/(kg K) = 2.268",
+    "BR443: default cp of glass 750 J/(kg K) (same as ISO), so the ISO/ASHRAE ch.33 values fall below 1.90.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.07,
+    0.55
+   ],
+   "sr_sources": [
+    "EPLUS-GLASS: REF A-D CLEAR/TINT 6MM (front): SR 0.09-0.34",
+    "IESVE: Reflectafloat 0.28; Stopsol 0.20-0.27; Suncool 0.09-0.32; Luxguard 0.07-0.27: SR 0.07-0.32",
+    "CAT: LBNL IGDB reflective glass 0.25-0.55: SR 0.25-0.55 (catalogue citation, not re-verified)",
+    "Reflective coated glazing as the entry describes. Back-silvered household mirrors (which Stage 1 'mirror' points map to) reflect far more of the beam; no SR source was found for them (glass is excluded from Q-HOT/Q-WARM).",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Soda-lime glass; coatings and etching do not change the bulk. (catalogue legacy label: non-porous)"
+  },
+  "mud_plaster_earthen": {
+   "vhc_range": [
+    1.26,
+    1.7
+   ],
+   "vhc_sources": [
+    "CAT: Hall & Allinson 2010 rho 1400-1700 x cp 900-1000: 1400-1700 kg/m3 x 900-1000 J/(kg K) = 1.260-1.700 (catalogue citation, not re-verified)",
+    "BEPAC: Earth, common (ESP, E): 1460 kg/m3 x 879 J/(kg K) = 1.283",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.28,
+    0.4
+   ],
+   "sr_sources": [
+    "not used (includes dark wet soils): OKE87: soils: SR 0.05-0.40",
+    "CAT: earth-tone mineral finish 0.28-0.40: SR 0.28-0.40 (catalogue citation, not re-verified)",
+    "RA79: Desert soil, natural: SR 0.29",
+    "not used (sand surfaces): OKE87: desert: SR 0.20-0.45",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "25-38 % porosity (catalogue). (catalogue legacy label: porous)"
+  },
+  "mudbrick_mesopotamian": {
+   "vhc_range": [
+    1.485,
+    2.28
+   ],
+   "vhc_sources": [
+    "CAT: Dabaieh et al. 2020 rho 1650-1900 x Parra-Saldivar & Batty cp 900-1200: 1650-1900 kg/m3 x 900-1200 J/(kg K) = 1.485-2.280 (catalogue citation, not re-verified)",
+    "BEPAC: Brick, mud (India, I, at 50 C): 1731 kg/m3 x 880 J/(kg K) = 1.523",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.29,
+    0.45
+   ],
+   "sr_sources": [
+    "CAT: light earth-tone 0.35; earthen finish 0.30-0.45: SR 0.30-0.45 (catalogue citation, not re-verified)",
+    "not used (sand surfaces): OKE87: desert: SR 0.20-0.45",
+    "RA79: Desert soil, natural: SR 0.29",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "28-38 % total porosity (catalogue). (catalogue legacy label: porous)"
+  },
+  "natural_linoleum": {
+   "vhc_range": [
+    1.764,
+    2.173
+   ],
+   "vhc_sources": [
+    "BEPAC: Linoleum (NBN, T; Netherlands, S): 1200 kg/m3 x 1470 J/(kg K) = 1.764",
+    "BEPAC: Linoleum tile (DOE-2, D): 1730 kg/m3 x 1256 J/(kg K) = 2.173",
+    "CAT: ASHRAE 'Linoleum' (Kumaran 2002) rho ~1200 x cp ~1590: 1200 kg/m3 x 1590 J/(kg K) = 1.908 (catalogue citation, not re-verified)",
+    "CAT: WUFI 'Linoleum' rho 1180-1250 x cp 1500-1600: 1180-1250 kg/m3 x 1500-1600 J/(kg K) = 1.770-2.000 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.16,
+    0.35
+   ],
+   "sr_sources": [
+    "ETB: Linoleum, red-brown: absorptance 0.84 -> SR 0.16",
+    "CAT: Forbo LRV ~0.35 (proxy): SR 0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Oxidised linseed oil + cork/wood flour, 3-8 % open porosity (catalogue). (catalogue legacy label: semi-porous)"
+  },
+  "paint_matte": {
+   "vhc_range": [
+    0.588,
+    0.924
+   ],
+   "vhc_sources": [
+    "BR443: standard wallboard, density up to 700 kg/m3 x BR443 default cp: 700 kg/m3 x 840 J/(kg K) = 0.588",
+    "BR443: higher density board, up to 900 kg/m3 x BR443 default cp: 900 kg/m3 x 840 J/(kg K) = 0.756",
+    "ISO12524: Gypsum plasterboard: 900 kg/m3 x 1000 J/(kg K) = 0.900",
+    "ASHRAE21-T1: Gypsum or plaster board: 640 kg/m3 x 1150 J/(kg K) = 0.736",
+    "EPLUS-HOF05: G01a 19mm gypsum board: 800 kg/m3 x 1090 J/(kg K) = 0.872",
+    "IESVE: Gypsum Plasterboard: 950 kg/m3 x 840 J/(kg K) = 0.798",
+    "BEPAC: Gypsum or plaster board (DOE-2, D): 800 kg/m3 x 837 J/(kg K) = 0.670",
+    "BEPAC: Gypsum plaster board (ASHRAE, A): 800 kg/m3 x 1088 J/(kg K) = 0.870",
+    "BEPAC: Gypsum plaster board, rho 800-1400 (Netherlands, S): 1100 kg/m3 x 840 J/(kg K) = 0.924",
+    "COATING ENTRY (removed from final enums, not scored): the catalogue stores the substrate's value (gypsum board), so the range is the gypsum-board range. FLAG (citation): the catalogue's note 'ASHRAE HOF 2021 Ch 26 Gypsum or plaster board rho=641, cp=879 -> 564' does not match that table, which gives 640 kg/m3 and 1.15 kJ/(kg K) (0.736).",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.02,
+    0.9
+   ],
+   "sr_sources": [
+    "OKE87: paints: whitewash 0.50-0.90; black 0.02-0.15: SR 0.02-0.90",
+    "RA79: painted walls (wood paneling avocado green 0.15 ... painted slump block pearl white 0.74): SR 0.15-0.74",
+    "BB97: white roof coatings (Table 1): SR 0.74-0.85",
+    "CAT: white acrylic / alkyd paint (LBNL pigment db, CRRC): SR 0.70-0.85 (catalogue citation, not re-verified)",
+    "Colour-dependent: the full published span for paints (black to white).",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": true,
+   "porosity_note": "Coating entry (removed from final enums, never scored). Rule: coatings are ignored, so the class is the substrate's; the catalogue's substrate basis for this entry is gypsum board (porous). The film itself is semi-porous (catalogue). (catalogue legacy label: semi-porous)"
+  },
+  "paint_semigloss": {
+   "vhc_range": [
+    0.588,
+    0.924
+   ],
+   "vhc_sources": [
+    "BR443: standard wallboard, density up to 700 kg/m3 x BR443 default cp: 700 kg/m3 x 840 J/(kg K) = 0.588",
+    "BR443: higher density board, up to 900 kg/m3 x BR443 default cp: 900 kg/m3 x 840 J/(kg K) = 0.756",
+    "ISO12524: Gypsum plasterboard: 900 kg/m3 x 1000 J/(kg K) = 0.900",
+    "ASHRAE21-T1: Gypsum or plaster board: 640 kg/m3 x 1150 J/(kg K) = 0.736",
+    "EPLUS-HOF05: G01a 19mm gypsum board: 800 kg/m3 x 1090 J/(kg K) = 0.872",
+    "IESVE: Gypsum Plasterboard: 950 kg/m3 x 840 J/(kg K) = 0.798",
+    "BEPAC: Gypsum or plaster board (DOE-2, D): 800 kg/m3 x 837 J/(kg K) = 0.670",
+    "BEPAC: Gypsum plaster board (ASHRAE, A): 800 kg/m3 x 1088 J/(kg K) = 0.870",
+    "BEPAC: Gypsum plaster board, rho 800-1400 (Netherlands, S): 1100 kg/m3 x 840 J/(kg K) = 0.924",
+    "COATING ENTRY (removed from final enums, not scored): the catalogue stores the substrate's value (gypsum board), so the range is the gypsum-board range. FLAG (citation): the catalogue's note 'ASHRAE HOF 2021 Ch 26 Gypsum or plaster board rho=641, cp=879 -> 564' does not match that table, which gives 640 kg/m3 and 1.15 kJ/(kg K) (0.736).",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.02,
+    0.9
+   ],
+   "sr_sources": [
+    "OKE87: paints: whitewash 0.50-0.90; black 0.02-0.15: SR 0.02-0.90",
+    "RA79: painted walls (wood paneling avocado green 0.15 ... painted slump block pearl white 0.74): SR 0.15-0.74",
+    "BB97: white roof coatings (Table 1): SR 0.74-0.85",
+    "CAT: white acrylic / alkyd paint (LBNL pigment db, CRRC): SR 0.70-0.85 (catalogue citation, not re-verified)",
+    "Colour-dependent: the full published span for paints (black to white).",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": true,
+   "porosity_note": "Coating entry (removed from final enums, never scored). Rule: coatings are ignored, so the class is the substrate's; the catalogue's substrate basis for this entry is gypsum board (porous). The film itself is semi-porous (catalogue). (catalogue legacy label: semi-porous)"
+  },
+  "painted_concrete_exterior": {
+   "vhc_range": [
+    1.664,
+    2.4
+   ],
+   "vhc_sources": [
+    "ISO12524: medium density concrete 1-3: 1800-2200 kg/m3 x 1000 J/(kg K) = 1.800-2.200",
+    "ISO12524: high density concrete / reinforced concrete (1-2 %): 2300-2400 kg/m3 x 1000 J/(kg K) = 2.300-2.400",
+    "ASHRAE21-T1: Sand and gravel or stone aggregate concretes: 2080-2400 kg/m3 x 800-1000 J/(kg K) = 1.664-2.400",
+    "EPLUS-HOF05: Concrete: sand and gravel or stone aggregate: 2080-2400 kg/m3 x 900 J/(kg K) = 1.872-2.160",
+    "ANNEX14: heavy concrete / heavy reinforced concrete: 2200-2400 kg/m3 x 840 J/(kg K) = 1.848-2.016",
+    "IESVE: Cast Concrete (Dense): 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "IESVE: Cast Concrete: 2000 kg/m3 x 1000 J/(kg K) = 2.000",
+    "EC2: Standard Eurocode 2 concrete: 2200 kg/m3 x 900 J/(kg K) = 1.980",
+    "OKE87: concrete (2400 kg/m3), heat capacity: 2.110 MJ/(m3 K)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.02,
+    0.9
+   ],
+   "sr_sources": [
+    "OKE87: paints: whitewash 0.50-0.90; black 0.02-0.15: SR 0.02-0.90",
+    "RA79: painted walls (wood paneling avocado green 0.15 ... painted slump block pearl white 0.74): SR 0.15-0.74",
+    "BB97: white roof coatings (Table 1): SR 0.74-0.85",
+    "CAT: CRRC white elastomeric/acrylic coatings 0.80-0.87: SR 0.70-0.87 (catalogue citation, not re-verified)",
+    "The visible surface is the paint, so SR is the paint's (colour-dependent).",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Rule: the concrete, not the paint film (the catalogue's class described the film over masked concrete). Concrete: semi-porous (catalogue) or porous (review). (catalogue legacy label: semi-porous)"
+  },
+  "painted_metal_exterior": {
+   "vhc_range": [
+    2.125,
+    4.134
+   ],
+   "vhc_sources": [
+    "ISO12524: steel: 7800 kg/m3 x 450 J/(kg K) = 3.510",
+    "ASHRAE21-33: Steel (mild): 7830 kg/m3 x 500 J/(kg K) = 3.915",
+    "EPLUS-HOF05: F08 Metal surface: 7824 kg/m3 x 500 J/(kg K) = 3.912",
+    "ANNEX14: Steel 1-2: 7800 kg/m3 x 480-530 J/(kg K) = 3.744-4.134",
+    "IESVE: Steel: 7800 kg/m3 x 480 J/(kg K) = 3.744",
+    "BEPAC: Steel (ESP E; Netherlands S): 7800 kg/m3 x 502-505 J/(kg K) = 3.916-3.939",
+    "BEPAC: Aluminium or steel siding (DOE-2, D): 7680 kg/m3 x 418 J/(kg K) = 3.210",
+    "AAU: steel (25 C): 7104 kg/m3 x 500 J/(kg K) = 3.552",
+    "ISO12524: Aluminum: 2800 kg/m3 x 880 J/(kg K) = 2.464",
+    "ASHRAE21-33: Aluminum (alloy 1100): 2740 kg/m3 x 896 J/(kg K) = 2.455",
+    "ANNEX14: Aluminum: 2700 kg/m3 x 880 J/(kg K) = 2.376",
+    "IESVE: Aluminium: 2800 kg/m3 x 896 J/(kg K) = 2.509",
+    "BEPAC: Aluminium (ESP, NBN, SPPS): 2700 kg/m3 x 880 J/(kg K) = 2.376",
+    "INC: Aluminium 6061: 2700 kg/m3 x 896 J/(kg K) = 2.419",
+    "AAU: Aluminum (25 C): 2761 kg/m3 x 770 J/(kg K) = 2.126",
+    "not used (cp 580 is inconsistent with every other Al-alloy value (770-905)): BEPAC: Duraluminium (SPPS): 2800 kg/m3 x 580 J/(kg K) = 1.624",
+    "Steel and aluminium panels are both included; every value is high.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.19,
+    0.9
+   ],
+   "sr_sources": [
+    "EPA08: ENERGY STAR steep-slope metal roofing, initial: SR 0.20-0.90",
+    "ETB: Steel, vitreous enameled green 0.76 / blue 0.80 / dark red 0.81: absorptance 0.76-0.81 -> SR 0.19-0.24",
+    "CAT: CRRC factory-painted metal panels 0.30 (dark bronze) - 0.70 (white): SR 0.30-0.70 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Steel or aluminium sheet; coating ignored. (catalogue legacy label: non-porous)"
+  },
+  "palm_thatch": {
+   "vhc_range": [
+    0.104,
+    0.567
+   ],
+   "vhc_sources": [
+    "CAT: Noor et al. 2013 Nypa frond rho 80-120 x cp ~1300: 80-120 kg/m3 x 1300 J/(kg K) = 0.104-0.156 (catalogue citation, not re-verified)",
+    "ASHRAE21-T1: Straw thatch 240 / Reed thatch 270 (CIBSE 2006; no cp) x straw-board cp 1300-2100 (BEPAC India / Netherlands): 240-270 kg/m3 x 1300-2100 J/(kg K) = 0.312-0.567",
+    "ASHRAE gives thatch densities without cp; the cp range is taken from BEPAC straw-board rows.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.15,
+    0.35
+   ],
+   "sr_sources": [
+    "CAT: dry vegetative surfaces 0.15-0.22; new thatch up to ~0.35: SR 0.15-0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Layered fronds, >50 % voids. (catalogue legacy label: porous)"
+  },
+  "plaster_cement": {
+   "vhc_range": [
+    1.152,
+    1.746
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Cement plaster, sand aggregate: 1860 kg/m3 x 840 J/(kg K) = 1.562",
+    "EPLUS-HOF05: F07 25mm stucco: 1856 kg/m3 x 840 J/(kg K) = 1.559",
+    "EPLUS-HOF05: Concrete: Cement/lime - mortar - and stucco: 1280-1920 kg/m3 x 900 J/(kg K) = 1.152-1.728",
+    "IESVE: Cement Plaster: 1860 kg/m3 x 800 J/(kg K) = 1.488",
+    "IESVE: Cement Mortar - CM01 (DOE-2): 1858 kg/m3 x 837 J/(kg K) = 1.555",
+    "IESVE: Granolithic Render/Screed: 2085 kg/m3 x 837 J/(kg K) = 1.745",
+    "BEPAC: Cement plaster (Netherlands, S): 1762-1900 kg/m3 x 840 J/(kg K) = 1.480-1.596",
+    "BEPAC: Rendering 1-8 % m.c. (ESP, E): 1329-1431 kg/m3 x 1000 J/(kg K) = 1.329-1.431",
+    "IESVE: External Rendering (CIBSE): 1300 kg/m3 x 1000 J/(kg K) = 1.300",
+    "not used (density inconsistent with the DOE-2 stucco record (116 lb/ft3 = 1858 kg/m3); transcription error): IESVE: Stucco - HF-A1: 2659 kg/m3 x 837 J/(kg K) = 2.226",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.27,
+    0.7
+   ],
+   "sr_sources": [
+    "BEPAC: Cement mortar, screed 0.73; Plaster 0.30-0.50: absorptance 0.3-0.73 -> SR 0.27-0.70",
+    "CAT: Doulos et al. 2004: gray cement render ~0.35; white cement render ~0.60: SR 0.30-0.60 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Cement stucco: WUFI 0.24-0.30 m3/m3 open porosity (catalogue), capillary-active; semi-porous or porous. (catalogue legacy label: semi-porous)"
+  },
+  "plaster_lime": {
+   "vhc_range": [
+    1.152,
+    1.728
+   ],
+   "vhc_sources": [
+    "EPLUS-HOF05: Concrete: Cement/lime - mortar - and stucco: 1280-1920 kg/m3 x 900 J/(kg K) = 1.152-1.728",
+    "BEPAC: Cement and lime plastering (Netherlands, S): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "BEPAC: Limestone mortar (NBN, T): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "not used (moist condition (same product)): BEPAC: Limestone mortar, moist (NBN, T): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "CAT: ASHRAE 'Sand/cement/lime plaster, conditioned' 1440 (CIBSE 2006) x cp 840: 1440 kg/m3 x 840 J/(kg K) = 1.210 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.5,
+    0.9
+   ],
+   "sr_sources": [
+    "BEPAC: Plaster: absorptance 0.3-0.5 -> SR 0.50-0.70",
+    "OKE87: whitewash: SR 0.50-0.90",
+    "CAT: Santamouris white lime render 0.70-0.85 (new 0.82, aged 0.65): SR 0.65-0.85 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Lime plaster, ~30 % capillary porosity. (catalogue legacy label: porous)"
+  },
+  "polished_granite_chinese": {
+   "vhc_range": [
+    2.022,
+    2.6
+   ],
+   "vhc_sources": [
+    "EPLUS-HOF05: Calcitic - dolomitic - limestone - marble - and granite 2560 / 2880: 2560-2880 kg/m3 x 790 J/(kg K) = 2.022-2.275",
+    "ISO12524: granite: 2600 kg/m3 x 1000 J/(kg K) = 2.600",
+    "ANNEX14: granite 1-3: 2700-3000 kg/m3 x 840 J/(kg K) = 2.268-2.520",
+    "IESVE: Granite (Red): 2650 kg/m3 x 900 J/(kg K) = 2.385",
+    "BEPAC: Granite (NBN 2875; SPPS 2750; Netherlands 3000): 2750-3000 kg/m3 x 840 J/(kg K) = 2.310-2.520",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.08,
+    0.45
+   ],
+   "sr_sources": [
+    "BEPAC: Stone, Granite (red): absorptance 0.55 -> SR 0.45",
+    "CAT: Doulos et al. 2004: G654 dark 0.08-0.15; G603 light 0.28-0.45: SR 0.08-0.45 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "EN 13755 / ASTM C97: 0.1-0.4 % absorption. (catalogue legacy label: non-porous)"
+  },
+  "polished_sealed_concrete_floor": {
+   "vhc_range": [
+    1.664,
+    2.4
+   ],
+   "vhc_sources": [
+    "ISO12524: medium density concrete 1-3: 1800-2200 kg/m3 x 1000 J/(kg K) = 1.800-2.200",
+    "ISO12524: high density concrete / reinforced concrete (1-2 %): 2300-2400 kg/m3 x 1000 J/(kg K) = 2.300-2.400",
+    "ASHRAE21-T1: Sand and gravel or stone aggregate concretes: 2080-2400 kg/m3 x 800-1000 J/(kg K) = 1.664-2.400",
+    "EPLUS-HOF05: Concrete: sand and gravel or stone aggregate: 2080-2400 kg/m3 x 900 J/(kg K) = 1.872-2.160",
+    "ANNEX14: heavy concrete / heavy reinforced concrete: 2200-2400 kg/m3 x 840 J/(kg K) = 1.848-2.016",
+    "IESVE: Cast Concrete (Dense): 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "IESVE: Cast Concrete: 2000 kg/m3 x 1000 J/(kg K) = 2.000",
+    "EC2: Standard Eurocode 2 concrete: 2200 kg/m3 x 900 J/(kg K) = 1.980",
+    "OKE87: concrete (2400 kg/m3), heat capacity: 2.110 MJ/(m3 K)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.1,
+    0.72
+   ],
+   "sr_sources": [
+    "RA79: Concrete slab, grey, smooth: SR 0.36",
+    "OKE87: concrete: SR 0.10-0.35",
+    "CAT: Levinson et al. 2011 Cool Floors: polished light-gray 0.45-0.55; white-cement 0.65-0.72: SR 0.45-0.72 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "CHANGED from non-porous: rule 'sealed or polished concrete = the concrete, not the sealer'; the catalogue's class described the densifier/sealer. Concrete: semi-porous (catalogue) or porous (review). (catalogue legacy label: non-porous)"
+  },
+  "rammed_earth": {
+   "vhc_range": [
+    1.044,
+    2.148
+   ],
+   "vhc_sources": [
+    "CAT: Stefan et al. 2023 rho 1490-2150 x cp 701-999: 1490-2150 kg/m3 x 701-999 J/(kg K) = 1.044-2.148 (catalogue citation, not re-verified)",
+    "BEPAC: Earth, common (ESP, E): 1460 kg/m3 x 879 J/(kg K) = 1.283",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.2,
+    0.35
+   ],
+   "sr_sources": [
+    "CAT: Levinson & Akbari 2002 red-brown mineral soils 0.20-0.35: SR 0.20-0.35 (catalogue citation, not re-verified)",
+    "RA79: Desert soil, natural: SR 0.29",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "23-40 % open porosity (catalogue). (catalogue legacy label: porous)"
+  },
+  "rubber_flooring": {
+   "vhc_range": [
+    1.15,
+    3.2
+   ],
+   "vhc_sources": [
+    "ISO12524: Rubber / hard rubber: 1200 kg/m3 x 1400 J/(kg K) = 1.680",
+    "ISO12524: EPDM: 1150 kg/m3 x 1000 J/(kg K) = 1.150",
+    "ASHRAE21-33: Rubber, vulcanized, soft: 1100 kg/m3 x 2000 J/(kg K) = 2.200",
+    "BEPAC: Rubber (NBN, T): 1500 kg/m3 x 1470 J/(kg K) = 2.205",
+    "BEPAC: Rubber, rho 1200-1500 (Netherlands, S): 1350 kg/m3 x 1470 J/(kg K) = 1.984",
+    "BEPAC: Rubber tiles (ESP, E): 1600 kg/m3 x 2000 J/(kg K) = 3.200",
+    "CAT: ASHRAE 'Rubber tile, 1.0 in.' 1906 x cp ~1382: 1906 kg/m3 x 1382 J/(kg K) = 2.634 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.06,
+    0.35
+   ],
+   "sr_sources": [
+    "ETB: Soft rubber, gray: absorptance 0.65 -> SR 0.35",
+    "CAT: CRRC dark EPDM 0.06-0.10: SR 0.06-0.10 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Vulcanised rubber, <2 % porosity. (catalogue legacy label: non-porous)"
+  },
+  "shoji_screen_washi": {
+   "vhc_range": [
+    0.56,
+    1.209
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Laminated paperboard: 480 kg/m3 x 1380 J/(kg K) = 0.662",
+    "ASHRAE21-T1: Homogeneous board from repulped paper: 480 kg/m3 x 1170 J/(kg K) = 0.562",
+    "ASHRAE21-33: Paper: 930 kg/m3 x 1300 J/(kg K) = 1.209",
+    "ASHRAE21-T1: Western red cedar / Spruce (lattice frame): 350-400 kg/m3 x 1600-1700 J/(kg K) = 0.560-0.680 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "not used (area-weighted assembly value, not a material value): CAT: area-weighted panel: 15 % softwood frame + 85 % paper: 0.450 MJ/(m3 K) (catalogue citation, not re-verified)",
+    "FLAG: catalogue value 0.45 is an area-weighted assembly; the materials are paper (washi; no density source found, paperboard rows used) and a softwood frame. Both bands are reachable.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.55,
+    0.75
+   ],
+   "sr_sources": [
+    "CAT: Kamata & Kuwasawa 2014 washi hemispherical reflectance 0.55-0.65: SR 0.55-0.65 (catalogue citation, not re-verified)",
+    "BEPAC: Paper (white, bond): absorptance 0.25-0.28 -> SR 0.72-0.75",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Washi paper and softwood frame are both absorbent. (catalogue legacy label: porous)"
+  },
+  "softwood_pine": {
+   "vhc_range": [
+    0.64,
+    1.122
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Southern pine 570-660; Southern yellow pine 500; Eastern white pine 400: 400-660 kg/m3 x 1600-1700 J/(kg K) = 0.640-1.122 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "EPLUS-HOF05: Southern Pine - 25mm: 615 kg/m3 x 1630 J/(kg K) = 1.002",
+    "EPLUS-HOF05: Softwood - 25mm: 496 kg/m3 x 1630 J/(kg K) = 0.808",
+    "ISO12524: Timber 1 (softwood): 500 kg/m3 x 1600 J/(kg K) = 0.800",
+    "BR443: timber/softwood typical density 500 x BR443 timber cp: 500 kg/m3 x 1600 J/(kg K) = 0.800",
+    "BEPAC: Fir, pine etc. (ASHRAE, A) / Softwood (DOE-2, D): 512 kg/m3 x 1382 J/(kg K) = 0.708",
+    "BEPAC: Resinous wood, dry (NBN, T): 525 kg/m3 x 1880 J/(kg K) = 0.987",
+    "BEPAC: Softwood (Netherlands, S): 550 kg/m3 x 1880 J/(kg K) = 1.034",
+    "not used (cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC): BEPAC: Softwood (ESP, E): 630 kg/m3 x 2760 J/(kg K) = 1.739",
+    "not used (cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC): BEPAC: Pine, fir / Pitchpine (SPPS): 424-649 kg/m3 x 2120-3920 J/(kg K) = 0.899-2.544",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.28,
+    0.42
+   ],
+   "sr_sources": [
+    "CAT: Santamouris: unfinished pine ~0.40 (new 0.42, aged 0.30): SR 0.30-0.42 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Softwood with resin canals, ~65 % voids (catalogue). (catalogue legacy label: porous)"
+  },
+  "softwood_spruce": {
+   "vhc_range": [
+    0.592,
+    0.85
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Spruce 400; Hem/fir, spruce/pine/fir 390-500: 390-500 kg/m3 x 1600-1700 J/(kg K) = 0.624-0.850 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "EPLUS-HOF05: Hem-Fir - Spruce-Pine-Fir - 25mm: 447 kg/m3 x 1630 J/(kg K) = 0.729",
+    "FPL99: Spruce black / red / sitka / engelmann / white, 12 % humidity: 370-430 kg/m3 x 1600 J/(kg K) = 0.592-0.688",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.28,
+    0.48
+   ],
+   "sr_sources": [
+    "CAT: light softwood ~0.45 (new 0.48, aged 0.32): SR 0.32-0.48 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "~73 % voids (catalogue). (catalogue legacy label: porous)"
+  },
+  "soil_earth": {
+   "vhc_range": [
+    1.216,
+    3.1
+   ],
+   "vhc_sources": [
+    "ASHRAE21-33: Sand: 1520 kg/m3 x 800 J/(kg K) = 1.216",
+    "BEPAC: Earth, common (ESP, E): 1460 kg/m3 x 879 J/(kg K) = 1.283",
+    "BEPAC: Alluvial clay, 40 % sands (India, I): 1958 kg/m3 x 840 J/(kg K) = 1.645",
+    "BEPAC: Black cotton clay (India, I): 1683-1899 kg/m3 x 880 J/(kg K) = 1.481-1.671",
+    "IESVE: Soil: 1842 kg/m3 x 837 J/(kg K) = 1.542",
+    "IESVE: Cultivated sandy soil 12.5-25 % moisture: 1800-2000 kg/m3 x 1190-1480 J/(kg K) = 2.142-2.960",
+    "IESVE: Cultivated clay soil 12.5-25 % moisture: 1800-2000 kg/m3 x 1250-1550 J/(kg K) = 2.250-3.100",
+    "IESVE: London Clay: 1900 kg/m3 x 1000 J/(kg K) = 1.900",
+    "not used (organic peat, not the mineral soil the entry describes): IESVE: Cultivated peat soil 133-366 % moisture: 700-1100 kg/m3 x 3300-3650 J/(kg K) = 2.310-4.015",
+    "CAT: ASHRAE HOF 2021 ch.26 'Soils' (Salomone & Marlowe 1989): dry loam: 1500 kg/m3 x 900 J/(kg K) = 1.350 (catalogue citation, not re-verified)",
+    "CAT: ASHRAE HOF 2021 ch.26 'Soils': moist soil at 25 % gravimetric water ~2.4: 2.400 MJ/(m3 K) (catalogue citation, not re-verified)",
+    "Water content dominates: dry mineral soils are medium, moist soils high. Volcanic andosols (catalogue region note, ~0.6) were not sourced.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.05,
+    0.4
+   ],
+   "sr_sources": [
+    "OKE87: soils (dark wet to light dry): SR 0.05-0.40",
+    "RA79: Desert soil, natural: SR 0.29",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Natural soils 35-55 % total porosity. (catalogue legacy label: porous)"
+  },
+  "stabilised_earth_tile": {
+   "vhc_range": [
+    1.548,
+    1.72
+   ],
+   "vhc_sources": [
+    "CAT: Morel et al. 2007 rho 1800-2000 x cp ~860: 1800-2000 kg/m3 x 860 J/(kg K) = 1.548-1.720 (catalogue citation, not re-verified)",
+    "Only the catalogue's source.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.32,
+    0.45
+   ],
+   "sr_sources": [
+    "CAT: light earth-tone masonry 0.32-0.45: SR 0.32-0.45 (catalogue citation, not re-verified)",
+    "RA79: tan / buff slump block 0.39-0.43: SR 0.39-0.43",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "20-30 % porosity at 5-8 % cement (catalogue). (catalogue legacy label: porous)"
+  },
+  "stainless_steel": {
+   "vhc_range": [
+    3.634,
+    3.95
+   ],
+   "vhc_sources": [
+    "ISO12524: stainless steel: 7900 kg/m3 x 460 J/(kg K) = 3.634",
+    "BEPAC: Stainless steel, 5-20 % Ni (SPPS): 7850-8000 kg/m3 x 480 J/(kg K) = 3.768-3.840",
+    "INC: Stainless steel AISI 304: 7900 kg/m3 x 477 J/(kg K) = 3.768",
+    "INC: Stainless steel AISI 316: 8238 kg/m3 x 468 J/(kg K) = 3.855",
+    "CAT: 304 stainless rho 7900 x cp ~500 (attributed to ASHRAE ch.33 Table 3, which has no stainless row): 7900 kg/m3 x 500 J/(kg K) = 3.950 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.5,
+    0.8
+   ],
+   "sr_sources": [
+    "BEPAC: Steel (unoxidised/polished/stainless): absorptance 0.2 -> SR 0.80",
+    "CAT: brushed stainless 0.50-0.60 (attributed to ASHRAE ch.26 Table 2, an air-space table): SR 0.50-0.60 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Austenitic stainless steel. (catalogue legacy label: non-porous)"
+  },
+  "steel_structural": {
+   "vhc_range": [
+    3.21,
+    4.134
+   ],
+   "vhc_sources": [
+    "ISO12524: steel: 7800 kg/m3 x 450 J/(kg K) = 3.510",
+    "ASHRAE21-33: Steel (mild): 7830 kg/m3 x 500 J/(kg K) = 3.915",
+    "EPLUS-HOF05: F08 Metal surface: 7824 kg/m3 x 500 J/(kg K) = 3.912",
+    "ANNEX14: Steel 1-2: 7800 kg/m3 x 480-530 J/(kg K) = 3.744-4.134",
+    "IESVE: Steel: 7800 kg/m3 x 480 J/(kg K) = 3.744",
+    "BEPAC: Steel (ESP E; Netherlands S): 7800 kg/m3 x 502-505 J/(kg K) = 3.916-3.939",
+    "BEPAC: Aluminium or steel siding (DOE-2, D): 7680 kg/m3 x 418 J/(kg K) = 3.210",
+    "AAU: steel (25 C): 7104 kg/m3 x 500 J/(kg K) = 3.552",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.15,
+    0.6
+   ],
+   "sr_sources": [
+    "BEPAC: Iron (polished/bright) 0.40-0.65; heavily rusted 0.737: absorptance 0.4-0.737 -> SR 0.26-0.60",
+    "ETB: Steel, vitreous enameled green / blue / dark red: absorptance 0.76-0.81 -> SR 0.19-0.24",
+    "CAT: painted steel ~0.35; unpainted weathered mill scale 0.15-0.25: SR 0.15-0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Dense steel. (catalogue legacy label: non-porous)"
+  },
+  "stone_basalt_volcanic_mena": {
+   "vhc_range": [
+    2.415,
+    2.85
+   ],
+   "vhc_sources": [
+    "ISO12524: basalt: 2850 kg/m3 x 1000 J/(kg K) = 2.850",
+    "BEPAC: Basalt (NBN 2875; SPPS 2900; Netherlands 3000): 2875-3000 kg/m3 x 840 J/(kg K) = 2.415-2.520",
+    "CAT: ASHRAE 'Basalt, glass, mica' rho 2940 x cp 840: 2940 kg/m3 x 840 J/(kg K) = 2.470 (catalogue citation, not re-verified)",
+    "not used (vesicular lava, not the dense basalt ashlar described): ISO12524: porous lava: 1600 kg/m3 x 1000 J/(kg K) = 1.600",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.05,
+    0.21
+   ],
+   "sr_sources": [
+    "BEPAC: Stone, Slate (dark stone analog): absorptance 0.79-0.93 -> SR 0.07-0.21",
+    "CAT: very dark stone 0.05-0.12: SR 0.05-0.12 (catalogue citation, not re-verified)",
+    "No measured SR of basalt found; dark-stone analog and catalogue values.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Dense basalt, <2 % total porosity. (catalogue legacy label: non-porous)"
+  },
+  "stone_coral_cut": {
+   "vhc_range": [
+    1.008,
+    1.6
+   ],
+   "vhc_sources": [
+    "CAT: Farid et al. 2020 rho 1200-1600 x ASHRAE limestone cp 840: 1200-1600 kg/m3 x 840 J/(kg K) = 1.008-1.344 (catalogue citation, not re-verified)",
+    "ISO12524: light sedimentary rock: 1500 kg/m3 x 1000 J/(kg K) = 1.500",
+    "ISO12524: extra soft limestone: 1600 kg/m3 x 1000 J/(kg K) = 1.600",
+    "ASHRAE21-33: Limestone (1650 kg/m3): 1650 kg/m3 x 909 J/(kg K) = 1.500",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.45,
+    0.67
+   ],
+   "sr_sources": [
+    "BEPAC: Stone, Limestone: absorptance 0.33-0.53 -> SR 0.47-0.67",
+    "ETB: Limestone, light: absorptance 0.35 -> SR 0.65",
+    "CAT: cream/pale limestone 0.45-0.55: SR 0.45-0.55 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "35-55 % porosity (catalogue). (catalogue legacy label: porous)"
+  },
+  "stone_flagstone": {
+   "vhc_range": [
+    1.516,
+    2.6
+   ],
+   "vhc_sources": [
+    "ISO12524: silica sandstone: 2600 kg/m3 x 1000 J/(kg K) = 2.600",
+    "EPLUS-HOF05: Quartzitic and sandstone 1920-2880: 1920-2880 kg/m3 x 790 J/(kg K) = 1.517-2.275",
+    "IESVE: Sandstone: 2200 kg/m3 x 712 J/(kg K) = 1.566",
+    "BEPAC: Sandstone, rho 2000-2300 (SBR, SPPS, Netherlands): 2150 kg/m3 x 840 J/(kg K) = 1.806",
+    "ANNEX14: hard stone 2-3: 2200-2350 kg/m3 x 840 J/(kg K) = 1.848-1.974",
+    "CAT: EnergyPlus 'Quartzitic and sandstone 2240' (catalogue reads cp 840; the dataset has 790): 2240 kg/m3 x 840 J/(kg K) = 1.882 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.2,
+    0.46
+   ],
+   "sr_sources": [
+    "OKE87: stone: SR 0.20-0.35",
+    "BEPAC: Stone, Sandstone: absorptance 0.54-0.76 -> SR 0.24-0.46",
+    "ETB: Sandstone, light grey 0.62; red 0.73: absorptance 0.62-0.73 -> SR 0.27-0.38",
+    "CAT: LBNL sandstone/flagstone 0.25-0.35: SR 0.25-0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": true,
+   "porosity_note": "Sandstone/limestone flags 10-25 % (catalogue); York stone ~8 % (semi-porous). (catalogue legacy label: porous)"
+  },
+  "stone_granite": {
+   "vhc_range": [
+    2.022,
+    2.6
+   ],
+   "vhc_sources": [
+    "EPLUS-HOF05: Calcitic - dolomitic - limestone - marble - and granite 2560 / 2880: 2560-2880 kg/m3 x 790 J/(kg K) = 2.022-2.275",
+    "ISO12524: granite: 2600 kg/m3 x 1000 J/(kg K) = 2.600",
+    "ANNEX14: granite 1-3: 2700-3000 kg/m3 x 840 J/(kg K) = 2.268-2.520",
+    "IESVE: Granite (Red): 2650 kg/m3 x 900 J/(kg K) = 2.385",
+    "BEPAC: Granite (NBN 2875; SPPS 2750; Netherlands 3000): 2750-3000 kg/m3 x 840 J/(kg K) = 2.310-2.520",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.2,
+    0.45
+   ],
+   "sr_sources": [
+    "BEPAC: Stone, Granite (red): absorptance 0.55 -> SR 0.45",
+    "ETB: Granite, reddish: absorptance 0.55 -> SR 0.45",
+    "CAT: polished gray granite ~0.20; flamed/honed 0.25-0.30: SR 0.20-0.30 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "USGS 0.4-1.5 % effective porosity; ASTM C97 <=0.4 % absorption. (catalogue legacy label: non-porous)"
+  },
+  "stone_limestone": {
+   "vhc_range": [
+    1.264,
+    2.6
+   ],
+   "vhc_sources": [
+    "ISO12524: extra soft ... extra hard limestone: 1600-2600 kg/m3 x 1000 J/(kg K) = 1.600-2.600",
+    "ASHRAE21-T1: Limestone (Kumaran 2002): 2400-2600 kg/m3 x 840 J/(kg K) = 2.016-2.184",
+    "ASHRAE21-33: Limestone: 1650 kg/m3 x 909 J/(kg K) = 1.500",
+    "EPLUS-HOF05: Calcitic - dolomitic - limestone - marble - and granite 1600-2880: 1600-2880 kg/m3 x 790 J/(kg K) = 1.264-2.275",
+    "BEPAC: Limestone (ESP, E): 2180 kg/m3 x 720 J/(kg K) = 1.570",
+    "BEPAC: Limestone (Netherlands, S): 2750 kg/m3 x 840 J/(kg K) = 2.310",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.35,
+    0.67
+   ],
+   "sr_sources": [
+    "BEPAC: Stone, Limestone: absorptance 0.33-0.53 -> SR 0.47-0.67",
+    "ETB: Limestone, light 0.35; dark 0.50: absorptance 0.35-0.5 -> SR 0.50-0.65",
+    "CAT: Indiana limestone ~0.43 (new 0.45, aged 0.35): SR 0.35-0.45 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "5-25 % porosity by density class (catalogue): soft limestones porous, Kota-type non-porous. (catalogue legacy label: semi-porous)"
+  },
+  "stone_marble": {
+   "vhc_range": [
+    2.022,
+    2.8
+   ],
+   "vhc_sources": [
+    "EPLUS-HOF05: Calcitic - dolomitic - limestone - marble - and granite 2560 / 2880: 2560-2880 kg/m3 x 790 J/(kg K) = 2.022-2.275",
+    "ASHRAE21-33: Marble: 2600 kg/m3 x 880 J/(kg K) = 2.288",
+    "ISO12524: marble: 2800 kg/m3 x 1000 J/(kg K) = 2.800",
+    "ANNEX14: marble: 2750 kg/m3 x 840 J/(kg K) = 2.310",
+    "IESVE: Marble (White): 2600 kg/m3 x 802 J/(kg K) = 2.085",
+    "BEPAC: Marble (Netherlands, S): 2750 kg/m3 x 840 J/(kg K) = 2.310",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.34,
+    0.56
+   ],
+   "sr_sources": [
+    "BEPAC: Stone, Marble: absorptance 0.44-0.592 -> SR 0.41-0.56",
+    "ETB: Marble, white 0.44; dark 0.66: absorptance 0.44-0.66 -> SR 0.34-0.56",
+    "CAT: Doulos et al. 2004 polished white marble ~0.55 (aged 0.45): SR 0.45-0.55 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "ASTM C503: <=0.20 % absorption. (catalogue legacy label: non-porous)"
+  },
+  "stone_slate": {
+   "vhc_range": [
+    2.033,
+    2.42
+   ],
+   "vhc_sources": [
+    "ISO12524: slate: 2400 kg/m3 x 1000 J/(kg K) = 2.400",
+    "IESVE: Slate Tiles: 2700 kg/m3 x 753 J/(kg K) = 2.033",
+    "IESVE: Slate - SL01 (DOE-2): 1602 kg/m3 x 1464 J/(kg K) = 2.345",
+    "BEPAC: Slate (India, I, at 50 C): 2750 kg/m3 x 840 J/(kg K) = 2.310",
+    "EPLUS-HOF05: F14 Slate or tile: 1920 kg/m3 x 1260 J/(kg K) = 2.419",
+    "OKE87: slate (2690 kg/m3), heat capacity: 2.060 MJ/(m3 K)",
+    "CAT: solid slate rho 2770 x cp 760 (attributed to ASHRAE ch.33 Table 3, which has no slate row): 2770 kg/m3 x 760 J/(kg K) = 2.105 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.07,
+    0.21
+   ],
+   "sr_sources": [
+    "OKE87: slate: SR 0.10",
+    "BEPAC: Stone, Slate: absorptance 0.79-0.93 -> SR 0.07-0.21",
+    "ETB: Slate, blue grey: absorptance 0.87 -> SR 0.13",
+    "CAT: dark slate 0.08-0.15: SR 0.08-0.15 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "ASTM C121/C629: 0.25-0.45 % absorption. (catalogue legacy label: non-porous)"
+  },
+  "straw_bale": {
+   "vhc_range": [
+    0.12,
+    0.216
+   ],
+   "vhc_sources": [
+    "CAT: Tlaiji et al. 2022 rho 80-120 x cp 1500-1800: 80-120 kg/m3 x 1500-1800 J/(kg K) = 0.120-0.216 (catalogue citation, not re-verified)",
+    "Only the catalogue's source (Johra 2021 lists bale densities 63-150 kg/m3 without cp).",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.15,
+    0.65
+   ],
+   "sr_sources": [
+    "CAT: fresh lime plaster on straw bale 0.50-0.65: SR 0.50-0.65 (catalogue citation, not re-verified)",
+    "CAT: dry vegetative matter 0.15-0.35 (catalogue thatch): SR 0.15-0.35 (catalogue citation, not re-verified)",
+    "Bare straw to the lime render the catalogue describes.",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "~90 % inter-stem voids. (catalogue legacy label: porous)"
+  },
+  "tadelakt": {
+   "vhc_range": [
+    1.152,
+    1.728
+   ],
+   "vhc_sources": [
+    "EPLUS-HOF05: Concrete: Cement/lime - mortar - and stucco: 1280-1920 kg/m3 x 900 J/(kg K) = 1.152-1.728",
+    "BEPAC: Cement and lime plastering (Netherlands, S): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "BEPAC: Limestone mortar (NBN, T): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "not used (moist condition (same product)): BEPAC: Limestone mortar, moist (NBN, T): 1600 kg/m3 x 840 J/(kg K) = 1.344",
+    "CAT: Lanas & Alvarez 2003 rho ~1820 x Assael et al. 2010 cp ~900: 1820 kg/m3 x 900 J/(kg K) = 1.638 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.22,
+    0.62
+   ],
+   "sr_sources": [
+    "CAT: burnished lime: light ~0.62, ochre ~0.35, deep red ~0.22: SR 0.22-0.62 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "CHANGED from non-porous: the burnish and olive-oil soap (calcium stearate) are a surface seal, which the rule ignores; the bulk lime matrix has 15-22 % porosity (catalogue). Lime plaster is also keyed porous. (catalogue legacy label: non-porous)"
+  },
+  "tatami_mat": {
+   "vhc_range": [
+    0.292,
+    0.383
+   ],
+   "vhc_sources": [
+    "CAT: Tanaka et al. 2006 composite rho*cp 0.30-0.38; straw-core doko rho 130-170 x cp 2250: 130-170 kg/m3 x 2250 J/(kg K) = 0.292-0.383 (catalogue citation, not re-verified)",
+    "Only the catalogue's sources.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.3,
+    0.45
+   ],
+   "sr_sources": [
+    "CAT: pale cellulosic surface 0.45; weathered ~0.30: SR 0.30-0.45 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Compressed rice straw, 65-78 % voids. (catalogue legacy label: porous)"
+  },
+  "terrazzo_floor": {
+   "vhc_range": [
+    1.76,
+    2.023
+   ],
+   "vhc_sources": [
+    "EPLUS-HOF05: F18 Terrazzo: 2560 kg/m3 x 790 J/(kg K) = 2.022",
+    "IESVE: Terrazzo - TZ01 (DOE-2): 2243 kg/m3 x 837 J/(kg K) = 1.877",
+    "CAT: typical installed rho ~2200 x cp ~800 (ASHRAE 2021 prints terrazzo cp 0.80): 2200 kg/m3 x 800 J/(kg K) = 1.760 (catalogue citation, not re-verified)",
+    "CAT: 70 % aggregate + 30 % cement: rho ~2350 x cp ~810: 2350 kg/m3 x 810 J/(kg K) = 1.903 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.34,
+    0.65
+   ],
+   "sr_sources": [
+    "BEPAC: Stone, Marble (chips): absorptance 0.44-0.592 -> SR 0.41-0.56",
+    "ETB: Marble, white 0.44; dark 0.66: absorptance 0.44-0.66 -> SR 0.34-0.56",
+    "CAT: LBNL Cool Floors polished terrazzo 0.50-0.65: SR 0.50-0.65 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "CHANGED from non-porous: the catalogue's class described the polish and sealer; the bulk cement-matrix terrazzo absorbs like concrete (semi-porous); epoxy-matrix terrazzo is non-porous. (catalogue legacy label: non-porous)"
+  },
+  "thatch": {
+   "vhc_range": [
+    0.21,
+    0.567
+   ],
+   "vhc_sources": [
+    "CAT: Dimitrijeva-Kajaca & Iljins 2011 rho 150-250 x cp ~1400: 150-250 kg/m3 x 1400 J/(kg K) = 0.210-0.350 (catalogue citation, not re-verified)",
+    "ASHRAE21-T1: Straw thatch 240 / Reed thatch 270 (CIBSE 2006; no cp) x straw-board cp 1300-2100 (BEPAC India / Netherlands): 240-270 kg/m3 x 1300-2100 J/(kg K) = 0.312-0.567",
+    "not used (cp 180 J/(kg K) is an evident misprint): BEPAC: Straw thatch (ESP, E): 240 kg/m3 x 180 J/(kg K) = 0.043",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.15,
+    0.35
+   ],
+   "sr_sources": [
+    "CAT: dry vegetative matter: new golden ~0.35, weathered 0.15-0.20: SR 0.15-0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "~85 % inter-stem voids. (catalogue legacy label: porous)"
+  },
+  "thermally_modified_wood": {
+   "vhc_range": [
+    0.532,
+    0.72
+   ],
+   "vhc_sources": [
+    "CAT: Borrega & Karenlampi 2008 post-treatment rho 380-450 x FPL10 Table 4-8 cp 1.4 (5 % MC) - 1.6 (12 % MC): 380-450 kg/m3 x 1400-1600 J/(kg K) = 0.532-0.720 (catalogue citation, not re-verified)",
+    "CAT: catalogue representative rho 400 x cp 1550: 400 kg/m3 x 1550 J/(kg K) = 0.620 (catalogue citation, not re-verified)",
+    "Thermally modified wood equilibrates at ~4-7 % MC, hence cp 1.4-1.6. The upper end reaches 0.72 exactly; the borderline status rests on the catalogue's cited density.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.15,
+    0.28
+   ],
+   "sr_sources": [
+    "CAT: dark-medium brown wood 0.15-0.28: SR 0.15-0.28 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Thermal modification lowers uptake (6-12 % by mass, catalogue); untreated softwood is porous. (catalogue legacy label: semi-porous)"
+  },
+  "timber_decking": {
+   "vhc_range": [
+    0.56,
+    1.122
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Western red cedar 350; California redwood 390-450: 350-450 kg/m3 x 1600-1700 J/(kg K) = 0.560-0.765 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "ASHRAE21-T1: Southern pine (pressure-treated decking species): 570-660 kg/m3 x 1600-1700 J/(kg K) = 0.912-1.122 (cp: FPL10 Table 4-8, 12 % MC; ASHRAE's wood cp 1.63 lies inside)",
+    "CAT: Southern yellow pine 497 x cp 1633: 497 kg/m3 x 1633 J/(kg K) = 0.812 (catalogue citation, not re-verified)",
+    "Decking species named by the catalogue (pine, cedar, redwood); tropical hardwood decks have their own entries.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.25,
+    0.4
+   ],
+   "sr_sources": [
+    "CAT: new treated pine ~0.40; weathered decking ~0.25: SR 0.25-0.40 (catalogue citation, not re-verified)",
+    "RA79: Shake cedar wood shingles, new, oiled / unoiled: SR 0.28-0.32",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Softwood decking boards. (catalogue legacy label: porous)"
+  },
+  "tropical_hardwood_ipe": {
+   "vhc_range": [
+    1.64,
+    2.052
+   ],
+   "vhc_sources": [
+    "FPL10: Ipe average density 1,025 kg/m3 at 12 % MC (ch. 2) x Table 4-8 cp: 1025 kg/m3 x 1600-1700 J/(kg K) = 1.640-1.742",
+    "FPL10: Ipe basic SG 0.92 (Table 5-3b) -> SG 1.078 at 12 % MC (Eq. 4-11) -> 1,207 kg/m3 x Table 4-8 cp: 1207 kg/m3 x 1600-1700 J/(kg K) = 1.931-2.052",
+    "CAT: rho 1070 x cp 1700 (attributed to FPL 'Table 4-3a', which does not tabulate density): 1070 kg/m3 x 1700 J/(kg K) = 1.819 (catalogue citation, not re-verified)",
+    "FPL's own two figures (1,025 average vs 1,207 from SG 0.92) bracket the density; the dense end is high.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.15,
+    0.22
+   ],
+   "sr_sources": [
+    "CAT: dark wood 0.15-0.22 (Doulos et al. 2004): SR 0.15-0.22 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": true,
+   "porosity_note": "FPL10: 'The heartwood is impermeable' (ipe); wood is otherwise keyed porous. (catalogue legacy label: non-porous)"
+  },
+  "tropical_hardwood_merbau": {
+   "vhc_range": [
+    1.28,
+    1.53
+   ],
+   "vhc_sources": [
+    "FPL10: Merbau ~800 kg/m3 at 12 % MC (ch. 2; basic SG 0.64 gives 798 by Eq. 4-11) x Table 4-8 cp: 800 kg/m3 x 1600-1700 J/(kg K) = 1.280-1.360",
+    "CAT: Intsia bijuga rho 800-900 x cp 1700: 800-900 kg/m3 x 1700 J/(kg K) = 1.360-1.530 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.18,
+    0.26
+   ],
+   "sr_sources": [
+    "CAT: dark-medium wood 0.18-0.26: SR 0.18-0.26 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Dense tropical hardwood, 8-12 % 24 h absorption (catalogue); wood is otherwise keyed porous. (catalogue legacy label: semi-porous)"
+  },
+  "tropical_hardwood_teak": {
+   "vhc_range": [
+    1.026,
+    1.174
+   ],
+   "vhc_sources": [
+    "FPL10: Teak basic SG 0.55 (Table 5-3b) -> ~675 kg/m3 at 12 % MC (Eq. 4-11) x Table 4-8 cp: 675 kg/m3 x 1600-1700 J/(kg K) = 1.080-1.147",
+    "CAT: Tectona grandis rho 630-720 x cp 1630: 630-720 kg/m3 x 1630 J/(kg K) = 1.027-1.174 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.3,
+    0.4
+   ],
+   "sr_sources": [
+    "CAT: medium-tone wood 0.30-0.40: SR 0.30-0.40 (catalogue citation, not re-verified)",
+    "WG66: Wood (freshly planed): SR 0.40",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Oily, low-absorption hardwood, 6-9 % 24 h absorption (catalogue); wood is otherwise porous. (catalogue legacy label: semi-porous)"
+  },
+  "uk_dense_engineering_brick": {
+   "vhc_range": [
+    1.64,
+    1.92
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Brick, fired clay 2240-2400: 2240-2400 kg/m3 x 800 J/(kg K) = 1.792-1.920",
+    "EPLUS-HOF05: Brick - fired clay 2240-2400 kg/m3: 2240-2400 kg/m3 x 790 J/(kg K) = 1.770-1.896",
+    "ANNEX14: heavy brick: 2100 kg/m3 x 840 J/(kg K) = 1.764",
+    "CAT: CIBSE Guide A dense clay brick rho 2100 x cp 800: 2100 kg/m3 x 800 J/(kg K) = 1.680 (catalogue citation, not re-verified)",
+    "CAT: Hammond & Jones ICE rho 2050-2400 x cp 800: 2050-2400 kg/m3 x 800 J/(kg K) = 1.640-1.920 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.08,
+    0.37
+   ],
+   "sr_sources": [
+    "ETB: Brick, blue: absorptance 0.89 -> SR 0.11",
+    "BEPAC: Brick (dark): absorptance 0.63-0.89 -> SR 0.11-0.37",
+    "CAT: Staffordshire blue ~0.08; Accrington red ~0.22: SR 0.08-0.22 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "CHANGED from non-porous: BS 3921 Class A allows up to 4.5 % absorption (~9 % open porosity by volume, catalogue), so the body is not impermeable; the 'engineering-brick convention' (damp-proof-course use) keeps non-porous credible. (catalogue legacy label: non-porous)"
+  },
+  "vinyl_lvt_linoleum": {
+   "vhc_range": [
+    1.251,
+    2.38
+   ],
+   "vhc_sources": [
+    "ISO12524: Plastic (floor covering): 1700 kg/m3 x 1400 J/(kg K) = 2.380",
+    "ISO12524: PVC 1: 1390 kg/m3 x 900 J/(kg K) = 1.251",
+    "BEPAC: PVC tiles (NBN, T): 1200 kg/m3 x 1470 J/(kg K) = 1.764",
+    "BEPAC: Linoleum (NBN, T; Netherlands, S): 1200 kg/m3 x 1470 J/(kg K) = 1.764",
+    "BEPAC: Linoleum tile (DOE-2, D): 1730 kg/m3 x 1256 J/(kg K) = 2.173",
+    "not used (a cork-based tile density; vinyl, LVT and linoleum are 1200-2000 kg/m3): CAT: ASHRAE 'Linoleum/cork tile, 1/4 in.' 465 kg/m3 x cp ~1593: 465 kg/m3 x 1593 J/(kg K) = 0.741 (catalogue citation, not re-verified)",
+    "FLAG: catalogue value 0.741 comes from ASHRAE's 'Linoleum/cork tile' row (465 kg/m3), which is not representative of vinyl, LVT or linoleum (1200-2000 kg/m3); the catalogue value lies outside the range.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.16,
+    0.35
+   ],
+   "sr_sources": [
+    "ETB: Linoleum, red-brown: absorptance 0.84 -> SR 0.16",
+    "CAT: IES resilient flooring luminous reflectance ~0.25 (proxy): SR 0.20-0.28 (catalogue citation, not re-verified)",
+    "CAT: Forbo linoleum LRV ~0.35 (proxy): SR 0.35 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Sheet vinyl / LVT <1 % (non-porous); linoleum 5-10 % (semi-porous) (catalogue). (catalogue legacy label: semi-porous)"
+  },
+  "vinyl_siding": {
+   "vhc_range": [
+    1.24,
+    1.764
+   ],
+   "vhc_sources": [
+    "ISO12524: PVC 1-2: 1390-1500 kg/m3 x 900-960 J/(kg K) = 1.251-1.440",
+    "BEPAC: PVC (ESP, E): 1379 kg/m3 x 1004 J/(kg K) = 1.385",
+    "ANNEX14: PVC slab: 1200 kg/m3 x 1470 J/(kg K) = 1.764",
+    "CAT: PVC rho 1380 x cp 900 (attributed to ASHRAE 2021 ch.26 Table 1, which has no PVC row): 1380 kg/m3 x 900 J/(kg K) = 1.242 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001",
+    "range_basis: bound extended to the catalogue's stored value 1.24, which is a rounding of a value inside the envelope"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.08,
+    0.78
+   ],
+   "sr_sources": [
+    "CAT: CRRC vinyl siding: white 0.68-0.78, tan 0.30-0.45, dark 0.08-0.18: SR 0.08-0.78 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Extruded PVC. (catalogue legacy label: non-porous)"
+  },
+  "volcanic_pumice_concrete": {
+   "vhc_range": [
+    0.8,
+    1.8
+   ],
+   "vhc_sources": [
+    "ASHRAE21-T1: Low-mass aggregate concretes (expanded shale ... pumice) 960-1600: 960-1600 kg/m3 x 840 J/(kg K) = 0.806-1.344",
+    "EPLUS-HOF05: Concrete: expanded shale - clay - slate - slags - cinders - pumice 960-1920: 960-1920 kg/m3 x 840 J/(kg K) = 0.806-1.613",
+    "CAT: ISO 10456 lightweight aggregate concrete rho 800-1800 x cp 1000: 800-1800 kg/m3 x 1000 J/(kg K) = 0.800-1.800 (catalogue citation, not re-verified)",
+    "not used (insulating grade, not the structural pumice concrete described): EPLUS-HOF05: ... pumice 640 kg/m3: 640 kg/m3 x 840 J/(kg K) = 0.538",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.3,
+    0.45
+   ],
+   "sr_sources": [
+    "CAT: Levinson et al. 2010 light-gray concrete 0.30-0.45: SR 0.30-0.45 (catalogue citation, not re-verified)",
+    "not used (normal-weight concrete): OKE87: concrete: SR 0.10-0.35",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "22-38 % total porosity plus vesicular pumice (catalogue). (catalogue legacy label: porous)"
+  },
+  "water_surface": {
+   "vhc_range": [
+    4.172,
+    4.174
+   ],
+   "vhc_sources": [
+    "ASHRAE21-33: Water (Table 2, liquids) at 20 C: 998.20 kg/m3 x 4180: 998.2 kg/m3 x 4180 J/(kg K) = 4.172",
+    "CAT: ASHRAE water at 25 C 997 x 4186: 997 kg/m3 x 4186 J/(kg K) = 4.173 (catalogue citation, not re-verified)",
+    "Two values (20 C and 25 C); liquid water's rho*cp varies by under 1 % between 0 and 40 C.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.03,
+    0.1
+   ],
+   "sr_sources": [
+    "OKE87: water, small zenith angle: SR 0.03-0.10",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "non-porous",
+   "porosity_borderline": false,
+   "porosity_note": "Bulk liquid: 'non-porous' only by the catalogue's convention; porosity is not meaningful for water (recommend unscored). (catalogue legacy label: non-porous)"
+  },
+  "wood_fiber_insulation_board": {
+   "vhc_range": [
+    0.196,
+    0.607
+   ],
+   "vhc_sources": [
+    "AAUREV: Wood fiber AiF Insulation Board (lowest product value listed): 140 kg/m3 x 1400 J/(kg K) = 0.196",
+    "AAUREV: Wood fiber Steico Insulation Board 314: 168 kg/m3 x 1700 J/(kg K) = 0.286",
+    "AAUREV: Wood fiber PAVATEX Insulation Board 271: 200 kg/m3 x 2000 J/(kg K) = 0.400",
+    "AAUREV: Wood fiber PAVATEX Insulation Board 272: 300 kg/m3 x 1880 J/(kg K) = 0.564",
+    "AAUREV: Wood fiber ISOVER Insulation Board 2: 320 kg/m3 x 1880 J/(kg K) = 0.602",
+    "AAUREV: Wood fiber AGEPAN UDP N+F (highest product value listed): 289 kg/m3 x 2100 J/(kg K) = 0.607",
+    "ISO12524: Fiberboard 1 (250 kg/m3): 250 kg/m3 x 1700 J/(kg K) = 0.425",
+    "ASHRAE21-T1: Sheathing / nail-base board (vegetable fibre) 290-400: 290-400 kg/m3 x 1300 J/(kg K) = 0.377-0.520",
+    "CAT: Latif et al. 2014 rho 200 x cp 2100: 200 kg/m3 x 2100 J/(kg K) = 0.420 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.3,
+    0.45
+   ],
+   "sr_sources": [
+    "CAT: natural tan/beige cellulose-fibre surface 0.30-0.45: SR 0.30-0.45 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": ">85 % open porosity. (catalogue legacy label: porous)"
+  },
+  "woven_bamboo_panel": {
+   "vhc_range": [
+    0.68,
+    1.08
+   ],
+   "vhc_sources": [
+    "CAT: Nurdiah 2016 rho 400-600 x Shah et al. 2016 cp 1700-1800: 400-600 kg/m3 x 1700-1800 J/(kg K) = 0.680-1.080 (catalogue citation, not re-verified)",
+    "Only the catalogue's sources.",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": true,
+   "sr_range": [
+    0.35,
+    0.45
+   ],
+   "sr_sources": [
+    "CAT: light natural wood/bamboo 0.35-0.45: SR 0.35-0.45 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "porous",
+   "porosity_borderline": false,
+   "porosity_note": "Open weave plus culm porosity. (catalogue legacy label: porous)"
+  },
+  "zellige_mosaic_tile": {
+   "vhc_range": [
+    1.428,
+    1.764
+   ],
+   "vhc_sources": [
+    "BEPAC: Ceramic tiles, dry (CSTC, T): 2000 kg/m3 x 850 J/(kg K) = 1.700",
+    "BEPAC: Floor tiles, dry (SPPS, T): 1700 kg/m3 x 850 J/(kg K) = 1.445",
+    "BEPAC: Floor bricks, ceramic tiles (Netherlands, S): 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "BEPAC: Terracotta tiles (NBN, T): 1700 kg/m3 x 840 J/(kg K) = 1.428",
+    "BEPAC: Clay tile paver (DOE-2, D): 1920 kg/m3 x 837 J/(kg K) = 1.607",
+    "not used (porcelain row; porcelain has its own entry): ISO12524: Porcelain ceramic: 2300 kg/m3 x 840 J/(kg K) = 1.932",
+    "CAT: Garcia et al. 2011 ceramic body rho 1900-2100 x cp 840: 1900-2100 kg/m3 x 840 J/(kg K) = 1.596-1.764 (catalogue citation, not re-verified)",
+    "range_basis: envelope (min-max) of the used values above, rounded outward to 0.001"
+   ],
+   "vhc_borderline": false,
+   "sr_range": [
+    0.25,
+    0.65
+   ],
+   "sr_sources": [
+    "CAT: CRRC glazed clay tile 0.30-0.65 colour-dependent: SR 0.30-0.65 (catalogue citation, not re-verified)",
+    "CAT: coloured glazes: cobalt ~0.25 (catalogue, glazed roof tile): SR 0.25 (catalogue citation, not re-verified)",
+    "range_basis: envelope of the used values above (new to weathered, colour as the entry describes)"
+   ],
+   "porosity_final": "semi-porous",
+   "porosity_borderline": true,
+   "porosity_note": "Rule: the body, not the glaze. Fez clay body 6-10 % absorption (ISO 13006 BIIb): semi-porous to porous. (catalogue legacy label: semi-porous)"
+  }
+ },
+ "bibliography": {
+  "ISO12524": "ISO 12524:2000 / EN 12524 tabulated design values (the tables carried into ISO 10456:2007 Table 3), as listed in Johra H. (2021) Thermal properties of building materials - Review and database, DCE Technical Report 289, Aalborg University, doi:10.54337/aau456230861, appendix dataset (source [4]). Ranged ISO rows appear there at their mid density.",
+  "ANNEX14": "IEA EBC Annex 14 Catalogue of Material Properties (1991), as listed in Johra (2021) source [2].",
+  "CSTB": "CSTB, French thermal regulation RT2012 material values, as listed in Johra (2021) source [10].",
+  "FPL99": "Simpson W., TenWolde A. (1999) Physical properties and moisture relations of wood, USDA FPL Wood Handbook ch. 3, as listed in Johra (2021) source [9] (density = specific gravity x 1000, 12 % MC rows used).",
+  "AAU": "Aalborg University laboratory measurements (25 C), as listed in Johra (2021) source [1].",
+  "AAUREV": "Aalborg University internal review document (product data), as listed in Johra (2021) source [76].",
+  "TEXT": "Stankovic S.B., Popovic D., Poparic G.B. (2008) Polymer Testing 27:41-48, textile fabrics, as listed in Johra (2021) source [5].",
+  "EC2": "EN 1992-1-2:2004 Eurocode 2 Part 1-2 (structural fire design) concrete properties at ambient temperature, as listed in Johra (2021) source [38].",
+  "LANGMANS": "Langmans J., Klein R., Roels S. (2012) Building and Environment 56:192-202, mineral wool, as listed in Johra (2021) source [72].",
+  "INC": "Incropera-type property tables (UMD FireBid material database), as listed in Johra (2021) source [75].",
+  "ASHRAE21-T1": "ASHRAE Handbook - Fundamentals 2021 (SI), ch. 26 'Heat, air and moisture control in building assemblies - material properties', Table 1 'Building and insulating materials: design values' (handbook.ashrae.org, read 2026-12-09). Woods are at 12 % MC; values at 24 C mean temperature.",
+  "ASHRAE21-33": "ASHRAE Handbook - Fundamentals 2021 (SI), ch. 33 'Physical properties of materials', Table 3 'Properties of solids' (and Table 2 for liquid water) (handbook.ashrae.org, read 2026-12-09).",
+  "EPLUS-HOF05": "EnergyPlus dataset ASHRAE_2005_HOF_Materials.idf (NREL/EnergyPlus, GitHub develop branch): ASHRAE HOF 2005 ch. 30 Table 19 and ch. 25 material values.",
+  "EPLUS-GLASS": "EnergyPlus dataset WindowGlassMaterials.idf (NREL/EnergyPlus, GitHub develop branch): normal-incidence front solar reflectance of glazing products.",
+  "BR443": "BRE BR 443 Conventions for U-value calculations, 2019 edition: 'Gypsum plasterboard' (standard wallboard density up to 700 kg/m3; higher density up to 900 kg/m3) and the heat-capacity defaults (gypsum, plasters, renders, plasterboard cp 840; glass 750; timber 1600; plywood 1700 J/(kg K)).",
+  "IESVE": "IES Virtual Environment 2021 help, Apache reference data 'Table 6 Thermal conductivity, specific heat capacity and density' and the glazing table (library compiled from CIBSE Guide A and DOE-2 data; row codes such as BK04 or HF-E1 are DOE-2 library codes).",
+  "BEPAC": "Clarke J.A., Yaneske P.P., Pinney A.A. (1990) The harmonisation of thermal properties of building materials, BEPAC Research Report, BRE PD 109/90 (ESRU, University of Strathclyde): sec. 4.3-4.6 merged datasets (codes A ASHRAE, C CIBSE, D DOE-2, E ESP, T CSTC/NBN Belgium, S Netherlands, I India) and sec. 4.7 solar absorptivity.",
+  "OKE87": "Oke T.R. (1987) Boundary Layer Climates, 2nd ed., tables of urban and natural surfaces, as reproduced in Spangmyr M. (2010) Lund University Seminar series 180, Table 2.1 (albedo), and in Maynooth University chapter 'The energy budget of the urban surface: two locations in Dublin', Table 1 (albedo, density, heat capacity; 'modified from Oke 1987').",
+  "FPL10": "USDA Forest Products Laboratory (2010) Wood Handbook, FPL-GTR-190: ch. 2 species descriptions, Table 4-8 heat capacity of solid wood (12 % MC: 1.6 kJ/(kg K) at 17 C, 1.7 at 27 C; 5 % MC: 1.4), Eq. 4-9/4-11 (Stamm) for specific gravity at 12 % MC from basic specific gravity, Table 5-3b basic specific gravity.",
+  "BB97": "Berdahl P., Bretz S. (1997) Preliminary survey of the solar reflectance of cool roofing materials, Energy and Buildings 25:149-158 (LBNL-41294 preprint, escholarship.org/uc/item/4r6526jf).",
+  "RA79": "Reagan J.A., Acklam D.M. (1979) Energy and Buildings 2:237-248, measured albedos as abridged in Taha H., Sailor D., Akbari H. (1992) High-albedo materials for reducing building cooling energy use, LBL-31721, Table 9.",
+  "LBL31721": "Taha H., Sailor D., Akbari H. (1992) High-albedo materials for reducing building cooling energy use, LBL-31721 (osti.gov 7000986): text values (Threlkeld: new concrete 0.33, old 0.22; measured corrugated metal roof albedo 0.17).",
+  "WG66": "Wechsler A.E., Glaser P.E. (1966) as tabulated in Taha et al. (1992) LBL-31721 Table 11 (albedo); some rows of that table are inconsistent, only the rows quoted here are used.",
+  "EPA08": "US EPA (2008) Reducing Urban Heat Islands: Compendium of Strategies, ch. 4 Cool Roofs (traditional clay or concrete tiles 10-30 %; ENERGY STAR steep-slope metal 20-90 %) and ch. 5 Cool Pavements (new asphalt about 5 % rising to 15-20 % with age; conventional pavements 5-40 %).",
+  "ETB": "Engineering ToolBox, 'Solar radiation absorbed by materials' (absorptance table). Last-resort source; used only beside another source.",
+  "CAT": "BLOCKMIND material catalogue v2.7 (data/material_hierarchy.json): a value the catalogue cites from the named reference. Not re-verified in this audit (the reference was not openly available or not read)."
+ },
+ "catalogue_flags": [
+  {
+   "entry": "charred_wood_shou_sugi_ban",
+   "field": "vhc",
+   "catalogue": 0.3,
+   "range": [
+    0.56,
+    1.122
+   ]
+  },
+  {
+   "entry": "charred_wood_shou_sugi_ban",
+   "field": "vhc_note",
+   "note": "FLAG: catalogue value 0.30 is the char layer, not the bulk substrate (softwood). Range = the substrate woods named by the catalogue (sugi, pine, larch, cedar)."
+  },
+  {
+   "entry": "glass_block",
+   "field": "vhc",
+   "catalogue": 0.38,
+   "range": [
+    1.66,
+    2.269
+   ]
+  },
+  {
+   "entry": "glass_block",
+   "field": "vhc_note",
+   "note": "FLAG: catalogue value 0.38 is on assembly volume (hollow unit, ~400 kg/m3). The material is glass, so the range is the soda-lime glass range. BR443: default cp of glass 750 J/(kg K) (same as ISO), so the ISO/ASHRAE ch.33 values fall below 1.90."
+  },
+  {
+   "entry": "gypsum_board",
+   "field": "vhc_note",
+   "note": "FLAG (citation): the catalogue's note 'ASHRAE HOF 2021 Ch 26 Gypsum or plaster board rho=641, cp=879 -> 564' does not match that table, which gives 640 kg/m3 and 1.15 kJ/(kg K) (0.736)."
+  },
+  {
+   "entry": "shoji_screen_washi",
+   "field": "vhc",
+   "catalogue": 0.45,
+   "range": [
+    0.56,
+    1.209
+   ]
+  },
+  {
+   "entry": "shoji_screen_washi",
+   "field": "vhc_note",
+   "note": "FLAG: catalogue value 0.45 is an area-weighted assembly; the materials are paper (washi; no density source found, paperboard rows used) and a softwood frame. Both bands are reachable."
+  },
+  {
+   "entry": "vinyl_lvt_linoleum",
+   "field": "vhc",
+   "catalogue": 0.741,
+   "range": [
+    1.251,
+    2.38
+   ]
+  },
+  {
+   "entry": "vinyl_lvt_linoleum",
+   "field": "vhc_note",
+   "note": "FLAG: catalogue value 0.741 comes from ASHRAE's 'Linoleum/cork tile' row (465 kg/m3), which is not representative of vinyl, LVT or linoleum (1200-2000 kg/m3); the catalogue value lies outside the range."
+  }
+ ],
+ "code": {
+  "script": "scripts/final_ranges.py",
+  "sha256": "8015bcd7cbc357e8d027792d5d430681ffea9539c05b88414ce47e9fb6bdcf6f"
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "ovis25_9b_think",
+ "model_version": "AIDC-AI/Ovis2.5-9B",
+ "provider": "local-vllm",
+ "date_started": "2026-12-10T09:36:14.893705+00:00",
+ "temperature": null,
+ "sampling": "model card {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}",
+ "thinking": "on (thinking configuration)",
+ "reasoning_cap": 16384,
+ "effort": null,
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "native 1280x1024 -> 40x32 merged patches -> about 1282 tokens",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "db6bbf3cb2236d83dd5d6be01a6622eb065d310875dae14ffac62a7a5e642682",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "2b3f73d8b7f7ca4a03cbaab94a3165bb7ce0908cd7b242a00a0d2cb0e3aa3a71",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "paraphrase:5",
+  "label": "paraphrase:5",
+  "sampling": "greedy",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {
+   "S1-A": [
+    {
+     "original": "The red ring marks the target surface in the attached photograph.",
+     "replacement": "The red ring drawn in the attached photograph identifies the target surface."
+    },
+    {
+     "original": "Judge the surface inside the ring, not the ring itself.",
+     "replacement": "Look at the surface the ring encloses, not at the drawn ring."
+    },
+    {
+     "original": "The object is not named; judge everything from the photograph",
+     "replacement": "No name is given for the object; rely only on the photograph"
+    },
+    {
+     "original": "Use these operational broad surface categories consistently: wood includes hardwood, painted wood, and visible wood veneer; glass includes mirror glass; textile includes carpet and fabric; plastic includes vinyl; stone or stone composite includes natural stone, marble, and quartz countertops; laminate denotes a laminate visible surface, not its inferred backing.",
+     "replacement": "Treat these operational broad surface categories consistently: the category wood includes hardwood, painted wood and visible wood veneer; the category glass includes mirror glass; textile includes carpet and fabric; plastic includes vinyl; stone or stone composite includes natural stone, marble and quartz countertops; and laminate denotes a visible laminate surface rather than its inferred backing."
+    },
+    {
+     "original": "For painted or coated surfaces, choose the material underneath; a painted wall or ceiling whose substrate cannot be seen is plaster or drywall.",
+     "replacement": "Choose the material underneath for any painted or coated surface; if the substrate of a painted wall or ceiling cannot be seen, choose plaster or drywall."
+    },
+    {
+     "original": "Other options retain their usual broad surface meanings.",
+     "replacement": "The other options carry their usual broad surface meanings."
+    },
+    {
+     "original": "material: the main material of the surface inside the ring.",
+     "replacement": "material: the chief material making up the surface inside the ring."
+    },
+    {
+     "original": "reflectance: whether the surface shows glossy highlights or mirror-like reflections in this photograph.",
+     "replacement": "reflectance: whether the surface appears with glossy highlights or mirror-like reflections in this photograph."
+    },
+    {
+     "original": "Judge its appearance, not an assumed property of the material.",
+     "replacement": "What counts is its appearance, not a property assumed for the material."
+    },
+    {
+     "original": "Choose cannot_tell for a property the photograph does not let you decide.",
+     "replacement": "Pick cannot_tell for any property that cannot be decided from the photograph."
+    }
+   ],
+   "S1-P": [
+    {
+     "original": "The red ring marks the target surface in the attached photograph.",
+     "replacement": "The red ring drawn in the attached photograph identifies the target surface."
+    },
+    {
+     "original": "Judge the surface inside the ring, not the ring itself.",
+     "replacement": "Look at the surface the ring encloses, not at the drawn ring."
+    },
+    {
+     "original": "The object is not named; judge everything from the photograph",
+     "replacement": "No name is given for the object; rely only on the photograph"
+    },
+    {
+     "original": "The material name is not supplied; infer the bulk substrate and predict its properties.",
+     "replacement": "Without a supplied material name, infer the bulk substrate and predict its properties."
+    },
+    {
+     "original": "Predict these properties of the bulk substrate material, ignoring any applied paint, varnish, lacquer, glaze, sealer or other surface coating.",
+     "replacement": "Predict the bulk substrate material's properties listed below, without regard to any applied paint, varnish, lacquer, glaze, sealer or other surface coating."
+    },
+    {
+     "original": "heat_capacity_estimate: the volumetric heat capacity of the bulk substrate material (density × specific heat), in MJ/(m³·K), as a number.",
+     "replacement": "heat_capacity_estimate: the volumetric heat capacity (density × specific heat) of the bulk substrate material, expressed as a number in MJ/(m³·K)."
+    },
+    {
+     "original": "Imagine a thick, solid block of this material.",
+     "replacement": "Envisage a solid, thick block of the material."
+    },
+    {
+     "original": "Judge the material, not the object: a thin sheet and a thick slab of the same material have the same value.",
+     "replacement": "Evaluate the material, not the object it forms: a thick slab and a thin sheet of the same material give the same value."
+    },
+    {
+     "original": "Ignore its installed thickness, thermal conductivity, any insulation behind it and its current temperature.",
+     "replacement": "Pay no attention to its installed thickness, thermal conductivity, any insulation behind it, or its current temperature."
+    },
+    {
+     "original": "For reference, water is about 4.2.",
+     "replacement": "By way of reference, water comes to about 4.2."
+    },
+    {
+     "original": "Give your best estimate even if you are unsure.",
+     "replacement": "State your best estimate, even if you are uncertain."
+    },
+    {
+     "original": "thermal_mass: the band of that same value.",
+     "replacement": "thermal_mass: that same value, expressed as a band."
+    },
+    {
+     "original": "low = below 0.72; medium = 0.72 to 1.90; high = above 1.90.",
+     "replacement": "low = less than 0.72; medium = from 0.72 up to 1.90; high = more than 1.90."
+    },
+    {
+     "original": "porosity: the bulk substrate's own ability to absorb liquid, ignoring whether an applied coating seals the surface.",
+     "replacement": "porosity: how able the bulk substrate itself is to absorb liquid, setting aside whether an applied coating seals the surface."
+    },
+    {
+     "original": "porous = an inherently absorbent substrate, semi-porous = partially permeable as manufactured, non-porous = impermeable.",
+     "replacement": "porous = a substrate that absorbs by its nature, semi-porous = partially permeable in its manufactured state, non-porous = does not let liquid through."
+    },
+    {
+     "original": "Choose cannot_tell for a property the photograph does not let you decide.",
+     "replacement": "Pick cannot_tell for any property that cannot be decided from the photograph."
+    }
+   ],
+   "S1-A2": [
+    {
+     "original": "The red ring marks the target surface in the attached photograph.",
+     "replacement": "The red ring drawn in the attached photograph identifies the target surface."
+    },
+    {
+     "original": "Judge the surface inside the ring, not the ring itself.",
+     "replacement": "Look at the surface the ring encloses, not at the drawn ring."
+    },
+    {
+     "original": "The object is not named; judge everything from the photograph",
+     "replacement": "No name is given for the object; rely only on the photograph"
+    },
+    {
+     "original": "Use these operational broad surface categories consistently: wood includes hardwood, painted wood, and visible wood veneer; glass includes mirror glass; textile includes carpet and fabric; plastic includes vinyl; stone or stone composite includes natural stone, marble, and quartz countertops; laminate denotes a laminate visible surface, not its inferred backing.",
+     "replacement": "Treat these operational broad surface categories consistently: the category wood includes hardwood, painted wood and visible wood veneer; the category glass includes mirror glass; textile includes carpet and fabric; plastic includes vinyl; stone or stone composite includes natural stone, marble and quartz countertops; and laminate denotes a visible laminate surface rather than its inferred backing."
+    },
+    {
+     "original": "For painted or coated surfaces, choose the material underneath; a painted wall or ceiling whose substrate cannot be seen is plaster or drywall.",
+     "replacement": "Choose the material underneath for any painted or coated surface; if the substrate of a painted wall or ceiling cannot be seen, choose plaster or drywall."
+    },
+    {
+     "original": "Other options retain their usual broad surface meanings.",
+     "replacement": "The other options carry their usual broad surface meanings."
+    },
+    {
+     "original": "material: the main material of the surface inside the ring.",
+     "replacement": "material: the chief material making up the surface inside the ring."
+    },
+    {
+     "original": "reflectance: whether the surface shows glossy highlights or mirror-like reflections in this photograph.",
+     "replacement": "reflectance: whether the surface appears with glossy highlights or mirror-like reflections in this photograph."
+    },
+    {
+     "original": "Judge its appearance, not an assumed property of the material.",
+     "replacement": "What counts is its appearance, not a property assumed for the material."
+    },
+    {
+     "original": "Choose cannot_tell for a property the photograph does not let you decide.",
+     "replacement": "Pick cannot_tell for any property that cannot be decided from the photograph."
+    },
+    {
+     "original": "Second photograph of the same point: it is the numbered red marker ",
+     "replacement": "In this second photograph the same point appears as the numbered red marker "
+    },
+    {
+     "original": " in this image (a later view from the same walk).",
+     "replacement": " (a view taken later on the same walk)."
+    }
+   ],
+   "S1-P2": [
+    {
+     "original": "The red ring marks the target surface in the attached photograph.",
+     "replacement": "The red ring drawn in the attached photograph identifies the target surface."
+    },
+    {
+     "original": "Judge the surface inside the ring, not the ring itself.",
+     "replacement": "Look at the surface the ring encloses, not at the drawn ring."
+    },
+    {
+     "original": "The object is not named; judge everything from the photograph",
+     "replacement": "No name is given for the object; rely only on the photograph"
+    },
+    {
+     "original": "The material name is not supplied; infer the bulk substrate and predict its properties.",
+     "replacement": "Without a supplied material name, infer the bulk substrate and predict its properties."
+    },
+    {
+     "original": "Predict these properties of the bulk substrate material, ignoring any applied paint, varnish, lacquer, glaze, sealer or other surface coating.",
+     "replacement": "Predict the bulk substrate material's properties listed below, without regard to any applied paint, varnish, lacquer, glaze, sealer or other surface coating."
+    },
+    {
+     "original": "heat_capacity_estimate: the volumetric heat capacity of the bulk substrate material (density × specific heat), in MJ/(m³·K), as a number.",
+     "replacement": "heat_capacity_estimate: the volumetric heat capacity (density × specific heat) of the bulk substrate material, expressed as a number in MJ/(m³·K)."
+    },
+    {
+     "original": "Imagine a thick, solid block of this material.",
+     "replacement": "Envisage a solid, thick block of the material."
+    },
+    {
+     "original": "Judge the material, not the object: a thin sheet and a thick slab of the same material have the same value.",
+     "replacement": "Evaluate the material, not the object it forms: a thick slab and a thin sheet of the same material give the same value."
+    },
+    {
+     "original": "Ignore its installed thickness, thermal conductivity, any insulation behind it and its current temperature.",
+     "replacement": "Pay no attention to its installed thickness, thermal conductivity, any insulation behind it, or its current temperature."
+    },
+    {
+     "original": "For reference, water is about 4.2.",
+     "replacement": "By way of reference, water comes to about 4.2."
+    },
+    {
+     "original": "Give your best estimate even if you are unsure.",
+     "replacement": "State your best estimate, even if you are uncertain."
+    },
+    {
+     "original": "thermal_mass: the band of that same value.",
+     "replacement": "thermal_mass: that same value, expressed as a band."
+    },
+    {
+     "original": "low = below 0.72; medium = 0.72 to 1.90; high = above 1.90.",
+     "replacement": "low = less than 0.72; medium = from 0.72 up to 1.90; high = more than 1.90."
+    },
+    {
+     "original": "porosity: the bulk substrate's own ability to absorb liquid, ignoring whether an applied coating seals the surface.",
+     "replacement": "porosity: how able the bulk substrate itself is to absorb liquid, setting aside whether an applied coating seals the surface."
+    },
+    {
+     "original": "porous = an inherently absorbent substrate, semi-porous = partially permeable as manufactured, non-porous = impermeable.",
+     "replacement": "porous = a substrate that absorbs by its nature, semi-porous = partially permeable in its manufactured state, non-porous = does not let liquid through."
+    },
+    {
+     "original": "Choose cannot_tell for a property the photograph does not let you decide.",
+     "replacement": "Pick cannot_tell for any property that cannot be decided from the photograph."
+    },
+    {
+     "original": "Second photograph of the same point: it is the numbered red marker ",
+     "replacement": "In this second photograph the same point appears as the numbered red marker "
+    },
+    {
+     "original": " in this image (a later view from the same walk).",
+     "replacement": " (a view taken later on the same walk)."
+    }
+   ]
+  },
+  "format_texts": {},
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "parse": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {
+   "file": "data/benchmark/robustness/paraphrases.json",
+   "sha256": "bba4fb10b27e30d855466b06e5510a346026b00154d878e9ef4b6efbcba31388"
+  }
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "local-vllm",
+  "model": "ovis25_9b_think",
+  "served_model": "AIDC-AI/Ovis2.5-9B",
+  "stage": "s1",
+  "reasoning_cap": 16384,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)",
+  "thinking": "always (this configuration thinks on every request)",
+  "thinking_mode": {
+   "request_extra": {
+    "chat_template_kwargs": {
+     "enable_thinking": true
+    }
+   },
+   "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "repetition_penalty": 1.05
+   },
+   "allowance": 16384,
+   "parser": "server"
+  },
+  "temperature": {
+   "greedy": null,
+   "default": 0.6
+  },
+  "sampling": {
+   "greedy": "model card {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}",
+   "default": "model card {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}",
+   "thinking_requests": "model card {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}"
+  },
+  "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+  "image_resolution": "native 1280x1024 -> 40x32 merged patches -> about 1282 tokens",
+  "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+  "batch": "synchronous, workers at a time",
+  "gpus": [
+   "5"
+  ],
+  "port": 8800,
+  "engine": {
+   "model": "AIDC-AI/Ovis2.5-9B",
+   "tag": "ovis25_9b_think",
+   "tier": "A",
+   "engine": "vllm",
+   "checkpoint_revision": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+   "server_version": "0.11.0",
+   "server_args": [
+    "vllm serve",
+    "--served-model-name",
+    "AIDC-AI/Ovis2.5-9B",
+    "--dtype",
+    "bfloat16",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "0",
+    "--trust-remote-code",
+    "--max-model-len",
+    "24576",
+    "--limit-mm-per-prompt",
+    "{\"image\":1,\"video\":0}",
+    "--reasoning-parser",
+    "qwen3"
+   ],
+   "request_extra": {},
+   "reasoning_allowance": 0,
+   "thinking": {
+    "request_extra": {
+     "chat_template_kwargs": {
+      "enable_thinking": true
+     }
+    },
+    "sampling": {
+     "temperature": 0.6,
+     "top_p": 0.95,
+     "top_k": 20,
+     "repetition_penalty": 1.05
+    },
+    "allowance": 16384,
+    "parser": "server"
+   },
+   "image_policy": "native 1280x1024 -> 40x32 merged patches -> about 1282 tokens",
+   "notes": "THINKING ON (enable_thinking, qwen3 parser); thinking-off counterpart: ovis25_9b",
+   "overlay": null,
+   "decoding": "greedy (temperature 0 per request), seed 0, JSON-schema constrained (xgrammar), 256-token answer budget",
+   "server_override": {
+    "--limit-mm-per-prompt": "{\"image\":2,\"video\":0}",
+    "reason": "two photographs in S1-A2 / S1-P2; capacity only (as scripts/l1_v5_open.py)"
+   },
+   "recorded_stage1_engine": "results/human_benchmark/ovis25_9b_think_all_aspects_v3/open_model_engine.json"
+  },
+  "identity": {
+   "provider": "local-vllm",
+   "model": "ovis25_9b_think",
+   "stage": "s1",
+   "reasoning_cap": 16384,
+   "effort": null,
+   "answer_format": "json_schema (server-side grammar, xgrammar)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-10T09:36:14.893378+00:00",
+   "split": "test",
+   "subset": "robustness",
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 438,
+   "batch": false,
+   "max_cost": null,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

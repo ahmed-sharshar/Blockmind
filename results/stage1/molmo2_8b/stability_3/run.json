@@ -1,0 +1,137 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "molmo2_8b",
+ "model_version": "allenai/Molmo2-8B",
+ "provider": "local-hf",
+ "date_started": "2026-12-10T11:46:30.008997+00:00",
+ "temperature": 1.0,
+ "sampling": "model card (non-thinking) {\"temperature\": 1.0}; source: no recommendation in the card or generation_config.json: plain sampling at temperature 1",
+ "thinking": "off",
+ "reasoning_cap": 0,
+ "effort": null,
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "processor default (max_crops 8) -> 955 tokens",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "d6ba84e5454dbd0e95fcb49b0e53a17f3d63f434d1f32e394b2f8ab457d5d5c6",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "2b3f73d8b7f7ca4a03cbaab94a3165bb7ce0908cd7b242a00a0d2cb0e3aa3a71",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "stability:3",
+  "label": "stability:3",
+  "sampling": "default",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {},
+  "format_texts": {},
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "parse": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {}
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "local-hf",
+  "model": "molmo2_8b",
+  "served_model": "allenai/Molmo2-8B",
+  "stage": "s1",
+  "reasoning_cap": 0,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)",
+  "thinking": "off (no thinking mode in this configuration)",
+  "thinking_mode": null,
+  "temperature": {
+   "greedy": 0.0,
+   "default": 1.0
+  },
+  "sampling": {
+   "greedy": "greedy (temperature 0, seed 0)",
+   "default": "model card (non-thinking) {\"temperature\": 1.0}; source: no recommendation in the card or generation_config.json: plain sampling at temperature 1",
+   "thinking_requests": null
+  },
+  "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+  "image_resolution": "processor default (max_crops 8) -> 955 tokens",
+  "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+  "batch": "synchronous, workers at a time",
+  "gpus": [
+   "3"
+  ],
+  "port": 8805,
+  "engine": {
+   "model": "allenai/Molmo2-8B",
+   "tag": "molmo2_8b",
+   "tier": "A",
+   "engine": "hf",
+   "checkpoint_revision": "e28fa28597e5ec5e0cca2201dd8ab33d48bc4a1b",
+   "server_version": "hf-transformers-4.57.1",
+   "server_args": [
+    "scripts/hf_vlm_server.py",
+    "sha256:09a5be312a1a4dcb19426d9a05694c29d0bc4e274dc108303e9dfb87ff4e3fbc",
+    "--dtype",
+    "bfloat16"
+   ],
+   "request_extra": {},
+   "reasoning_allowance": 0,
+   "thinking": null,
+   "image_policy": "processor default (max_crops 8) -> 955 tokens",
+   "notes": "transformers (vLLM 0.11 has no Molmo2); template has no system role, so the system text is placed at the top of the user text.",
+   "overlay": null,
+   "decoding": "greedy (temperature 0 per request), seed 0, JSON-schema constrained (xgrammar), 256-token answer budget",
+   "server_override": null,
+   "recorded_stage1_engine": "results/human_benchmark/molmo2_8b_all_aspects_v3/open_model_engine.json"
+  },
+  "identity": {
+   "provider": "local-hf",
+   "model": "molmo2_8b",
+   "stage": "s1",
+   "reasoning_cap": 0,
+   "effort": null,
+   "answer_format": "json_schema (server-side grammar, xgrammar)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-10T11:46:30.008672+00:00",
+   "split": "test",
+   "subset": "robustness",
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 438,
+   "batch": false,
+   "max_cost": null,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

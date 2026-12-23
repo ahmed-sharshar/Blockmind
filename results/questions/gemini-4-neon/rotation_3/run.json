@@ -1,0 +1,96 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "gemini-4-neon",
+ "model_version": "gemini-4-neon",
+ "provider": "gemini",
+ "date_started": "2026-12-17 17:57:41",
+ "temperature": {
+  "greedy": null,
+  "default": null
+ },
+ "sampling": {
+  "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+  "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+ },
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort low",
+ "reasoning_cap": 22000,
+ "effort": "low",
+ "answer_budgets": {
+  "questions": [
+   200
+  ]
+ },
+ "image_resolution": "inlineData, media resolution not set (Gemini default)",
+ "dataset_sha256": "2c39412b9e72133c2dfaeb95648f91642cb9b9a50477c3980dbe4188c219cfea",
+ "prompt_sha256": "0e83d8f9ad8e3e47db9417782f98720c386288ffbcb05ef9117c7cfc57885637",
+ "code_sha256": {
+  "final_questions.py": "48c652158a64f9d211e8f5c34ddc65b6f1d7413c753e6c5eb3cd805de034a420",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "final_backends.py": "1943a26b503469a1ed913722115ee86175b6f079dc70f2135c9c68679d94220b"
+ },
+ "variant": "rotation:3",
+ "scope": "robustness",
+ "items": 23,
+ "requests": 23,
+ "not_in_arm": {
+  "passage": 40,
+  "heating_sameside": 108,
+  "sametype_sameside": 31,
+  "reseen_ring": 60,
+  "warm_after_dark": 48,
+  "spill": 18,
+  "shinier": 50,
+  "marker_reading": 10,
+  "door_state": 10,
+  "opening_surface": 9,
+  "substrate": 3,
+  "glass_door": 4
+ },
+ "answer_format": "json_schema (provider structured outputs)",
+ "backend_identity": {
+  "provider": "gemini",
+  "model": "gemini-4-neon",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": "low",
+  "answer_format": "json_schema (provider structured outputs)"
+ },
+ "context": {
+  "free_text": false,
+  "has_thinking": true,
+  "can_disable": false
+ },
+ "free_choice_parse": null,
+ "settings": {
+  "provider": "gemini",
+  "model": "gemini-4-neon",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": "low",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort low",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 22000 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 3.0,
+   "output": 15.0,
+   "cache_write": 3.0,
+   "cache_read": 0.15
+  },
+  "batch_discount": 0.5,
+  "model_max_output": 65536,
+  "image_resolution": "inlineData, media resolution not set (Gemini default)",
+  "cache": "automatic provider prefix caching (cache_prefix_blocks ignored)",
+  "batch": "Gemini Batch API (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "thinkingConfig.thinkingLevel = low"
+ },
+ "data": "data/benchmark/questions"
+}

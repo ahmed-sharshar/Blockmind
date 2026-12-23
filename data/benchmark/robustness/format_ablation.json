@@ -1,0 +1,156 @@
+{
+  "created": "2026-12-09",
+  "protocol": "final-20261209",
+  "design": {
+    "cells": [
+      {
+        "cell": "off:free",
+        "thinking": "off",
+        "format": "free",
+        "grammar": false
+      },
+      {
+        "cell": "off:json",
+        "thinking": "off",
+        "format": "json",
+        "grammar": true
+      },
+      {
+        "cell": "off:choice",
+        "thinking": "off",
+        "format": "choice",
+        "grammar": false
+      },
+      {
+        "cell": "on:free",
+        "thinking": "on",
+        "format": "free",
+        "grammar": false
+      },
+      {
+        "cell": "on:json",
+        "thinking": "on",
+        "format": "json",
+        "grammar": true
+      },
+      {
+        "cell": "on:choice",
+        "thinking": "on",
+        "format": "choice",
+        "grammar": false
+      }
+    ],
+    "experiments": {
+      "stage1": [
+        "S1-A",
+        "S1-P"
+      ],
+      "questions": "every Q family"
+    },
+    "items": "the robustness subset (final_common.load_splits()['robustness']): its Stage 1 points and the question-set items of its walks",
+    "decoding": "thinking off: greedy (temperature 0, seed 0); thinking on: the model's thinking setting and reasoning cap of the main run (Stage 1 16,384; question sets 22,000); the cell on:json and off:json are the main runs' own settings and may reuse their answers on the subset (question sets with thinking off are new)",
+    "answer_budgets": {
+      "stage1": {
+        "json": 256,
+        "choice": 256,
+        "free": 1024
+      },
+      "questions": {
+        "json": 200,
+        "choice": 200,
+        "free": 1024
+      },
+      "why": "free text may explain before its answer lines; a reply cut off before them is unparseable (stop reason logged)"
+    },
+    "samples": "one per item and cell (temperature 0 where the model allows it)",
+    "scoring": "unparseable = wrong; report accuracy, parse-failure rate and the free - json and choice - json differences per model, with thinking off and on"
+  },
+  "stage1": {
+    "S1-A": {
+      "replaces": {
+        "system_sentence": "Return exactly the requested JSON object and no explanation.",
+        "user_line": "Required JSON structure (replace the placeholders with your selected values):\n{\"material\": \"<one listed material option>\", \"reflectance\": \"<one listed reflectance option>\"}"
+      },
+      "formats": {
+        "free": {
+          "system_sentence": "Answer in plain text, not JSON; you may explain your reasoning before the final answer lines.",
+          "user_line": "Answer in plain text, not JSON. You may explain your reasoning first. End your reply with one line per property, in exactly this form (replace each placeholder with your selected value):\nmaterial: <one listed material option>\nreflectance: <one listed reflectance option>"
+        },
+        "json": {
+          "system_sentence": "Return exactly the requested JSON object and no explanation.",
+          "user_line": "Required JSON structure (replace the placeholders with your selected values):\n{\"material\": \"<one listed material option>\", \"reflectance\": \"<one listed reflectance option>\"}"
+        },
+        "choice": {
+          "system_sentence": "Return exactly the requested values, one per line, and no explanation.",
+          "user_line": "Reply with only your selected values for material and reflectance, one per line in that order, and nothing else (replace each placeholder with your selected value):\n<one listed material option>\n<one listed reflectance option>"
+        }
+      },
+      "fields": [
+        "material",
+        "reflectance"
+      ]
+    },
+    "S1-P": {
+      "replaces": {
+        "system_sentence": "Return only the requested JSON object without explanation.",
+        "user_line": "Return exactly {\"heat_capacity_estimate\": <number>, \"thermal_mass\": \"<one listed option>\", \"porosity\": \"<one listed option>\"}."
+      },
+      "formats": {
+        "free": {
+          "system_sentence": "Answer in plain text, not JSON; you may explain your reasoning before the final answer lines.",
+          "user_line": "Answer in plain text, not JSON. You may explain your reasoning first. End your reply with one line per property, in exactly this form (replace each placeholder with your selected value):\nheat_capacity_estimate: <number>\nthermal_mass: <one listed option>\nporosity: <one listed option>"
+        },
+        "json": {
+          "system_sentence": "Return only the requested JSON object without explanation.",
+          "user_line": "Return exactly {\"heat_capacity_estimate\": <number>, \"thermal_mass\": \"<one listed option>\", \"porosity\": \"<one listed option>\"}."
+        },
+        "choice": {
+          "system_sentence": "Return exactly the requested values, one per line, and no explanation.",
+          "user_line": "Reply with only your selected values for heat_capacity_estimate, thermal_mass and porosity, one per line in that order, and nothing else (replace each placeholder with your selected value):\n<number>\n<one listed thermal_mass option>\n<one listed porosity option>"
+        }
+      },
+      "fields": [
+        "heat_capacity_estimate",
+        "thermal_mass",
+        "porosity"
+      ]
+    }
+  },
+  "questions": {
+    "replaces": {
+      "system_sentence": "Answer with the requested JSON only, using exactly the listed option values.",
+      "user_line": null
+    },
+    "formats": {
+      "free": {
+        "system_sentence": "Answer in plain text in the form the question asks for, using exactly the listed option values.",
+        "user_line_one_field": "Answer in plain text, not JSON. You may explain your reasoning first. End your reply with one line per question, in exactly this form, replacing each <option> with one of the options listed for that question, written exactly as listed and without the description in parentheses:\nanswer: <option>",
+        "user_line_two_fields_example": "Answer in plain text, not JSON. You may explain your reasoning first. End your reply with one line per question, in exactly this form, replacing each <option> with one of the options listed for that question, written exactly as listed and without the description in parentheses:\nsun: <option>\nrain: <option>"
+      },
+      "json": {
+        "system_sentence": "Answer with the requested JSON only, using exactly the listed option values.",
+        "user_line_one_field": null,
+        "user_line_two_fields_example": null
+      },
+      "choice": {
+        "system_sentence": "Answer with the requested option values only, using exactly the listed option values.",
+        "user_line_one_field": "Reply with only the option you select, written exactly as listed and without the description in parentheses, and nothing else.",
+        "user_line_two_fields_example": "Reply with only the option you select for each question, one per line in the order the questions are asked (2 lines), each written exactly as listed and without the description in parentheses, and nothing else."
+      }
+    },
+    "fields": "the item's option keys in their stored order (e.g. ['answer'], ['sun', 'rain'], ['sunlight', 'visible_light']); q_format_texts(fields, fmt) builds the exact line",
+    "placement": "free / choice: appended to the question text after one newline (where the main run has nothing; for Kimi-VL it replaces final_s2_prompts.FORMAT_LINE); json: as the main run"
+  },
+  "parse_rules": {
+    "common": [
+      "Reasoning blocks (<think>...</think>, or everything up to a stray '</think>') are removed first; server-separated reasoning is never parsed. A model's own answer delimiters (GLM's <|begin_of_box|> / <|end_of_box|>) are removed too.",
+      "A value is normalised only by removing surrounding whitespace, markdown emphasis (** __ `), surrounding quotes, one trailing period and a trailing parenthesised description; it must then equal one listed option (case-insensitive) or, for heat_capacity_estimate, be a non-negative decimal number (optional exponent; optionally followed by a unit starting 'MJ'); null is not accepted (the estimate is required).",
+      "Question sets show an option as 'value (label)' (a label's own description flattened to 'head: description', e.g. 'stone (natural stone: granite, marble, slate, limestone, gravel)'); besides the value, the whole shown text, the label and the label's head are accepted (case-insensitive), unless that form is another option's value or is shared by two options.",
+      "Anything else (no answer line, an unlisted value, two values) makes that field invalid; an invalid field is scored wrong, never as a guess. The parse-failure rate is reported per model and cell."
+    ],
+    "json": "As the main runs: the answer must be one JSON object with exactly the required keys (constrained decoding; Kimi-VL answers in free text and its object is extracted, as in the main runs); each value must be a listed option (heat_capacity_estimate: a finite number >= 0; null is invalid).",
+    "free": "For each field, the LAST line of the form '<field>: <value>' (optionally preceded by a list marker and with markdown around the field name; field name case-insensitive) gives the value; text before it, including reasoning that mentions other options, is ignored. A question with a single field and no such line: the last line counts when it is exactly one listed option (in an accepted form), e.g. GLM's answer box '<|begin_of_box|>closed<|end_of_box|>' (2026-12-10; any model).",
+    "choice": "After removing blank lines and code-fence lines, the reply must have exactly one line per field; line i is field i in the stated order (an optional '<field>:' prefix is allowed); any other line count makes the whole answer invalid."
+  },
+  "parser": "scripts/final_robustness.py parse_answer(format, text, fields)"
+}

@@ -1,0 +1,20 @@
+# Matterport3D (download it yourself, see dataset/README.md)
+dataset/*
+!dataset/README.md
+!dataset/required_photos.txt
+# images rebuilt from the dataset by scripts/materialize_images.py
+*.png
+*.jpg
+*.jpeg
+!docs/figure1.png
+# geometry derived from the meshes (provenance only)
+*.npz
+# local outputs
+results/scratch/
+results/scores/reproduced/
+results/agreement/reproduced*
+results/locks/
+models/
+__pycache__/
+*.pyc
+.venv*/

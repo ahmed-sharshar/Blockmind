@@ -1,0 +1,287 @@
+{
+ "about": "Run in 5 parts side by side, each over a share of the test walks; the fields every part shares are given once, the others per part under parts. predictions.jsonl and responses.jsonl.gz hold every part.",
+ "protocol": "final-20261209",
+ "model": "internvl35_14b",
+ "provider": "local-vllm",
+ "temperature": "model card: {'temperature': 0.6, 'top_p': 0.95, 'top_k': 50}",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": 50
+ },
+ "thinking": "on in every request (client reasoning split)",
+ "reasoning_cap": 22000,
+ "effort": null,
+ "answer_budgets": {
+  "P_surface": 200,
+  "P_opening": 200,
+  "A_exposure": 700,
+  "B_passage": 120,
+  "V_reseen": 120,
+  "D_same_type": 60,
+  "C_heating": 60,
+  "M_recall": 120,
+  "M_applyA": 400,
+  "M_applyD": 60,
+  "note": 350
+ },
+ "image_resolution": "1280x1024 JPEG frames; 4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+ "dataset_sha256": {
+  "stage2_ring_manifest": "f9e2dc0505dec49d90208970939c6d748f15badf680c6b1396e132b9fe4b5997",
+  "facts": "ab3f8d0695359947655a0043812d7b6066dfe4c6e266ab78700632ff14451a3e",
+  "data/benchmark/stage2/answers.jsonl": "6c5251a38b02b8e2a3bd8f46362a5e2c5c67ce0dc7826ffa1322a6bd12202e51",
+  "data/benchmark/stage2/facts.json": "34e6ca719883d766c582ed5c31efd49b7945110029bd5925c1379070c57b186c",
+  "data/benchmark/stage2/oracle_notes.json": "c950efd577d1c0bd88ec089d913fbaa465bd45754e3e74ef97be5d8fb7bf6794",
+  "data/benchmark/splits.json": "a42bdfff1677ad3038750a12b4d5189b54298653f7301f627f3ce6971e442ec0"
+ },
+ "prompt_sha256": "22b5a5f16d0c987e8fc353b84d4d1e4fb903f57e2200f9e80fdaecb11252adc2",
+ "code_sha256": {
+  "scripts/final_s2.py": "4519a6395966b27446424cd2f15ee0238a6893efb7a575aa469eaef9b79dc7b1",
+  "scripts/final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "scripts/final_s2_prompts.py": "fa6cc7df66bb9979fcb8cd6505b33c3b5220558f908ee4826e5dc83af914c63f",
+  "scripts/final_s2_variants.py": "8dd638832a49096fdbde8bbce5630a19cdc47bc4f5f4f36d659dd7e784825278",
+  "scripts/open_models_stage2.py": "09233a4c4e16b0b0a79209ba278bb7d5a360b359d1ff1657ee7d39a2967bc53f",
+  "blockmind/level2/spec.py": "e63d4b2447b6303d885b3e1b84e0eb019c7a2c9ab3162d26adf692c604b56c30",
+  "blockmind/level2/prompts.py": "279651a7f174140571cfdffd58485023894b9f0d42cbf5364c961d9026d6040c",
+  "blockmind/level2/runner.py": "9b5d21adb8716634921aeecbcda8c776d2ebbc78acf200651309ac07061702d9",
+  "blockmind/level2/dataset.py": "de7965b4fc83c8c1d5052a1a0d06704ed0edb2d2d754fb840fcee679992c88d6",
+  "blockmind/openai_compat_client.py": "6796d444863bc9738032d814e1c055d4a3d8a589761b30323475d2d9fbb01558"
+ },
+ "runner": {
+  "model": "OpenGVLab/InternVL3_5-14B",
+  "tag": "internvl35_14b",
+  "closed": false,
+  "think_all": true,
+  "shared_schema": false,
+  "effort": null,
+  "provider": "local-vllm",
+  "free_text": false,
+  "runner_version": "4+final-20261209:final:22b5a5f16d0c",
+  "prompt_version": "l2-pilot-v4+final-20261209+final"
+ },
+ "three_samples": {
+  "families": [
+   "A_exposure",
+   "B_passage",
+   "C_heating"
+  ],
+  "samples": 3
+ },
+ "parts": [
+  {
+   "experiment_set": {
+    "variant": "final",
+    "variant_label": "main",
+    "experiments": [
+     "S2-A",
+     "S2-B",
+     "S2-C",
+     "S2-D",
+     "S2-M",
+     "S2-N",
+     "S2-O",
+     "S2-P",
+     "S2-V"
+    ],
+    "phases": [
+     "memory",
+     "thinking",
+     "vision"
+    ],
+    "families": null,
+    "episodes": [
+     "scene_002_1LXtFkjw3qL_O107",
+     "scene_006_2azQ1b91cZZ_O91",
+     "scene_009_5ZKStnWn8Zo_O88",
+     "scene_012_5ZKStnWn8Zo_O180",
+     "scene_026_Vvot9Ly1tCj_O23",
+     "scene_028_Vvot9Ly1tCj_O599",
+     "scene_031_ac26ZMwG7aT_O449",
+     "scene_035_kEZ7cmS4wCh_O56",
+     "scene_042_r1Q1Z4BcV1o_O469",
+     "scene_056_wc2JMjhGNzB_O53"
+    ]
+   },
+   "model_version": {
+    "returned": {
+     "OpenGVLab/InternVL3_5-14B": 1895
+    },
+    "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+    "server_version": "0.11.0"
+   },
+   "date_started": "2026-12-13T03:20:20.495627+00:00"
+  },
+  {
+   "experiment_set": {
+    "variant": "final",
+    "variant_label": "main",
+    "experiments": [
+     "S2-A",
+     "S2-B",
+     "S2-C",
+     "S2-D",
+     "S2-M",
+     "S2-N",
+     "S2-O",
+     "S2-P",
+     "S2-V"
+    ],
+    "phases": [
+     "memory",
+     "thinking",
+     "vision"
+    ],
+    "families": null,
+    "episodes": [
+     "scene_007_2azQ1b91cZZ_O165",
+     "scene_010_5ZKStnWn8Zo_O548",
+     "scene_011_5ZKStnWn8Zo_O910",
+     "scene_020_PX4nDJXEHrG_O121",
+     "scene_027_Vvot9Ly1tCj_O617",
+     "scene_030_VzqfbhrpDEA_O1301",
+     "scene_043_rPc6DW4iMge_O220",
+     "scene_046_sT4fr6TAbpF_O292",
+     "scene_049_vyrNrziPKCB_O1342",
+     "scene_052_vyrNrziPKCB_O20"
+    ]
+   },
+   "model_version": {
+    "returned": {
+     "OpenGVLab/InternVL3_5-14B": 1416
+    },
+    "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+    "server_version": "0.11.0"
+   },
+   "date_started": "2026-12-13T13:55:24.720509+00:00"
+  },
+  {
+   "experiment_set": {
+    "variant": "final",
+    "variant_label": "main",
+    "experiments": [
+     "S2-A",
+     "S2-B",
+     "S2-C",
+     "S2-D",
+     "S2-M",
+     "S2-N",
+     "S2-O",
+     "S2-P",
+     "S2-V"
+    ],
+    "phases": [
+     "memory",
+     "thinking",
+     "vision"
+    ],
+    "families": null,
+    "episodes": [
+     "scene_008_2azQ1b91cZZ_O677",
+     "scene_018_EDJbREhghzL_O5",
+     "scene_036_p5wJjkQkbXX_O113",
+     "scene_041_qoiz87JEwZ2_O68",
+     "scene_044_rPc6DW4iMge_O242",
+     "scene_045_rPc6DW4iMge_O85",
+     "scene_047_sT4fr6TAbpF_O322",
+     "scene_048_vyrNrziPKCB_O1054",
+     "scene_053_vyrNrziPKCB_O87",
+     "scene_054_vyrNrziPKCB_O927"
+    ]
+   },
+   "model_version": {
+    "returned": {
+     "OpenGVLab/InternVL3_5-14B": 1832
+    },
+    "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+    "server_version": "0.11.0"
+   },
+   "date_started": "2026-12-13T07:22:43.572535+00:00"
+  },
+  {
+   "experiment_set": {
+    "variant": "final",
+    "variant_label": "main",
+    "experiments": [
+     "S2-A",
+     "S2-B",
+     "S2-C",
+     "S2-D",
+     "S2-M",
+     "S2-N",
+     "S2-O",
+     "S2-P",
+     "S2-V"
+    ],
+    "phases": [
+     "memory",
+     "thinking",
+     "vision"
+    ],
+    "families": null,
+    "episodes": [
+     "scene_003_1LXtFkjw3qL_O265",
+     "scene_015_D7N2EKCX4Sj_O628",
+     "scene_017_D7N2EKCX4Sj_O9",
+     "scene_024_Uxmj2M2itWa_O12",
+     "scene_029_Vvot9Ly1tCj_O608",
+     "scene_032_b8cTxDM8gDG_O302",
+     "scene_037_p5wJjkQkbXX_O570",
+     "scene_038_p5wJjkQkbXX_O597",
+     "scene_050_vyrNrziPKCB_O1335",
+     "scene_055_vyrNrziPKCB_O965"
+    ]
+   },
+   "model_version": {
+    "returned": {
+     "OpenGVLab/InternVL3_5-14B": 1613
+    },
+    "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+    "server_version": "0.11.0"
+   },
+   "date_started": "2026-12-13T07:34:44.779763+00:00"
+  },
+  {
+   "experiment_set": {
+    "variant": "final",
+    "variant_label": "main",
+    "experiments": [
+     "S2-A",
+     "S2-B",
+     "S2-C",
+     "S2-D",
+     "S2-M",
+     "S2-N",
+     "S2-O",
+     "S2-P",
+     "S2-V"
+    ],
+    "phases": [
+     "memory",
+     "thinking",
+     "vision"
+    ],
+    "families": null,
+    "episodes": [
+     "scene_001_1LXtFkjw3qL_O103",
+     "scene_004_1LXtFkjw3qL_O162",
+     "scene_005_1pXnuDYAj8r_O746",
+     "scene_013_82sE5b5pLXE_O510",
+     "scene_016_D7N2EKCX4Sj_O66",
+     "scene_021_PX4nDJXEHrG_O621",
+     "scene_022_PX4nDJXEHrG_O995",
+     "scene_025_VFuaQ6m2Qom_O391",
+     "scene_033_cV4RVeZvu5T_O2",
+     "scene_051_vyrNrziPKCB_O1357"
+    ]
+   },
+   "model_version": {
+    "returned": {
+     "OpenGVLab/InternVL3_5-14B": 1536
+    },
+    "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+    "server_version": "0.11.0"
+   },
+   "date_started": "2026-12-13T14:56:01.314827+00:00"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "baseline:majority",
+ "model_version": "majority",
+ "provider": "local",
+ "date_started": "2026-12-09T21:54:54.130451+00:00",
+ "temperature": null,
+ "sampling": "deterministic",
+ "thinking": false,
+ "reasoning_cap": 0,
+ "effort": null,
+ "answer_budgets": null,
+ "image_resolution": null,
+ "dataset_sha256": null,
+ "prompt_sha256": null,
+ "code_sha256": "f7d3b7d5c1f88497eae0616fe0f292feec66e487aa36316f0ff0b397e8f0a677",
+ "key_source": [
+  "final keys"
+ ],
+ "split": "test (majorities and lookup tables from the test key)",
+ "majority_values": {
+  "passage": {
+   "rain": "no",
+   "visible_light": "yes",
+   "sunlight": "yes"
+  },
+  "heating_sameside": {
+   "answer": "about_the_same"
+  },
+  "sametype_sameside": {
+   "answer": "different"
+  },
+  "reseen_ring": {
+   "answer": "yes"
+  },
+  "glass_door": {
+   "sun": "not_hit",
+   "rain": "not_hit"
+  },
+  "hot_in_sun": {
+   "answer": "first"
+  },
+  "warm_after_dark": {
+   "answer": "about_the_same"
+  },
+  "spill": {
+   "answer": "stays_on_surface"
+  },
+  "shinier": {
+   "answer": "second"
+  },
+  "opening_surface": {
+   "type": "glass",
+   "reflectance": "reflective"
+  },
+  "exterior_space": {
+   "context": "semi_outdoor",
+   "enclosure": "enclosed_porch",
+   "shelter": "overhead"
+  },
+  "point_obstruction": {
+   "answer": "none"
+  },
+  "substrate": {
+   "answer": "wood_bamboo"
+  },
+  "marker_reading": {
+   "marker_1": "no",
+   "marker_2": "yes",
+   "marker_3": "no",
+   "marker_4": "no",
+   "marker_5": "no",
+   "marker_6": "no",
+   "marker_7": "no",
+   "marker_8": "no"
+  },
+  "door_state": {
+   "answer": "open"
+  }
+ },
+ "note": "majority"
+}

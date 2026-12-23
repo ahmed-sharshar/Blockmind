@@ -1,0 +1,1327 @@
+{
+  "reviewer": "assistant RGB audit; not human consensus",
+  "search_version": 2,
+  "review_complete": true,
+  "notes": {
+    "ac26ZMwG7aT:object:449:outdoor": {
+      "hash": "b9367ffc20",
+      "status": "accepted",
+      "reason": "Furnished living/study area to open-sided porch; the designated glazed leaf is recognizable in approach frames 2-4 and the same porch facade is retained after crossing."
+    },
+    "b8cTxDM8gDG:object:113:outdoor": {
+      "hash": "38c7f807c6",
+      "status": "accepted",
+      "reason": "Actual ornate front entrance leaf is seen before crossing. Additional original horizontal and upward views at all six canonical postcapture positions unequivocally establish a roofless open-air courtyard: exposed sky, palms and exterior facade. Initial uncertainty came from the canonical selected viewing directions, not actual enclosure. Canonical 12-frame sequence and hash remain unchanged; accepted with weak outward-context-presentation warning.",
+      "quality_flags": [
+        "canonical_post_views_mostly_face_inward",
+        "context_confirmed_from_alternate_original_views"
+      ],
+      "additional_context_source_manifest": "rgb_review/context_recheck_sources.json"
+    },
+    "b8cTxDM8gDG:object:302:outdoor": {
+      "hash": "9a20f20751",
+      "status": "accepted",
+      "reason": "Furnished living/kitchen space to open ocean-facing balcony. The same sliding glazed leaf is seen closely before and after crossing; outside decking and ocean are visible."
+    },
+    "b8cTxDM8gDG:object:325:outdoor": {
+      "hash": "9570684a65",
+      "status": "accepted",
+      "reason": "Upper-level sitting/bedroom space to its open ocean-facing balcony; designated folding/glazed leaf is clearly seen in two approach frames and repeatedly outside. This is a separate level/portal from O302."
+    },
+    "cV4RVeZvu5T:object:2:outdoor": {
+      "hash": "2e313c3656",
+      "status": "accepted",
+      "reason": "Interior rooms/hallway to open rock-shaped exterior porch. The distinctive dark paneled door is clearly visible before crossing in frames 4-5 and the exterior rock opening exposes sky and vegetation."
+    },
+    "e9zR4mvMWw7:object:142:outdoor": {
+      "hash": "0703a89dd3",
+      "status": "accepted",
+      "reason": "Dining/living interior to covered open patio; designated sliding glazed door is clearly seen in frames 1-3 and from outside. Patio furniture, facade and exposed side establish exterior context."
+    },
+    "e9zR4mvMWw7:object:219:semi_outdoor": {
+      "hash": "b449bcd938",
+      "status": "rejected",
+      "reason": "Wrong boundary object: O219 is a black front entrance leaf seen beside the street-facing doorway. The selected indoor-to-garage route crosses the different white door on the left (O39), not O219."
+    },
+    "e9zR4mvMWw7:object:220:semi_outdoor": {
+      "hash": "df7e6e2f0a",
+      "status": "rejected",
+      "reason": "Wrong boundary object: O220 is the other opened black front entrance leaf. The selected route instead crosses the white garage access door, so visibility of O220 does not establish visibility of the crossed boundary."
+    },
+    "e9zR4mvMWw7:object:39:semi_outdoor": {
+      "hash": "477ab07cff",
+      "status": "accepted",
+      "reason": "The designated white door is the actual interior-to-garage boundary; it is visible in approach frames 5-6 and from the garage stairs. Roller-door mechanism establishes approved garage context."
+    },
+    "kEZ7cmS4wCh:object:56:outdoor": {
+      "hash": "725f43652b",
+      "status": "accepted",
+      "reason": "Living/dining interior to open scenic terrace. The large glazed sliding leaf is seen before crossing and repeatedly from outside; roof edge, terrace and exposed landscape establish the transition despite unavailable polygon-threshold point."
+    },
+    "p5wJjkQkbXX:object:113:semi_outdoor": {
+      "hash": "684e687a88",
+      "status": "accepted",
+      "reason": "Exact target mask identifies the opened wooden hall-to-garage access door in approach frames 3-5. Departure reveals the storage-lined garage and roller door, establishing the intended semi-outdoor transition."
+    },
+    "p5wJjkQkbXX:object:570:outdoor": {
+      "hash": "6ff534a8ee",
+      "status": "accepted",
+      "reason": "Designated folded glazed door is seen in two approach frames and from the roofed open-sided balcony afterward. Exterior railing, landscape and open sky explicitly establish outdoor context."
+    },
+    "p5wJjkQkbXX:object:597:outdoor": {
+      "hash": "7af77f7c3c",
+      "status": "accepted",
+      "reason": "Actual large wooden front entrance door is correctly identified and repeatedly visible. Additional original horizontal and upward views at the three canonical postcapture positions unequivocally establish a roofed but open-sided porch overlooking street, trees and sky. Initial uncertainty came from inward-facing canonical departure views, not actual enclosure. Canonical 12-frame sequence and hash remain unchanged; accepted with weak outward-context-presentation warning.",
+      "quality_flags": [
+        "canonical_post_views_mostly_face_inward",
+        "context_confirmed_from_alternate_original_views"
+      ],
+      "additional_context_source_manifest": "rgb_review/context_recheck_sources.json"
+    },
+    "pRbA3pwrgk9:object:404:outdoor": {
+      "hash": "3fc36a19a5",
+      "status": "accepted",
+      "reason": "Exact mask marks the left opened glazed leaf of the living-room balcony opening; it is clearly visible in several approach and departure frames. City-facing open balcony is apparent. Same physical portal assembly as O406, not an additional boundary."
+    },
+    "pRbA3pwrgk9:object:406:outdoor": {
+      "hash": "df1dd2f0fa",
+      "status": "accepted",
+      "reason": "Exact mask marks the opposite/right folding glazed leaf of the same wide living-room balcony opening. Multiple approach sightings and explicit skyline/railing support the transition. Same physical portal assembly as O404."
+    },
+    "q9vSo1VnCiC:object:234:outdoor": {
+      "hash": "195a0c7702",
+      "status": "accepted",
+      "reason": "Enclosed living room through the designated broad glazed opening into an open-sided pergola/pool patio. Repeated mask-supported pre-crossing sightings and clear pool, vegetation and sky after crossing establish a useful transition."
+    },
+    "qoiz87JEwZ2:object:35:outdoor": {
+      "hash": "fa35342ab4",
+      "status": "accepted",
+      "reason": "Designated mask lies on the oval-glazed main front door, seen in multiple approach and porch-side views. Open porch columns and landscape establish outdoor context. O35 and O68 are parts/front-back labels of this same physical front door, not separate boundaries."
+    },
+    "qoiz87JEwZ2:object:57:outdoor": {
+      "hash": "c48e47c434",
+      "status": "rejected",
+      "reason": "Exact mask identifies a different opaque paneled interior side/closet door beside the foyer. Actual route crosses the oval-glazed wooden front door associated with O35/O68; O57 is not the crossed indoor-outdoor boundary."
+    },
+    "qoiz87JEwZ2:object:68:outdoor": {
+      "hash": "fa35342ab4",
+      "status": "accepted",
+      "reason": "Target mask marks the same oval-glazed wooden front entrance as O35, with complementary/overlapping native segmentation. Approach and open-porch departure are clear; count O35/O68 together as one physical portal."
+    },
+    "r1Q1Z4BcV1o:object:438:outdoor": {
+      "hash": "32dacb328e",
+      "status": "rejected",
+      "reason": "Exact mask identifies an interior decorative glazed swing door several metres behind the exterior entrance. The route ultimately crosses the outer glazed entrance pair O468/O469 to the porch; O438 is not that indoor-outdoor threshold."
+    },
+    "r1Q1Z4BcV1o:object:468:outdoor": {
+      "hash": "73b7a265e2",
+      "status": "accepted",
+      "reason": "The designated left outer entrance leaf is recognizable in two distant preframes and closely on the porch afterward. It is one half of the same physical double-door entrance as O469. Upward porch rotations weaken presentation but open parking/vegetation context remains visible."
+    },
+    "r1Q1Z4BcV1o:object:469:outdoor": {
+      "hash": "e163889523",
+      "status": "accepted",
+      "reason": "The designated right outer entrance leaf is visible in approach frames 4-6 and immediately outside. Open porch and parking area are explicit. Same physical entrance assembly as O468, so not a second boundary."
+    },
+    "rPc6DW4iMge:object:220:outdoor": {
+      "hash": "460633db5b",
+      "status": "accepted",
+      "reason": "Upstairs lounge to open waterfront balcony. The designated grey glazed assembly is clearly seen twice before crossing and afterward. This lounge opening is spatially separate from the adjoining bedroom opening O232/O242."
+    },
+    "rPc6DW4iMge:object:232:outdoor": {
+      "hash": "f67b6f5da6",
+      "status": "accepted",
+      "reason": "One grey glazed leaf of the bedroom-to-balcony opening is recognizable in several approach frames, followed by explicit waterfront exterior context. Same double-door opening and crossing as O242; count these leaves together."
+    },
+    "rPc6DW4iMge:object:242:outdoor": {
+      "hash": "7a1ea8bb5e",
+      "status": "accepted",
+      "reason": "Opposite grey glazed leaf of the same bedroom balcony opening as O232, with clear target-mask sightings in approach frames 4-5. Native centers on opposite sides of that same opening and identical crossing support one physical assembly, separate from lounge O220."
+    },
+    "rPc6DW4iMge:object:85:outdoor": {
+      "hash": "4c46d93298",
+      "status": "accepted",
+      "reason": "Lower-floor living room to covered open waterfront patio. Actual sliding glazed boundary is repeatedly visible before crossing and afterward; roof/outer facade, patio seating and water through the opening establish context. Distinct lower-level portal from upstairs O220/O232/O242."
+    },
+    "rqfALeAoiTq:object:371:outdoor": {
+      "hash": "77b8b2df18",
+      "status": "uncertain",
+      "reason": "The revised sequence now clearly shows an outdoor street/beach destination, but the designated O371 mesh mask covers a large concrete-looking column/panel in departure frame 8 while pre-crossing target sightings are only thin distant strips. These masks do not establish a clean, recognizable actual door-leaf identity; instance/geometry review is required before certifying this target."
+    },
+    "sT4fr6TAbpF:object:292:outdoor": {
+      "hash": "50a8f606cd",
+      "status": "accepted",
+      "reason": "Enclosed corridor through the mask-identified glazed leaf into the open garden walkway. Multiple recognizable approach sightings and clear vegetation, exterior walls and daylight after crossing establish the transition."
+    },
+    "sT4fr6TAbpF:object:312:outdoor": {
+      "hash": "e7683ad761",
+      "status": "rejected",
+      "reason": "Exact target mask identifies the opaque louvered utility/closet door inside the corridor. The route crosses the different glazed garden-exit leaf O292, so O312 is not the crossed boundary."
+    },
+    "sT4fr6TAbpF:object:322:outdoor": {
+      "hash": "240d0f3ce2",
+      "status": "accepted",
+      "reason": "Enclosed wardrobe/bedroom area through its own single glazed exterior leaf into the side garden. Target is recognizable in approach frames 1 and 3 and clearly outside; it is a different opening from corridor exit O292."
+    },
+    "wc2JMjhGNzB:object:103:outdoor": {
+      "hash": "2094b44c4c",
+      "status": "accepted",
+      "reason": "Target labels portions of the ornate main double-door assembly, including upper/frame-like geometry. Revised approach shows the entrance clearly twice and exterior courtyard is explicit. Same physical opening as O53/O72; prefer an actual leaf O53 or O72 for door-specific material/state annotation."
+    },
+    "wc2JMjhGNzB:object:53:outdoor": {
+      "hash": "2094b44c4c",
+      "status": "accepted",
+      "reason": "Revised sequence resolves the earlier weak-sighting issue: the right ornate entrance leaf is now clearly mask-visible in approach frames 1-2. Route enters the open courtyard. Same physical double-door assembly as O72/O103."
+    },
+    "wc2JMjhGNzB:object:72:outdoor": {
+      "hash": "2094b44c4c",
+      "status": "accepted",
+      "reason": "Left ornate entrance leaf is recognizable twice in the revised approach and again outside. Same main courtyard entrance assembly as O53/O103, not a separate episode boundary."
+    },
+    "vyrNrziPKCB:object:1040:outdoor": {
+      "hash": "0f13851626",
+      "status": "accepted",
+      "reason": "Right glazed leaf of the ornate hall/dining-to-pool-loggia opening is mask-visible in the last two approach views. Pool/sky before crossing and the exterior facade/chairs under the open-sided loggia establish context, although selected departure views mostly face back indoors. Same physical double-door opening as O1054."
+    },
+    "vyrNrziPKCB:object:1054:outdoor": {
+      "hash": "027ae0120b",
+      "status": "accepted",
+      "reason": "Opposite glazed leaf of the same hall/dining-to-pool-loggia opening as O1040. Multiple recognizable approach views and exterior-side views establish the actual boundary; facade, pool-facing openness and outdoor chairs support open-air context."
+    },
+    "vyrNrziPKCB:object:1075:outdoor": {
+      "hash": "0b34f89e76",
+      "status": "accepted",
+      "reason": "Right leaf of the central foyer/stairhall double glazed exit is identifiable in two distant approach images, then clearly from the arched exterior courtyard/loggia. Exterior columns, planter and open court support the transition. Same physical portal as opposite leaf O1081; inward-facing departure rotations weaken presentation but not identity."
+    },
+    "vyrNrziPKCB:object:1081:outdoor": {
+      "hash": "fb1a059f35",
+      "status": "accepted",
+      "reason": "Opposite leaf of the same central foyer-to-arched-courtyard/loggia opening as O1075. Two approach views identify the opened leaf and later exterior-side views show that same double aperture. Count the two leaves as one physical boundary."
+    },
+    "vyrNrziPKCB:object:1328:outdoor": {
+      "hash": "dd60aecf77",
+      "status": "accepted",
+      "reason": "Ornate right leaf of the kitchen/dining-to-open-courtyard opening is clearly visible in approach frames 1-3. Departure exposes courtyard sky and exterior facades. O1342 is the opposite leaf of this same opening; the gym entrance O1335/O1341 is a different opening across the court."
+    },
+    "vyrNrziPKCB:object:1335:outdoor": {
+      "hash": "0febd52fb9",
+      "status": "accepted",
+      "reason": "Ornate right leaf of the gym-to-open-courtyard doorway is recognizable twice in the indoor approach and repeatedly from the court. Same physical double-door opening as O1341, distinct from kitchen opening O1328/O1342 on the opposite side of the courtyard."
+    },
+    "vyrNrziPKCB:object:1341:outdoor": {
+      "hash": "cf3f064bbb",
+      "status": "accepted",
+      "reason": "Opposite ornate leaf of the gym-to-open-courtyard opening, clearly mask-visible in approach frames 2-4 and exterior-side views. Same physical portal as O1335, not another boundary."
+    },
+    "vyrNrziPKCB:object:1342:outdoor": {
+      "hash": "caf0f305b4",
+      "status": "accepted",
+      "reason": "Ornate left leaf of the kitchen/living-to-open-courtyard opening is clearly visible in approach frames 5-6 and immediately outside. Open sky above the courtyard establishes exterior context. Same physical double-door assembly as O1328; gym opening O1335/O1341 is across the court."
+    },
+    "vyrNrziPKCB:object:1357:semi_outdoor": {
+      "hash": "ccbe93579b",
+      "status": "accepted",
+      "reason": "The exact target is the actual kitchen/mudroom-to-garage access door, repeatedly visible before crossing with a car through the opening. Post-crossing views show the car, motorcycle and roller garage door. This corrected v2 witness targets the true garage boundary, not the preceding laundry/mudroom interior door associated with O737/O757."
+    },
+    "vyrNrziPKCB:object:1412:outdoor": {
+      "hash": "cf60f370c7",
+      "status": "rejected",
+      "reason": "Wrong boundary instance: the target mask is a thin component of the dark wooden interior lounge-to-gym doorway, several metres before the actual ornate gym-to-courtyard exit O1335/O1341. Visible interior geometry does not certify the crossed outdoor boundary."
+    },
+    "vyrNrziPKCB:object:18:outdoor": {
+      "hash": "685f0406ce",
+      "status": "accepted",
+      "reason": "Left glazed leaf of the upper gallery/stair-landing-to-roof-terrace double opening is clearly seen in two approach views. Exterior views show the open roof terrace and sky. Same physical opening as opposite leaf O20, separate from the ornate bedroom balcony entrance O87/O89."
+    },
+    "vyrNrziPKCB:object:20:outdoor": {
+      "hash": "45116b6434",
+      "status": "accepted",
+      "reason": "Opposite glazed leaf of the upper gallery/stair-landing-to-roof-terrace double opening is recognizable in multiple approach views and clearly outside. Roof terrace, landscape and sky establish outdoor context. Same physical portal as O18."
+    },
+    "vyrNrziPKCB:object:604:outdoor": {
+      "hash": "cf60f370c7",
+      "status": "rejected",
+      "reason": "Wrong boundary object: exact cyan mask identifies the right opaque wooden leaf of the interior lounge-to-gym doorway. The actual indoor-outdoor crossing is through the different ornate courtyard door O1335/O1341; this earlier indoor doorway must not be counted as an exterior boundary."
+    },
+    "vyrNrziPKCB:object:618:outdoor": {
+      "hash": "cf60f370c7",
+      "status": "rejected",
+      "reason": "Wrong boundary object: exact mask identifies the opposite dark wooden interior lounge-to-gym leaf. The route later exits through the ornate gym-to-courtyard opening O1335/O1341. Target visibility is real but it is not visibility of the crossed outdoor boundary."
+    },
+    "vyrNrziPKCB:object:737:semi_outdoor": {
+      "hash": "ee64775d8b",
+      "status": "rejected",
+      "reason": "Target is the laundry-to-mudroom interior door, paired frame/leaf with O757. Canonical exterior frames7-9 still show mudroom; separate garage opening is reached later. Threshold geometry is uncertain and target is about1.18m from estimated exterior threshold. Reject current wrong-boundary/context witness."
+    },
+    "vyrNrziPKCB:object:757:semi_outdoor": {
+      "hash": "3b31d8c52a",
+      "status": "rejected",
+      "reason": "Same laundry/mudroom interior-door assembly as O737, not the separate door from mudroom into garage. Preframes3-4 already show actual garage opening ahead while target is behind/left; postframes7-9 remain in mudroom. Wrong boundary and misplaced true crossing."
+    },
+    "vyrNrziPKCB:object:87:outdoor": {
+      "hash": "948a2d3155",
+      "status": "accepted",
+      "reason": "Ornate metal/glass left leaf of upper bedroomr2 to balconyr3 double door. Visible before crossing and in exterior lookbacks. Same physical aperture as opposite O89 leaf; does not merge with distant upper-gallery door O98."
+    },
+    "vyrNrziPKCB:object:89:outdoor": {
+      "hash": "9365e507f8",
+      "status": "accepted",
+      "reason": "Opposite ornate metal/glass leaf of same bedroom-balcony aperture O87. Two pre-sightings are edge-on and one meets40pixel boundary exactly; retain quality limitation without changing frozen visibility gate."
+    },
+    "vyrNrziPKCB:object:921:outdoor": {
+      "hash": "387c3a0998",
+      "status": "accepted",
+      "reason": "Glazed leaf at downstairs office/billiards rooms19/21/53 to open-sided patior33. Multiple true pre-sightings, matching opposite leaf O927. Distinct aperture several metres from living-room O922."
+    },
+    "vyrNrziPKCB:object:922:outdoor": {
+      "hash": "bc2a917db5",
+      "status": "accepted",
+      "reason": "Folded glazed door panel at double-height livingroom48 to open-sided patior33. Two pre-sightings clearly establish correct wide opening. Physically separate from office/billiards O921/O927."
+    },
+    "vyrNrziPKCB:object:927:outdoor": {
+      "hash": "a989fdf108",
+      "status": "accepted",
+      "reason": "Opposite glazed leaf of office/billiards-to-patio assembly O921. Three pre-sightings and exterior lookbacks identify same aperture."
+    },
+    "vyrNrziPKCB:object:965:outdoor": {
+      "hash": "45617e7d3e",
+      "status": "accepted",
+      "reason": "Glazed hinged exit from small enclosed bedroom16 to covered open terrace34 beside outdoor basketball court. Preframes4-6 identify door; mesh extends across glass/background in outside view, so surface/material pinpoint remains annotation work."
+    },
+    "vyrNrziPKCB:object:98:outdoor": {
+      "hash": "45116b6434",
+      "status": "accepted",
+      "reason": "Frame/assembly component of the same upper stair-gallery4 to roof terrace1 double doorway as O18/O20; exact RGB comparison confirms opposite leaves and frame share one opening. This is distinct from ornate bedroom-balcony door O87/O89."
+    }
+  },
+  "confirmed_assembly_groups": [
+    {
+      "canonical_object_ids": [
+        "pRbA3pwrgk9:object:404",
+        "pRbA3pwrgk9:object:406"
+      ],
+      "reason": "Exact instance masks identify left and right opened/folding leaves of the same wide living-room-to-city-balcony opening; identical surrounding sofa, TV wall, column and balcony confirm one physical portal."
+    },
+    {
+      "canonical_object_ids": [
+        "qoiz87JEwZ2:object:35",
+        "qoiz87JEwZ2:object:68"
+      ],
+      "reason": "Both native instance masks refer to the same oval-glazed wooden front door at the same opening, with overlapping/complementary mesh labeling; identical image sequence and exterior porch establish one physical boundary."
+    },
+    {
+      "canonical_object_ids": [
+        "r1Q1Z4BcV1o:object:468",
+        "r1Q1Z4BcV1o:object:469"
+      ],
+      "reason": "Left and right leaves of the same outer glazed double entrance, visible together from the timber-roofed porch; O438 is a separate interior door and is rejected, not grouped."
+    },
+    {
+      "canonical_object_ids": [
+        "rPc6DW4iMge:object:232",
+        "rPc6DW4iMge:object:242"
+      ],
+      "reason": "Opposed grey glazed leaves of the same bedroom-to-balcony opening, with identical selected crossing and matching doorway/furniture landmarks. O220 belongs to the neighboring lounge opening and is not grouped; O85 is downstairs."
+    },
+    {
+      "canonical_object_ids": [
+        "wc2JMjhGNzB:object:53",
+        "wc2JMjhGNzB:object:72",
+        "wc2JMjhGNzB:object:103"
+      ],
+      "reason": "Exact masks locate opposite ornate leaves and overlapping upper/frame-like geometry of one main double-door courtyard entrance. Identical selected sequence confirms one physical portal; O53/O72 are preferable leaf representatives."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:1040",
+        "vyrNrziPKCB:object:1054"
+      ],
+      "reason": "Opposite glazed leaves of the same ornate hall/dining-to-pool-loggia opening; surrounding interior decorations, exterior chairs and simultaneous opposite leaves identify one aperture."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:1075",
+        "vyrNrziPKCB:object:1081"
+      ],
+      "reason": "Opposite glazed leaves of one central foyer/stairhall exit to the arched exterior courtyard/loggia, recognizable together in the exterior-side doorway views."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:1328",
+        "vyrNrziPKCB:object:1342"
+      ],
+      "reason": "Opposite ornate leaves of the kitchen/living-to-open-courtyard opening. Kitchen/cabinet and living furniture remain on the same interior side; the separate gym opening is directly across the court and not grouped."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:1335",
+        "vyrNrziPKCB:object:1341"
+      ],
+      "reason": "Opposite ornate leaves of the gym-to-open-courtyard double aperture, visible together across courtyard departure images and with the same gym equipment inside."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:18",
+        "vyrNrziPKCB:object:20"
+      ],
+      "reason": "Opposite glazed leaves of one upper gallery/stair-landing-to-roof-terrace double entrance, directly identifiable from matching balustrade and exterior roof-terrace facade. The ornate bedroom balcony aperture O87/O89 is separate."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:87",
+        "vyrNrziPKCB:object:89"
+      ],
+      "reason": "Secondary exact-mask RGB review confirms opposite ornate leaves of one upper bedroom-to-balcony double doorway."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:921",
+        "vyrNrziPKCB:object:927"
+      ],
+      "reason": "Secondary exact-mask RGB review confirms opposite glazed leaves of one downstairs office/billiards-to-patio doorway, separate from living-room opening O922."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:18",
+        "vyrNrziPKCB:object:20",
+        "vyrNrziPKCB:object:98"
+      ],
+      "reason": "Primary and secondary exact-mask RGB comparisons confirm opposite glazed leaves and frame-like component of one upper stair-gallery-to-roof-terrace double aperture."
+    },
+    {
+      "canonical_object_ids": [
+        "vyrNrziPKCB:object:737",
+        "vyrNrziPKCB:object:757"
+      ],
+      "reason": "Secondary review identifies the same laundry/mudroom interior doorway. Both exterior witnesses are rejected, so this grouping does not add any accepted boundary."
+    }
+  ],
+  "possible_assembly_groups_not_counted_as_confirmed": [
+    {
+      "canonical_object_ids": [
+        "e9zR4mvMWw7:object:219",
+        "e9zR4mvMWw7:object:220"
+      ],
+      "reason": "Appear to be two black front entrance leaves, but both supplied garage-targeting episodes are rejected; no valid physical-boundary sample is certified by this grouping."
+    }
+  ],
+  "rows": [
+    {
+      "candidate_id": "ac26ZMwG7aT:object:449:outdoor",
+      "scan_id": "ac26ZMwG7aT",
+      "boundary_object_id": 449,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/ac26ZMwG7aT_object_449_outdoor_b9367ffc20_mask.jpg",
+      "sequence_sha256": "b9367ffc20",
+      "status": "accepted",
+      "assembly_id": "ac26ZMwG7aT:portal:449",
+      "note": "Furnished living/study area to open-sided porch; the designated glazed leaf is recognizable in approach frames 2-4 and the same porch facade is retained after crossing.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "b8cTxDM8gDG:object:113:outdoor",
+      "scan_id": "b8cTxDM8gDG",
+      "boundary_object_id": 113,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/b8cTxDM8gDG_object_113_outdoor_38c7f807c6_mask.jpg",
+      "sequence_sha256": "38c7f807c6",
+      "status": "accepted",
+      "assembly_id": "b8cTxDM8gDG:portal:113",
+      "note": "Actual ornate front entrance leaf is seen before crossing. Additional original horizontal and upward views at all six canonical postcapture positions unequivocally establish a roofless open-air courtyard: exposed sky, palms and exterior facade. Initial uncertainty came from the canonical selected viewing directions, not actual enclosure. Canonical 12-frame sequence and hash remain unchanged; accepted with weak outward-context-presentation warning.",
+      "human_certified": false,
+      "quality_flags": [
+        "canonical_post_views_mostly_face_inward",
+        "context_confirmed_from_alternate_original_views"
+      ],
+      "additional_context_review": [
+        {
+          "candidate_id": "b8cTxDM8gDG:object:113:outdoor",
+          "canonical_sequence_sha256": "38c7f807c6",
+          "captures": [
+            "e0ce5adf15b747ae9adba4d079ca28cd",
+            "47a909e21ba94ce3a681a72afe023b5d",
+            "1931f73f13c74af8a1cd10d5820b742a"
+          ],
+          "sheet": "rgb_review/context_b8cTxDM8gDG_113_0.jpg",
+          "source_images": [
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i1_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i1_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i1_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i1_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i1_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i1_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i0_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i0_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i0_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i0_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i0_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/e0ce5adf15b747ae9adba4d079ca28cd_i0_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i1_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i1_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i1_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i1_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i1_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i1_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i0_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i0_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i0_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i0_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i0_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/47a909e21ba94ce3a681a72afe023b5d_i0_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i1_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i1_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i1_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i1_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i1_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i1_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i0_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i0_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i0_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i0_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i0_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/1931f73f13c74af8a1cd10d5820b742a_i0_5.jpg"
+          ]
+        },
+        {
+          "candidate_id": "b8cTxDM8gDG:object:113:outdoor",
+          "canonical_sequence_sha256": "38c7f807c6",
+          "captures": [
+            "9620811a2481419a9076464430eaa77f",
+            "58f1fa572d784dceb2b6f33ae2465273",
+            "510f11a48a534480a57f7347d08f37d0"
+          ],
+          "sheet": "rgb_review/context_b8cTxDM8gDG_113_3.jpg",
+          "source_images": [
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i1_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i1_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i1_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i1_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i1_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i1_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i0_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i0_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i0_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i0_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i0_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/9620811a2481419a9076464430eaa77f_i0_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i1_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i1_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i1_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i1_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i1_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i1_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i0_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i0_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i0_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i0_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i0_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/58f1fa572d784dceb2b6f33ae2465273_i0_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i1_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i1_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i1_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i1_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i1_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i1_5.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i0_0.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i0_1.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i0_2.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i0_3.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i0_4.jpg",
+            "dataset/v1/scans/b8cTxDM8gDG/undistorted_color_images/510f11a48a534480a57f7347d08f37d0_i0_5.jpg"
+          ]
+        }
+      ],
+      "canonical_witness_unchanged": true
+    },
+    {
+      "candidate_id": "b8cTxDM8gDG:object:302:outdoor",
+      "scan_id": "b8cTxDM8gDG",
+      "boundary_object_id": 302,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/b8cTxDM8gDG_object_302_outdoor_9a20f20751_mask.jpg",
+      "sequence_sha256": "9a20f20751",
+      "status": "accepted",
+      "assembly_id": "b8cTxDM8gDG:portal:302",
+      "note": "Furnished living/kitchen space to open ocean-facing balcony. The same sliding glazed leaf is seen closely before and after crossing; outside decking and ocean are visible.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "b8cTxDM8gDG:object:325:outdoor",
+      "scan_id": "b8cTxDM8gDG",
+      "boundary_object_id": 325,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/b8cTxDM8gDG_object_325_outdoor_9570684a65_mask.jpg",
+      "sequence_sha256": "9570684a65",
+      "status": "accepted",
+      "assembly_id": "b8cTxDM8gDG:portal:325",
+      "note": "Upper-level sitting/bedroom space to its open ocean-facing balcony; designated folding/glazed leaf is clearly seen in two approach frames and repeatedly outside. This is a separate level/portal from O302.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "cV4RVeZvu5T:object:2:outdoor",
+      "scan_id": "cV4RVeZvu5T",
+      "boundary_object_id": 2,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/cV4RVeZvu5T_object_2_outdoor_2e313c3656_mask.jpg",
+      "sequence_sha256": "2e313c3656",
+      "status": "accepted",
+      "assembly_id": "cV4RVeZvu5T:portal:2",
+      "note": "Interior rooms/hallway to open rock-shaped exterior porch. The distinctive dark paneled door is clearly visible before crossing in frames 4-5 and the exterior rock opening exposes sky and vegetation.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "e9zR4mvMWw7:object:142:outdoor",
+      "scan_id": "e9zR4mvMWw7",
+      "boundary_object_id": 142,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/e9zR4mvMWw7_object_142_outdoor_0703a89dd3_mask.jpg",
+      "sequence_sha256": "0703a89dd3",
+      "status": "accepted",
+      "assembly_id": "e9zR4mvMWw7:portal:142",
+      "note": "Dining/living interior to covered open patio; designated sliding glazed door is clearly seen in frames 1-3 and from outside. Patio furniture, facade and exposed side establish exterior context.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "e9zR4mvMWw7:object:219:semi_outdoor",
+      "scan_id": "e9zR4mvMWw7",
+      "boundary_object_id": 219,
+      "context_class": "semi_outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/e9zR4mvMWw7_object_219_semi_outdoor_b449bcd938_mask.jpg",
+      "sequence_sha256": "b449bcd938",
+      "status": "rejected",
+      "assembly_id": "e9zR4mvMWw7:portal:219",
+      "note": "Wrong boundary object: O219 is a black front entrance leaf seen beside the street-facing doorway. The selected indoor-to-garage route crosses the different white door on the left (O39), not O219.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "e9zR4mvMWw7:object:220:semi_outdoor",
+      "scan_id": "e9zR4mvMWw7",
+      "boundary_object_id": 220,
+      "context_class": "semi_outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/e9zR4mvMWw7_object_220_semi_outdoor_df7e6e2f0a_mask.jpg",
+      "sequence_sha256": "df7e6e2f0a",
+      "status": "rejected",
+      "assembly_id": "e9zR4mvMWw7:portal:220",
+      "note": "Wrong boundary object: O220 is the other opened black front entrance leaf. The selected route instead crosses the white garage access door, so visibility of O220 does not establish visibility of the crossed boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "e9zR4mvMWw7:object:39:semi_outdoor",
+      "scan_id": "e9zR4mvMWw7",
+      "boundary_object_id": 39,
+      "context_class": "semi_outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/e9zR4mvMWw7_object_39_semi_outdoor_477ab07cff_mask.jpg",
+      "sequence_sha256": "477ab07cff",
+      "status": "accepted",
+      "assembly_id": "e9zR4mvMWw7:portal:39",
+      "note": "The designated white door is the actual interior-to-garage boundary; it is visible in approach frames 5-6 and from the garage stairs. Roller-door mechanism establishes approved garage context.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "kEZ7cmS4wCh:object:56:outdoor",
+      "scan_id": "kEZ7cmS4wCh",
+      "boundary_object_id": 56,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/kEZ7cmS4wCh_object_56_outdoor_725f43652b_mask.jpg",
+      "sequence_sha256": "725f43652b",
+      "status": "accepted",
+      "assembly_id": "kEZ7cmS4wCh:portal:56",
+      "note": "Living/dining interior to open scenic terrace. The large glazed sliding leaf is seen before crossing and repeatedly from outside; roof edge, terrace and exposed landscape establish the transition despite unavailable polygon-threshold point.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "p5wJjkQkbXX:object:113:semi_outdoor",
+      "scan_id": "p5wJjkQkbXX",
+      "boundary_object_id": 113,
+      "context_class": "semi_outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/p5wJjkQkbXX_object_113_semi_outdoor_684e687a88_mask.jpg",
+      "sequence_sha256": "684e687a88",
+      "status": "accepted",
+      "assembly_id": "p5wJjkQkbXX:portal:113",
+      "note": "Exact target mask identifies the opened wooden hall-to-garage access door in approach frames 3-5. Departure reveals the storage-lined garage and roller door, establishing the intended semi-outdoor transition.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "p5wJjkQkbXX:object:570:outdoor",
+      "scan_id": "p5wJjkQkbXX",
+      "boundary_object_id": 570,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/p5wJjkQkbXX_object_570_outdoor_6ff534a8ee_mask.jpg",
+      "sequence_sha256": "6ff534a8ee",
+      "status": "accepted",
+      "assembly_id": "p5wJjkQkbXX:portal:570",
+      "note": "Designated folded glazed door is seen in two approach frames and from the roofed open-sided balcony afterward. Exterior railing, landscape and open sky explicitly establish outdoor context.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "p5wJjkQkbXX:object:597:outdoor",
+      "scan_id": "p5wJjkQkbXX",
+      "boundary_object_id": 597,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/p5wJjkQkbXX_object_597_outdoor_7af77f7c3c_mask.jpg",
+      "sequence_sha256": "7af77f7c3c",
+      "status": "accepted",
+      "assembly_id": "p5wJjkQkbXX:portal:597",
+      "note": "Actual large wooden front entrance door is correctly identified and repeatedly visible. Additional original horizontal and upward views at the three canonical postcapture positions unequivocally establish a roofed but open-sided porch overlooking street, trees and sky. Initial uncertainty came from inward-facing canonical departure views, not actual enclosure. Canonical 12-frame sequence and hash remain unchanged; accepted with weak outward-context-presentation warning.",
+      "human_certified": false,
+      "quality_flags": [
+        "canonical_post_views_mostly_face_inward",
+        "context_confirmed_from_alternate_original_views"
+      ],
+      "additional_context_review": [
+        {
+          "candidate_id": "p5wJjkQkbXX:object:597:outdoor",
+          "canonical_sequence_sha256": "7af77f7c3c",
+          "captures": [
+            "fe9dd44381fe4a4f8d329ddf3d8582ac",
+            "ee82e12abf7d4665b54b4301e749876a",
+            "49d5bf2abff24f709ca005ce3a3c9ed5"
+          ],
+          "sheet": "rgb_review/context_p5wJjkQkbXX_597_0.jpg",
+          "source_images": [
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i1_0.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i1_1.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i1_2.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i1_3.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i1_4.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i1_5.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i0_0.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i0_1.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i0_2.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i0_3.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i0_4.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/fe9dd44381fe4a4f8d329ddf3d8582ac_i0_5.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i1_0.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i1_1.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i1_2.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i1_3.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i1_4.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i1_5.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i0_0.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i0_1.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i0_2.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i0_3.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i0_4.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/ee82e12abf7d4665b54b4301e749876a_i0_5.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i1_0.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i1_1.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i1_2.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i1_3.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i1_4.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i1_5.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i0_0.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i0_1.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i0_2.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i0_3.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i0_4.jpg",
+            "dataset/v1/scans/p5wJjkQkbXX/undistorted_color_images/49d5bf2abff24f709ca005ce3a3c9ed5_i0_5.jpg"
+          ]
+        }
+      ],
+      "canonical_witness_unchanged": true
+    },
+    {
+      "candidate_id": "pRbA3pwrgk9:object:404:outdoor",
+      "scan_id": "pRbA3pwrgk9",
+      "boundary_object_id": 404,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/pRbA3pwrgk9_object_404_outdoor_3fc36a19a5_mask.jpg",
+      "sequence_sha256": "3fc36a19a5",
+      "status": "accepted",
+      "assembly_id": "pRbA3pwrgk9:portal:404",
+      "note": "Exact mask marks the left opened glazed leaf of the living-room balcony opening; it is clearly visible in several approach and departure frames. City-facing open balcony is apparent. Same physical portal assembly as O406, not an additional boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "pRbA3pwrgk9:object:406:outdoor",
+      "scan_id": "pRbA3pwrgk9",
+      "boundary_object_id": 406,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/pRbA3pwrgk9_object_406_outdoor_df1dd2f0fa_mask.jpg",
+      "sequence_sha256": "df1dd2f0fa",
+      "status": "accepted",
+      "assembly_id": "pRbA3pwrgk9:portal:404",
+      "note": "Exact mask marks the opposite/right folding glazed leaf of the same wide living-room balcony opening. Multiple approach sightings and explicit skyline/railing support the transition. Same physical portal assembly as O404.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "q9vSo1VnCiC:object:234:outdoor",
+      "scan_id": "q9vSo1VnCiC",
+      "boundary_object_id": 234,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/q9vSo1VnCiC_object_234_outdoor_195a0c7702_mask.jpg",
+      "sequence_sha256": "195a0c7702",
+      "status": "accepted",
+      "assembly_id": "q9vSo1VnCiC:portal:234",
+      "note": "Enclosed living room through the designated broad glazed opening into an open-sided pergola/pool patio. Repeated mask-supported pre-crossing sightings and clear pool, vegetation and sky after crossing establish a useful transition.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "qoiz87JEwZ2:object:35:outdoor",
+      "scan_id": "qoiz87JEwZ2",
+      "boundary_object_id": 35,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/qoiz87JEwZ2_object_35_outdoor_fa35342ab4_mask.jpg",
+      "sequence_sha256": "fa35342ab4",
+      "status": "accepted",
+      "assembly_id": "qoiz87JEwZ2:portal:35",
+      "note": "Designated mask lies on the oval-glazed main front door, seen in multiple approach and porch-side views. Open porch columns and landscape establish outdoor context. O35 and O68 are parts/front-back labels of this same physical front door, not separate boundaries.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "qoiz87JEwZ2:object:57:outdoor",
+      "scan_id": "qoiz87JEwZ2",
+      "boundary_object_id": 57,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/qoiz87JEwZ2_object_57_outdoor_c48e47c434_mask.jpg",
+      "sequence_sha256": "c48e47c434",
+      "status": "rejected",
+      "assembly_id": "qoiz87JEwZ2:portal:57",
+      "note": "Exact mask identifies a different opaque paneled interior side/closet door beside the foyer. Actual route crosses the oval-glazed wooden front door associated with O35/O68; O57 is not the crossed indoor-outdoor boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "qoiz87JEwZ2:object:68:outdoor",
+      "scan_id": "qoiz87JEwZ2",
+      "boundary_object_id": 68,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/qoiz87JEwZ2_object_68_outdoor_fa35342ab4_mask.jpg",
+      "sequence_sha256": "fa35342ab4",
+      "status": "accepted",
+      "assembly_id": "qoiz87JEwZ2:portal:35",
+      "note": "Target mask marks the same oval-glazed wooden front entrance as O35, with complementary/overlapping native segmentation. Approach and open-porch departure are clear; count O35/O68 together as one physical portal.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "r1Q1Z4BcV1o:object:438:outdoor",
+      "scan_id": "r1Q1Z4BcV1o",
+      "boundary_object_id": 438,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/r1Q1Z4BcV1o_object_438_outdoor_32dacb328e_mask.jpg",
+      "sequence_sha256": "32dacb328e",
+      "status": "rejected",
+      "assembly_id": "r1Q1Z4BcV1o:portal:438",
+      "note": "Exact mask identifies an interior decorative glazed swing door several metres behind the exterior entrance. The route ultimately crosses the outer glazed entrance pair O468/O469 to the porch; O438 is not that indoor-outdoor threshold.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "r1Q1Z4BcV1o:object:468:outdoor",
+      "scan_id": "r1Q1Z4BcV1o",
+      "boundary_object_id": 468,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/r1Q1Z4BcV1o_object_468_outdoor_73b7a265e2_mask.jpg",
+      "sequence_sha256": "73b7a265e2",
+      "status": "accepted",
+      "assembly_id": "r1Q1Z4BcV1o:portal:468",
+      "note": "The designated left outer entrance leaf is recognizable in two distant preframes and closely on the porch afterward. It is one half of the same physical double-door entrance as O469. Upward porch rotations weaken presentation but open parking/vegetation context remains visible.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "r1Q1Z4BcV1o:object:469:outdoor",
+      "scan_id": "r1Q1Z4BcV1o",
+      "boundary_object_id": 469,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/r1Q1Z4BcV1o_object_469_outdoor_e163889523_mask.jpg",
+      "sequence_sha256": "e163889523",
+      "status": "accepted",
+      "assembly_id": "r1Q1Z4BcV1o:portal:468",
+      "note": "The designated right outer entrance leaf is visible in approach frames 4-6 and immediately outside. Open porch and parking area are explicit. Same physical entrance assembly as O468, so not a second boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "rPc6DW4iMge:object:220:outdoor",
+      "scan_id": "rPc6DW4iMge",
+      "boundary_object_id": 220,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/rPc6DW4iMge_object_220_outdoor_460633db5b_mask.jpg",
+      "sequence_sha256": "460633db5b",
+      "status": "accepted",
+      "assembly_id": "rPc6DW4iMge:portal:220",
+      "note": "Upstairs lounge to open waterfront balcony. The designated grey glazed assembly is clearly seen twice before crossing and afterward. This lounge opening is spatially separate from the adjoining bedroom opening O232/O242.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "rPc6DW4iMge:object:232:outdoor",
+      "scan_id": "rPc6DW4iMge",
+      "boundary_object_id": 232,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/rPc6DW4iMge_object_232_outdoor_f67b6f5da6_mask.jpg",
+      "sequence_sha256": "f67b6f5da6",
+      "status": "accepted",
+      "assembly_id": "rPc6DW4iMge:portal:232",
+      "note": "One grey glazed leaf of the bedroom-to-balcony opening is recognizable in several approach frames, followed by explicit waterfront exterior context. Same double-door opening and crossing as O242; count these leaves together.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "rPc6DW4iMge:object:242:outdoor",
+      "scan_id": "rPc6DW4iMge",
+      "boundary_object_id": 242,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/rPc6DW4iMge_object_242_outdoor_7a1ea8bb5e_mask.jpg",
+      "sequence_sha256": "7a1ea8bb5e",
+      "status": "accepted",
+      "assembly_id": "rPc6DW4iMge:portal:232",
+      "note": "Opposite grey glazed leaf of the same bedroom balcony opening as O232, with clear target-mask sightings in approach frames 4-5. Native centers on opposite sides of that same opening and identical crossing support one physical assembly, separate from lounge O220.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "rPc6DW4iMge:object:85:outdoor",
+      "scan_id": "rPc6DW4iMge",
+      "boundary_object_id": 85,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/rPc6DW4iMge_object_85_outdoor_4c46d93298_mask.jpg",
+      "sequence_sha256": "4c46d93298",
+      "status": "accepted",
+      "assembly_id": "rPc6DW4iMge:portal:85",
+      "note": "Lower-floor living room to covered open waterfront patio. Actual sliding glazed boundary is repeatedly visible before crossing and afterward; roof/outer facade, patio seating and water through the opening establish context. Distinct lower-level portal from upstairs O220/O232/O242.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "rqfALeAoiTq:object:371:outdoor",
+      "scan_id": "rqfALeAoiTq",
+      "boundary_object_id": 371,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/rqfALeAoiTq_object_371_outdoor_77b8b2df18_mask.jpg",
+      "sequence_sha256": "77b8b2df18",
+      "status": "uncertain",
+      "assembly_id": "rqfALeAoiTq:portal:371",
+      "note": "The revised sequence now clearly shows an outdoor street/beach destination, but the designated O371 mesh mask covers a large concrete-looking column/panel in departure frame 8 while pre-crossing target sightings are only thin distant strips. These masks do not establish a clean, recognizable actual door-leaf identity; instance/geometry review is required before certifying this target.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "sT4fr6TAbpF:object:292:outdoor",
+      "scan_id": "sT4fr6TAbpF",
+      "boundary_object_id": 292,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/sT4fr6TAbpF_object_292_outdoor_50a8f606cd_mask.jpg",
+      "sequence_sha256": "50a8f606cd",
+      "status": "accepted",
+      "assembly_id": "sT4fr6TAbpF:portal:292",
+      "note": "Enclosed corridor through the mask-identified glazed leaf into the open garden walkway. Multiple recognizable approach sightings and clear vegetation, exterior walls and daylight after crossing establish the transition.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "sT4fr6TAbpF:object:312:outdoor",
+      "scan_id": "sT4fr6TAbpF",
+      "boundary_object_id": 312,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/sT4fr6TAbpF_object_312_outdoor_e7683ad761_mask.jpg",
+      "sequence_sha256": "e7683ad761",
+      "status": "rejected",
+      "assembly_id": "sT4fr6TAbpF:portal:312",
+      "note": "Exact target mask identifies the opaque louvered utility/closet door inside the corridor. The route crosses the different glazed garden-exit leaf O292, so O312 is not the crossed boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "sT4fr6TAbpF:object:322:outdoor",
+      "scan_id": "sT4fr6TAbpF",
+      "boundary_object_id": 322,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/sT4fr6TAbpF_object_322_outdoor_240d0f3ce2_mask.jpg",
+      "sequence_sha256": "240d0f3ce2",
+      "status": "accepted",
+      "assembly_id": "sT4fr6TAbpF:portal:322",
+      "note": "Enclosed wardrobe/bedroom area through its own single glazed exterior leaf into the side garden. Target is recognizable in approach frames 1 and 3 and clearly outside; it is a different opening from corridor exit O292.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1040:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1040,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1040_outdoor_0f13851626_mask.jpg",
+      "sequence_sha256": "0f13851626",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1040",
+      "note": "Right glazed leaf of the ornate hall/dining-to-pool-loggia opening is mask-visible in the last two approach views. Pool/sky before crossing and the exterior facade/chairs under the open-sided loggia establish context, although selected departure views mostly face back indoors. Same physical double-door opening as O1054.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1054:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1054,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1054_outdoor_027ae0120b_mask.jpg",
+      "sequence_sha256": "027ae0120b",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1040",
+      "note": "Opposite glazed leaf of the same hall/dining-to-pool-loggia opening as O1040. Multiple recognizable approach views and exterior-side views establish the actual boundary; facade, pool-facing openness and outdoor chairs support open-air context.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1075:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1075,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1075_outdoor_0b34f89e76_mask.jpg",
+      "sequence_sha256": "0b34f89e76",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1075",
+      "note": "Right leaf of the central foyer/stairhall double glazed exit is identifiable in two distant approach images, then clearly from the arched exterior courtyard/loggia. Exterior columns, planter and open court support the transition. Same physical portal as opposite leaf O1081; inward-facing departure rotations weaken presentation but not identity.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1081:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1081,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1081_outdoor_fb1a059f35_mask.jpg",
+      "sequence_sha256": "fb1a059f35",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1075",
+      "note": "Opposite leaf of the same central foyer-to-arched-courtyard/loggia opening as O1075. Two approach views identify the opened leaf and later exterior-side views show that same double aperture. Count the two leaves as one physical boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1328:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1328,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1328_outdoor_dd60aecf77_mask.jpg",
+      "sequence_sha256": "dd60aecf77",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1328",
+      "note": "Ornate right leaf of the kitchen/dining-to-open-courtyard opening is clearly visible in approach frames 1-3. Departure exposes courtyard sky and exterior facades. O1342 is the opposite leaf of this same opening; the gym entrance O1335/O1341 is a different opening across the court.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1335:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1335,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1335_outdoor_0febd52fb9_mask.jpg",
+      "sequence_sha256": "0febd52fb9",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1335",
+      "note": "Ornate right leaf of the gym-to-open-courtyard doorway is recognizable twice in the indoor approach and repeatedly from the court. Same physical double-door opening as O1341, distinct from kitchen opening O1328/O1342 on the opposite side of the courtyard.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1341:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1341,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1341_outdoor_cf3f064bbb_mask.jpg",
+      "sequence_sha256": "cf3f064bbb",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1335",
+      "note": "Opposite ornate leaf of the gym-to-open-courtyard opening, clearly mask-visible in approach frames 2-4 and exterior-side views. Same physical portal as O1335, not another boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1342:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1342,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1342_outdoor_caf0f305b4_mask.jpg",
+      "sequence_sha256": "caf0f305b4",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1328",
+      "note": "Ornate left leaf of the kitchen/living-to-open-courtyard opening is clearly visible in approach frames 5-6 and immediately outside. Open sky above the courtyard establishes exterior context. Same physical double-door assembly as O1328; gym opening O1335/O1341 is across the court.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1357:semi_outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1357,
+      "context_class": "semi_outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1357_semi_outdoor_ccbe93579b_mask.jpg",
+      "sequence_sha256": "ccbe93579b",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:1357",
+      "note": "The exact target is the actual kitchen/mudroom-to-garage access door, repeatedly visible before crossing with a car through the opening. Post-crossing views show the car, motorcycle and roller garage door. This corrected v2 witness targets the true garage boundary, not the preceding laundry/mudroom interior door associated with O737/O757.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:1412:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 1412,
+      "context_class": "outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/vyrNrziPKCB_object_1412_outdoor_cf60f370c7_mask.jpg",
+      "sequence_sha256": "cf60f370c7",
+      "status": "rejected",
+      "assembly_id": "vyrNrziPKCB:portal:1412",
+      "note": "Wrong boundary instance: the target mask is a thin component of the dark wooden interior lounge-to-gym doorway, several metres before the actual ornate gym-to-courtyard exit O1335/O1341. Visible interior geometry does not certify the crossed outdoor boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:18:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 18,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_18_outdoor_685f0406ce_mask.jpg",
+      "sequence_sha256": "685f0406ce",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:18",
+      "note": "Left glazed leaf of the upper gallery/stair-landing-to-roof-terrace double opening is clearly seen in two approach views. Exterior views show the open roof terrace and sky. Same physical opening as opposite leaf O20, separate from the ornate bedroom balcony entrance O87/O89.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:20:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 20,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_20_outdoor_45116b6434_mask.jpg",
+      "sequence_sha256": "45116b6434",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:18",
+      "note": "Opposite glazed leaf of the upper gallery/stair-landing-to-roof-terrace double opening is recognizable in multiple approach views and clearly outside. Roof terrace, landscape and sky establish outdoor context. Same physical portal as O18.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:604:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 604,
+      "context_class": "outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/vyrNrziPKCB_object_604_outdoor_cf60f370c7_mask.jpg",
+      "sequence_sha256": "cf60f370c7",
+      "status": "rejected",
+      "assembly_id": "vyrNrziPKCB:portal:604",
+      "note": "Wrong boundary object: exact cyan mask identifies the right opaque wooden leaf of the interior lounge-to-gym doorway. The actual indoor-outdoor crossing is through the different ornate courtyard door O1335/O1341; this earlier indoor doorway must not be counted as an exterior boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:618:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 618,
+      "context_class": "outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/vyrNrziPKCB_object_618_outdoor_cf60f370c7_mask.jpg",
+      "sequence_sha256": "cf60f370c7",
+      "status": "rejected",
+      "assembly_id": "vyrNrziPKCB:portal:618",
+      "note": "Wrong boundary object: exact mask identifies the opposite dark wooden interior lounge-to-gym leaf. The route later exits through the ornate gym-to-courtyard opening O1335/O1341. Target visibility is real but it is not visibility of the crossed outdoor boundary.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:737:semi_outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 737,
+      "context_class": "semi_outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_737_semi_outdoor_ee64775d8b_mask.jpg",
+      "sequence_sha256": "ee64775d8b",
+      "status": "rejected",
+      "assembly_id": "vyrNrziPKCB:portal:737",
+      "note": "Target is the laundry-to-mudroom interior door, paired frame/leaf with O757. Canonical exterior frames7-9 still show mudroom; separate garage opening is reached later. Threshold geometry is uncertain and target is about1.18m from estimated exterior threshold. Reject current wrong-boundary/context witness.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:757:semi_outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 757,
+      "context_class": "semi_outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_757_semi_outdoor_3b31d8c52a_mask.jpg",
+      "sequence_sha256": "3b31d8c52a",
+      "status": "rejected",
+      "assembly_id": "vyrNrziPKCB:portal:737",
+      "note": "Same laundry/mudroom interior-door assembly as O737, not the separate door from mudroom into garage. Preframes3-4 already show actual garage opening ahead while target is behind/left; postframes7-9 remain in mudroom. Wrong boundary and misplaced true crossing.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:87:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 87,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_87_outdoor_948a2d3155_mask.jpg",
+      "sequence_sha256": "948a2d3155",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:87",
+      "note": "Ornate metal/glass left leaf of upper bedroomr2 to balconyr3 double door. Visible before crossing and in exterior lookbacks. Same physical aperture as opposite O89 leaf; does not merge with distant upper-gallery door O98.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:89:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 89,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_89_outdoor_9365e507f8_mask.jpg",
+      "sequence_sha256": "9365e507f8",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:87",
+      "note": "Opposite ornate metal/glass leaf of same bedroom-balcony aperture O87. Two pre-sightings are edge-on and one meets40pixel boundary exactly; retain quality limitation without changing frozen visibility gate.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:921:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 921,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_921_outdoor_387c3a0998_mask.jpg",
+      "sequence_sha256": "387c3a0998",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:921",
+      "note": "Glazed leaf at downstairs office/billiards rooms19/21/53 to open-sided patior33. Multiple true pre-sightings, matching opposite leaf O927. Distinct aperture several metres from living-room O922.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:922:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 922,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/vyrNrziPKCB_object_922_outdoor_bc2a917db5_mask.jpg",
+      "sequence_sha256": "bc2a917db5",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:922",
+      "note": "Folded glazed door panel at double-height livingroom48 to open-sided patior33. Two pre-sightings clearly establish correct wide opening. Physically separate from office/billiards O921/O927.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:927:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 927,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_927_outdoor_a989fdf108_mask.jpg",
+      "sequence_sha256": "a989fdf108",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:921",
+      "note": "Opposite glazed leaf of office/billiards-to-patio assembly O921. Three pre-sightings and exterior lookbacks identify same aperture.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:965:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 965,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_965_outdoor_45617e7d3e_mask.jpg",
+      "sequence_sha256": "45617e7d3e",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:965",
+      "note": "Glazed hinged exit from small enclosed bedroom16 to covered open terrace34 beside outdoor basketball court. Preframes4-6 identify door; mesh extends across glass/background in outside view, so surface/material pinpoint remains annotation work.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "vyrNrziPKCB:object:98:outdoor",
+      "scan_id": "vyrNrziPKCB",
+      "boundary_object_id": 98,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/vyrNrziPKCB_object_98_outdoor_45116b6434_mask.jpg",
+      "sequence_sha256": "45116b6434",
+      "status": "accepted",
+      "assembly_id": "vyrNrziPKCB:portal:18",
+      "note": "Frame/assembly component of the same upper stair-gallery4 to roof terrace1 double doorway as O18/O20; exact RGB comparison confirms opposite leaves and frame share one opening. This is distinct from ornate bedroom-balcony door O87/O89.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "wc2JMjhGNzB:object:103:outdoor",
+      "scan_id": "wc2JMjhGNzB",
+      "boundary_object_id": 103,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/wc2JMjhGNzB_object_103_outdoor_2094b44c4c_mask.jpg",
+      "sequence_sha256": "2094b44c4c",
+      "status": "accepted",
+      "assembly_id": "wc2JMjhGNzB:portal:53",
+      "note": "Target labels portions of the ornate main double-door assembly, including upper/frame-like geometry. Revised approach shows the entrance clearly twice and exterior courtyard is explicit. Same physical opening as O53/O72; prefer an actual leaf O53 or O72 for door-specific material/state annotation.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "wc2JMjhGNzB:object:53:outdoor",
+      "scan_id": "wc2JMjhGNzB",
+      "boundary_object_id": 53,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/wc2JMjhGNzB_object_53_outdoor_2094b44c4c_mask.jpg",
+      "sequence_sha256": "2094b44c4c",
+      "status": "accepted",
+      "assembly_id": "wc2JMjhGNzB:portal:53",
+      "note": "Revised sequence resolves the earlier weak-sighting issue: the right ornate entrance leaf is now clearly mask-visible in approach frames 1-2. Route enters the open courtyard. Same physical double-door assembly as O72/O103.",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "wc2JMjhGNzB:object:72:outdoor",
+      "scan_id": "wc2JMjhGNzB",
+      "boundary_object_id": 72,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/wc2JMjhGNzB_object_72_outdoor_2094b44c4c_mask.jpg",
+      "sequence_sha256": "2094b44c4c",
+      "status": "accepted",
+      "assembly_id": "wc2JMjhGNzB:portal:53",
+      "note": "Left ornate entrance leaf is recognizable twice in the revised approach and again outside. Same main courtyard entrance assembly as O53/O103, not a separate episode boundary.",
+      "human_certified": false
+    }
+  ],
+  "scope_note": "All 56 lowercase-start scan witnesses in frozen final v2 gallery reviewed. Acceptance is assistant RGB screening, not human-certified boundary/transparency/state ground truth. Physical groups require observed same opening; uncertain proximity groups are not deduplicated as confirmed.",
+  "summary": {
+    "reviewed_native_candidates": 56,
+    "statuses": {
+      "accepted": 45,
+      "rejected": 10,
+      "uncertain": 1
+    },
+    "accepted_physical_boundaries": 31,
+    "accepted_physical_by_context": {
+      "outdoor": 28,
+      "semi_outdoor": 3
+    },
+    "accepted_buildings": 14,
+    "accepted_physical_by_building": {
+      "ac26ZMwG7aT": 1,
+      "b8cTxDM8gDG": 3,
+      "cV4RVeZvu5T": 1,
+      "e9zR4mvMWw7": 2,
+      "kEZ7cmS4wCh": 1,
+      "p5wJjkQkbXX": 3,
+      "pRbA3pwrgk9": 1,
+      "q9vSo1VnCiC": 1,
+      "qoiz87JEwZ2": 1,
+      "r1Q1Z4BcV1o": 1,
+      "rPc6DW4iMge": 3,
+      "sT4fr6TAbpF": 2,
+      "vyrNrziPKCB": 10,
+      "wc2JMjhGNzB": 1
+    }
+  }
+}

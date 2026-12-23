@@ -1,0 +1,17 @@
+# BLOCKMIND: scoring and statistics environment (Python 3.11): scripts/final_score.py, final_stats.py,
+# final_baselines.py, final_s1_review.py, final_s1_report.py, final_agreement.py.
+#   python3.11 -m venv .venv_stats && .venv_stats/bin/pip install -r requirements/stats.txt
+numpy==2.2.6
+scipy==1.17.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+pandas==3.1.2
+matplotlib==3.11.2
+pillow==12.3.0
+jsonschema==4.26.0
+httpx==0.28.1
+requests==2.34.2
+# only for the zero-shot image baselines (final_baselines.py clip; a GPU helps):
+torch==2.8.0
+transformers==4.57.1
+open_clip_torch==4.2.2

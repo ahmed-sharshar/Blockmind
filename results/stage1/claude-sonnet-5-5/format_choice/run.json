@@ -1,0 +1,139 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "claude-sonnet-5-5",
+ "model_version": "claude-sonnet-5-5",
+ "provider": "anthropic",
+ "date_started": "2026-12-15T23:03:18.427650+00:00",
+ "temperature": null,
+ "sampling": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort xhigh",
+ "reasoning_cap": 16384,
+ "effort": "xhigh",
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "sent as rendered (1280x1024 PNG / JPEG, base64); Anthropic resizes larger images server-side; the input tokens per request are in usage",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "4ec99444fb8365acc094174dda55428e46519e18188e1656061189b3008168f5",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "09f7b61292ee67e75bee4d57ecced71b252dc244a523f072711d0e500fb707c8",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "format:choice",
+  "label": "format:on:choice",
+  "sampling": "greedy",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {},
+  "format_texts": {
+   "S1-A": {
+    "system": [
+     "Return exactly the requested JSON object and no explanation.",
+     "Return exactly the requested values, one per line, and no explanation."
+    ],
+    "user": [
+     "Required JSON structure (replace the placeholders with your selected values):\n{\"material\": \"<one listed material option>\", \"reflectance\": \"<one listed reflectance option>\"}",
+     "Reply with only your selected values for material and reflectance, one per line in that order, and nothing else (replace each placeholder with your selected value):\n<one listed material option>\n<one listed reflectance option>"
+    ]
+   },
+   "S1-P": {
+    "system": [
+     "Return only the requested JSON object without explanation.",
+     "Return exactly the requested values, one per line, and no explanation."
+    ],
+    "user": [
+     "Return exactly {\"heat_capacity_estimate\": <number>, \"thermal_mass\": \"<one listed option>\", \"porosity\": \"<one listed option>\"}.",
+     "Reply with only your selected values for heat_capacity_estimate, thermal_mass and porosity, one per line in that order, and nothing else (replace each placeholder with your selected value):\n<number>\n<one listed thermal_mass option>\n<one listed porosity option>"
+    ]
+   }
+  },
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "choice",
+   "S1-P": "choice"
+  },
+  "parse": {
+   "S1-A": "choice",
+   "S1-P": "choice"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {
+   "file": "data/benchmark/robustness/format_ablation.json",
+   "sha256": "126ae6fb1f8b98d45b99a31ca294111350afc0ab9b8aa4767be7f621490aa6d0"
+  }
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "stage": "s1",
+  "reasoning_cap": 16384,
+  "effort": "xhigh",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort xhigh",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 16384 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 2.0,
+   "output": 10.0,
+   "cache_write": 2.5,
+   "cache_read": 0.1
+  },
+  "batch_discount": 0.5,
+  "model_max_output": null,
+  "image_resolution": "sent as rendered (1280x1024 PNG / JPEG, base64); Anthropic resizes larger images server-side; the input tokens per request are in usage",
+  "cache": "cache_control (ttl 1h) on the system text and the last block of the shared prefix (cache_prefix_blocks); none when cache_prefix_blocks is None",
+  "batch": "Anthropic Message Batches (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "{'type': 'adaptive', 'display': 'summarized'} + output_config.effort",
+  "streaming": "requests with max_tokens > 16000 stream",
+  "identity": {
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "stage": "s1",
+   "reasoning_cap": 16384,
+   "effort": "xhigh",
+   "answer_format": "json_schema (provider structured outputs)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-15T23:03:18.427347+00:00",
+   "split": "test",
+   "subset": "robustness",
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "A",
+    "P"
+   ],
+   "requests": 396,
+   "batch": true,
+   "max_cost": 187.11,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

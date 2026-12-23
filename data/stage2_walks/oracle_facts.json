@@ -1,0 +1,6192 @@
+{
+  "scene_001_1LXtFkjw3qL_O103": {
+    "markers": {
+      "3": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "none",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "tropical_hardwood_ipe",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "none",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "timber_decking",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9,
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "closed"
+    }
+  },
+  "scene_002_1LXtFkjw3qL_O107": {
+    "markers": {
+      "4": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3,
+          5
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": null,
+        "type": null,
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "slats_lattice",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "chinese_gray_brick_qingzhuan",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "slats_lattice",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          8,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "timber_decking",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          10,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        5,
+        12
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_003_1LXtFkjw3qL_O265": {
+    "markers": {
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "polished",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "concrete_precast",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "slats_lattice",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "brick_clay_facing",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "slats_lattice",
+        "frames": [
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "not_determinable",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "timber_decking",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "slats_lattice",
+        "frames": [
+          9,
+          10,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        4,
+        5
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "absent",
+      "state": "ajar"
+    }
+  },
+  "scene_004_1LXtFkjw3qL_O162": {
+    "markers": {
+      "7": {
+        "entry": "ceramic_tile_porcelain",
+        "type": "ceramic_tile",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "plaster_cement",
+        "type": "plaster_gypsum",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "timber_decking",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "glass_curtain_wall",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          8,
+          9,
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4,
+        7
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_005_1pXnuDYAj8r_O746": {
+    "markers": {
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "hardwood_maple",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "concrete_cast_in_place",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "slats_lattice",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          8,
+          9,
+          11
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "absent",
+      "state": "open"
+    }
+  },
+  "scene_006_2azQ1b91cZZ_O91": {
+    "markers": {
+      "4": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "softwood_spruce",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "polished",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10,
+          11
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "brick_clay_facing",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        6
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "closed"
+    }
+  },
+  "scene_007_2azQ1b91cZZ_O165": {
+    "markers": {
+      "2": {
+        "entry": "brick_clay_facing",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "brick_clay_facing",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        5,
+        6
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_008_2azQ1b91cZZ_O677": {
+    "markers": {
+      "7": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "clay_brick_tropical",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "clay_brick_tropical",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        4,
+        5
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_009_5ZKStnWn8Zo_O88": {
+    "markers": {
+      "1": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "mirror_reflective_glass",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4,
+        6
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_010_5ZKStnWn8Zo_O548": {
+    "markers": {
+      "6": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "stone_basalt_volcanic_mena",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "plaster_cement",
+        "type": "plaster_gypsum",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "plaster_cement",
+        "type": "plaster_gypsum",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        9
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "closed"
+    }
+  },
+  "scene_011_5ZKStnWn8Zo_O910": {
+    "markers": {
+      "4": {
+        "entry": "ceramic_tile_porcelain",
+        "type": "ceramic_tile",
+        "reflectance": "non_reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          5
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "stone_coral_cut",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "absent",
+      "state": "open"
+    }
+  },
+  "scene_012_5ZKStnWn8Zo_O180": {
+    "markers": {
+      "5": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "polished",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          12
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        3,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_013_82sE5b5pLXE_O510": {
+    "markers": {
+      "1": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3,
+          6
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "painted_concrete_exterior",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3,
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_014_ARNzJeq3xxb_O310": {
+    "markers": {
+      "1": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          6
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "concrete_cast_in_place",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        2,
+        3,
+        7
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_015_D7N2EKCX4Sj_O628": {
+    "markers": {
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          9
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        3,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_016_D7N2EKCX4Sj_O66": {
+    "markers": {
+      "6": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "polished",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "hardwood_maple",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "closed"
+    }
+  },
+  "scene_017_D7N2EKCX4Sj_O9": {
+    "markers": {
+      "5": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          4
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "slats_lattice",
+        "frames": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "slats_lattice",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          8,
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4,
+        6
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "closed"
+    }
+  },
+  "scene_018_EDJbREhghzL_O5": {
+    "markers": {
+      "6": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "concrete_roof_tile",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "slats_lattice",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "softwood_spruce",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "polished",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "grass_turf",
+        "type": "ground_vegetation_water",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "none",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        7
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_019_HxpKQynjfin_O103": {
+    "markers": {
+      "1": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3,
+          5
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "gypsum_board",
+        "type": "plaster_gypsum",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "painted_metal_exterior",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        7
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "closed"
+    }
+  },
+  "scene_020_PX4nDJXEHrG_O121": {
+    "markers": {
+      "6": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        2,
+        3,
+        5
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "absent",
+      "state": "open"
+    }
+  },
+  "scene_021_PX4nDJXEHrG_O621": {
+    "markers": {
+      "2": {
+        "entry": "hardwood_maple",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "none",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "painted_concrete_exterior",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "none",
+        "frames": [
+          7,
+          8
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        2,
+        3,
+        5
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_022_PX4nDJXEHrG_O995": {
+    "markers": {
+      "5": {
+        "entry": "cross_laminated_timber_clt",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "mirror_reflective_glass",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_023_SN83YJsR3w2_O1134": {
+    "markers": {
+      "2": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "brick_clay_facing",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "softwood_pine",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        7
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "absent",
+      "state": "closed"
+    }
+  },
+  "scene_024_Uxmj2M2itWa_O12": {
+    "markers": {
+      "2": {
+        "entry": "ceramic_tile_porcelain",
+        "type": "ceramic_tile",
+        "reflectance": "reflective",
+        "finish": "polished",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "glass_frosted",
+        "type": "glass",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "slats_lattice",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "concrete_precast",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "slats_lattice",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "concrete_roof_tile",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "slats_lattice",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_025_VFuaQ6m2Qom_O391": {
+    "markers": {
+      "4": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "stone_limestone",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          10,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        6
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "ajar"
+    }
+  },
+  "scene_026_Vvot9Ly1tCj_O23": {
+    "markers": {
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "cross_laminated_timber_clt",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          10,
+          11
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_027_Vvot9Ly1tCj_O617": {
+    "markers": {
+      "5": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          5
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_028_Vvot9Ly1tCj_O599": {
+    "markers": {
+      "3": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "not_determinable",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          7,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          7,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "non_reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        4,
+        5,
+        9
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_029_Vvot9Ly1tCj_O608": {
+    "markers": {
+      "2": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9,
+          10,
+          11
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        3,
+        10
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_030_VzqfbhrpDEA_O1301": {
+    "markers": {
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          8,
+          9,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          9,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          7,
+          9,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_031_ac26ZMwG7aT_O449": {
+    "markers": {
+      "6": {
+        "entry": "ceramic_tile_porcelain",
+        "type": "ceramic_tile",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          4
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "slats_lattice",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "painted_concrete_exterior",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "slats_lattice",
+        "frames": [
+          7,
+          8
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "slats_lattice",
+        "frames": [
+          7,
+          8
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_032_b8cTxDM8gDG_O302": {
+    "markers": {
+      "5": {
+        "entry": "hardwood_maple",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          6
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          7,
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        5,
+        6
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_033_cV4RVeZvu5T_O2": {
+    "markers": {
+      "8": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "stone_flagstone",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          7,
+          8
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        4,
+        5
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_034_e9zR4mvMWw7_O142": {
+    "markers": {
+      "7": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "ceramic_tile_unglazed",
+        "type": "ceramic_tile",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "glass_tinted",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "ajar"
+    }
+  },
+  "scene_035_kEZ7cmS4wCh_O56": {
+    "markers": {
+      "7": {
+        "entry": "ceramic_tile_porcelain",
+        "type": "ceramic_tile",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          6
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "stone_marble",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9,
+          10,
+          11
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          9,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_036_p5wJjkQkbXX_O113": {
+    "markers": {
+      "7": {
+        "entry": "polished_granite_chinese",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "absent",
+      "state": "open"
+    }
+  },
+  "scene_037_p5wJjkQkbXX_O570": {
+    "markers": {
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4,
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          5
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "stone_marble",
+        "type": "stone",
+        "reflectance": "reflective",
+        "finish": "polished",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "glass_tinted",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          11
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "concrete_cast_in_place",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        11
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_038_p5wJjkQkbXX_O597": {
+    "markers": {
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        2,
+        3,
+        10
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "absent",
+      "state": "open"
+    }
+  },
+  "scene_039_pRbA3pwrgk9_O406": {
+    "markers": {
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "clay_roof_tile",
+        "type": "brick_fired_clay",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          8
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "fabric_upholstery",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "non_reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4,
+        12
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_040_q9vSo1VnCiC_O234": {
+    "markers": {
+      "5": {
+        "entry": "stone_flagstone",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "polished",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "stone_granite",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "slats_lattice",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "none",
+        "frames": [
+          7,
+          8,
+          9,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "slats_lattice",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        6
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_041_qoiz87JEwZ2_O68": {
+    "markers": {
+      "5": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "composite",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          11
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "closed"
+    }
+  },
+  "scene_042_r1Q1Z4BcV1o_O469": {
+    "markers": {
+      "2": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "stone_flagstone",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        4,
+        5,
+        7
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_043_rPc6DW4iMge_O220": {
+    "markers": {
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          6
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "fabric_upholstery",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        5,
+        6,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_044_rPc6DW4iMge_O242": {
+    "markers": {
+      "5": {
+        "entry": "hardwood_oak",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        4
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_045_rPc6DW4iMge_O85": {
+    "markers": {
+      "1": {
+        "entry": "ceramic_tile_porcelain",
+        "type": "ceramic_tile",
+        "reflectance": "reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "concrete_cast_in_place",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "polished",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_046_sT4fr6TAbpF_O292": {
+    "markers": {
+      "2": {
+        "entry": "stone_granite",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          6
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "glass_tinted",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        2,
+        4,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_047_sT4fr6TAbpF_O322": {
+    "markers": {
+      "1": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "stone_flagstone",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "glass_tinted",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        3
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_048_vyrNrziPKCB_O1054": {
+    "markers": {
+      "5": {
+        "entry": "stone_granite",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "stone_granite",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          7
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        3,
+        5,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_049_vyrNrziPKCB_O1342": {
+    "markers": {
+      "7": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          4
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          8,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        5,
+        6
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_050_vyrNrziPKCB_O1335": {
+    "markers": {
+      "6": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          7,
+          8,
+          11
+        ],
+        "side": "exterior"
+      },
+      "1": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "non_reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        4,
+        6,
+        7
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_051_vyrNrziPKCB_O1357": {
+    "markers": {
+      "1": {
+        "entry": "ceramic_tile_porcelain",
+        "type": "ceramic_tile",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          2
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "ceramic_tile_unglazed",
+        "type": "ceramic_tile",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        2,
+        3,
+        6
+      ],
+      "kind": "door",
+      "see_through": "opaque",
+      "glazing": "absent",
+      "state": "open"
+    }
+  },
+  "scene_052_vyrNrziPKCB_O20": {
+    "markers": {
+      "6": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2,
+        8
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_053_vyrNrziPKCB_O87": {
+    "markers": {
+      "8": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          6
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          4,
+          5
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "concrete_pavement",
+        "type": "concrete_cement",
+        "reflectance": "non_reflective",
+        "finish": "polished",
+        "shelter": "none",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          12
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "glass_clear_float",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "none",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        3,
+        8
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_054_vyrNrziPKCB_O927": {
+    "markers": {
+      "2": {
+        "entry": "stone_marble",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          5
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          10,
+          11
+        ],
+        "side": "exterior"
+      },
+      "6": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": "stone_marble",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          12
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2
+      ],
+      "kind": "door",
+      "see_through": "clear",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_055_vyrNrziPKCB_O965": {
+    "markers": {
+      "4": {
+        "entry": "carpet",
+        "type": "textile_soft",
+        "reflectance": "non_reflective",
+        "finish": "other",
+        "shelter": "overhead",
+        "frames": [
+          3
+        ],
+        "side": "indoor"
+      },
+      "2": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "side": "indoor"
+      },
+      "7": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "1": {
+        "entry": "engineered_wood",
+        "type": "wood_bamboo",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          3
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "gravel_crushed_stone",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "untreated",
+        "shelter": "none",
+        "frames": [
+          10,
+          11,
+          12
+        ],
+        "side": "exterior"
+      },
+      "8": {
+        "entry": "glass_tinted",
+        "type": "glass",
+        "reflectance": "reflective",
+        "finish": "glazed",
+        "shelter": "overhead",
+        "frames": [
+          8
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          9
+        ],
+        "side": "exterior"
+      },
+      "3": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          8,
+          9
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        4,
+        5,
+        8
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  },
+  "scene_056_wc2JMjhGNzB_O53": {
+    "markers": {
+      "1": {
+        "entry": "stone_marble",
+        "type": "stone",
+        "reflectance": "reflective",
+        "finish": "polished",
+        "shelter": "overhead",
+        "frames": [
+          5,
+          6
+        ],
+        "side": "indoor"
+      },
+      "4": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "side": "indoor"
+      },
+      "8": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "3": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "overhead",
+        "frames": [
+          1
+        ],
+        "side": "indoor"
+      },
+      "6": {
+        "entry": "stone_slate",
+        "type": "stone",
+        "reflectance": "non_reflective",
+        "finish": "coated_sealed",
+        "shelter": "none",
+        "frames": [
+          11
+        ],
+        "side": "exterior"
+      },
+      "5": {
+        "entry": "paint_matte",
+        "type": "paint_coating",
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10
+        ],
+        "side": "exterior"
+      },
+      "7": {
+        "entry": null,
+        "type": null,
+        "reflectance": "non_reflective",
+        "finish": "painted",
+        "shelter": "none",
+        "frames": [
+          10,
+          11
+        ],
+        "side": "exterior"
+      },
+      "2": {
+        "entry": "aluminum",
+        "type": "metal",
+        "reflectance": "non_reflective",
+        "finish": "polished",
+        "shelter": "overhead",
+        "frames": [
+          7,
+          8,
+          9
+        ],
+        "side": "exterior"
+      }
+    },
+    "opening": {
+      "frames": [
+        1,
+        2
+      ],
+      "kind": "door",
+      "see_through": "obscured",
+      "glazing": "present",
+      "state": "open"
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+ "split": "test",
+ "pairs": 69,
+ "pairs_ray_confirmed": 0,
+ "pairs_one_cell_ray_disagrees": 20,
+ "by_change": {
+  "sun:exterior:not_hit->hit": 4,
+  "rain:exterior:not_hit->hit": 1,
+  "rain:indoor:hit->not_hit": 26,
+  "sun:indoor:hit->not_hit": 17,
+  "sun:exterior:hit->not_hit": 9,
+  "rain:exterior:hit->not_hit": 10,
+  "sun:indoor:not_hit->hit": 2
+ },
+ "models": {
+  "claude-fable-5-2": {
+   "value": 0.16666666666666669,
+   "ci": [
+    0.11642708788212798,
+    0.45463802959146593
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "claude-sonnet-5-5": {
+   "value": 0.11827956989247312,
+   "ci": [
+    0.07925965149589918,
+    0.4132894609755991
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "gemini-4-hydrogen": {
+   "value": 0.21236559139784944,
+   "ci": [
+    0.1504701210224723,
+    0.49339948422774504
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "gemini-4-neon": {
+   "value": 0.21236559139784944,
+   "ci": [
+    0.15109168602859535,
+    0.5007520157989843
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "glm46v_flash": {
+   "value": 0.22235023041474652,
+   "ci": [
+    0.13500592379519918,
+    0.5145614687837591
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "gpt-6.2-astra": {
+   "value": 0.21774193548387097,
+   "ci": [
+    0.15960211954832662,
+    0.5079510415127516
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "gpt-6.2-sol": {
+   "value": 0.21236559139784944,
+   "ci": [
+    0.1505132115187841,
+    0.4958659601966715
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "gpt-6.3-astra": {
+   "value": 0.1639784946236559,
+   "ci": [
+    0.11150614735098155,
+    0.44994673219862186
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "internvl35_14b": {
+   "value": 0.380568356374808,
+   "ci": [
+    0.2589306539269954,
+    0.6528597159680019
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "kimivl_a3b_thinking2506_freetext": {
+   "value": 0.3233486943164362,
+   "ci": [
+    0.18417705717462907,
+    0.5889679998047431
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "minicpmv47_35b_a3b_fp8": {
+   "value": 0.3559907834101382,
+   "ci": [
+    0.22932950543100727,
+    0.639800684346256
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "ovis25_9b": {
+   "value": 0.206605222734255,
+   "ci": [
+    0.12785288896251631,
+    0.498591783931259
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "qwen36_27b_fp8": {
+   "value": 0.2734254992319508,
+   "ci": [
+    0.18421638977764768,
+    0.5727339838994162
+   ],
+   "n": 69,
+   "clusters": 17
+  },
+  "qwen36_35b_a3b_fp8": {
+   "value": 0.22772657450076805,
+   "ci": [
+    0.1385888283260065,
+    0.5321493016973072
+   ],
+   "n": 69,
+   "clusters": 17
+  }
+ },
+ "models_ray_confirmed": {
+  "claude-fable-5-2": null,
+  "claude-sonnet-5-5": null,
+  "gemini-4-hydrogen": null,
+  "gemini-4-neon": null,
+  "glm46v_flash": null,
+  "gpt-6.2-astra": null,
+  "gpt-6.2-sol": null,
+  "gpt-6.3-astra": null,
+  "internvl35_14b": null,
+  "kimivl_a3b_thinking2506_freetext": null,
+  "minicpmv47_35b_a3b_fp8": null,
+  "ovis25_9b": null,
+  "qwen36_27b_fp8": null,
+  "qwen36_35b_a3b_fp8": null
+ },
+ "model_changes_answer": {
+  "claude-fable-5-2": 0.34782608695652173,
+  "claude-sonnet-5-5": 0.23671497584541062,
+  "gemini-4-hydrogen": 0.4202898550724637,
+  "gemini-4-neon": 0.3913043478260871,
+  "glm46v_flash": 0.3913043478260869,
+  "gpt-6.2-astra": 0.3913043478260869,
+  "gpt-6.2-sol": 0.391304347826087,
+  "gpt-6.3-astra": 0.2946859903381643,
+  "internvl35_14b": 0.642512077294686,
+  "kimivl_a3b_thinking2506_freetext": 0.5072463768115943,
+  "minicpmv47_35b_a3b_fp8": 0.5072463768115942,
+  "ovis25_9b": 0.7584541062801929,
+  "qwen36_27b_fp8": 0.57487922705314,
+  "qwen36_35b_a3b_fp8": 0.6231884057971013
+ },
+ "humans": {
+  "pairs": 22,
+  "pairs_ray_confirmed": 0,
+  "A2": {
+   "both_right": 0.36363636363636365,
+   "changes_answer": 0.36363636363636365,
+   "same_answer_both": 0.6363636363636364
+  },
+  "A3": {
+   "both_right": 0.2727272727272727,
+   "changes_answer": 0.3181818181818182,
+   "same_answer_both": 0.6818181818181818
+  },
+  "A2_A3_agree_on_both": 0.5909090909090909,
+  "A2_A3_both_differ_from_A1_alike": 0.4090909090909091
+ }
+}

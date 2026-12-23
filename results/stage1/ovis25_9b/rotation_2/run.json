@@ -1,0 +1,158 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "ovis25_9b",
+ "model_version": "AIDC-AI/Ovis2.5-9B",
+ "provider": "local-vllm",
+ "date_started": "2026-12-10T12:25:35.554197+00:00",
+ "temperature": 0.0,
+ "sampling": "greedy (temperature 0, seed 0)",
+ "thinking": "off",
+ "reasoning_cap": 0,
+ "effort": null,
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "native 1280x1024 -> 40x32 merged patches -> about 1282 tokens",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "e89cb6adfdcb4488a234a739764a64d86f8363515d1f0bfdbbec056979f0a766",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "2b3f73d8b7f7ca4a03cbaab94a3165bb7ce0908cd7b242a00a0d2cb0e3aa3a71",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "rotation:2",
+  "label": "rotation:2",
+  "sampling": "greedy",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {},
+  "format_texts": {},
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "parse": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {},
+  "rotation": 2,
+  "rotated_fields": [
+   "thermal_mass",
+   "porosity"
+  ],
+  "rotation_rule": "movable options rotated r places from the main order, cannot_tell last; a list takes part while r < its movable options"
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "local-vllm",
+  "model": "ovis25_9b",
+  "served_model": "AIDC-AI/Ovis2.5-9B",
+  "stage": "s1",
+  "reasoning_cap": 0,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)",
+  "thinking": "off (no thinking mode in this configuration)",
+  "thinking_mode": null,
+  "temperature": {
+   "greedy": 0.0,
+   "default": 0.6
+  },
+  "sampling": {
+   "greedy": "greedy (temperature 0, seed 0)",
+   "default": "model card (non-thinking) {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}; source: no mode-specific card line; generation_config.json (= the registry's thinking sampling)",
+   "thinking_requests": null
+  },
+  "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+  "image_resolution": "native 1280x1024 -> 40x32 merged patches -> about 1282 tokens",
+  "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+  "batch": "synchronous, workers at a time",
+  "gpus": [
+   "1"
+  ],
+  "port": 8806,
+  "engine": {
+   "model": "AIDC-AI/Ovis2.5-9B",
+   "tag": "ovis25_9b",
+   "tier": "A",
+   "engine": "vllm",
+   "checkpoint_revision": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+   "server_version": "0.11.0",
+   "server_args": [
+    "vllm serve",
+    "--served-model-name",
+    "AIDC-AI/Ovis2.5-9B",
+    "--dtype",
+    "bfloat16",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "0",
+    "--trust-remote-code",
+    "--max-model-len",
+    "8192",
+    "--limit-mm-per-prompt",
+    "{\"image\":1,\"video\":0}"
+   ],
+   "request_extra": {
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "reasoning_allowance": 0,
+   "thinking": null,
+   "image_policy": "native 1280x1024 -> 40x32 merged patches -> about 1282 tokens",
+   "notes": "enable_thinking=false passed explicitly (the template otherwise leaves thinking on).",
+   "overlay": null,
+   "decoding": "greedy (temperature 0 per request), seed 0, JSON-schema constrained (xgrammar), 256-token answer budget",
+   "server_override": {
+    "--limit-mm-per-prompt": "{\"image\":2,\"video\":0}",
+    "reason": "two photographs in S1-A2 / S1-P2; capacity only (as scripts/l1_v5_open.py)"
+   },
+   "recorded_stage1_engine": "results/human_benchmark/ovis25_9b_all_aspects_v3/open_model_engine.json"
+  },
+  "identity": {
+   "provider": "local-vllm",
+   "model": "ovis25_9b",
+   "stage": "s1",
+   "reasoning_cap": 0,
+   "effort": null,
+   "answer_format": "json_schema (server-side grammar, xgrammar)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-10T12:25:35.553878+00:00",
+   "split": "test",
+   "subset": "robustness",
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "P",
+    "P2"
+   ],
+   "requests": 219,
+   "batch": false,
+   "max_cost": null,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

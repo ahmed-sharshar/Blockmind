@@ -1,0 +1,929 @@
+entry	quantity	source	row	rho_kgm3	cp_JkgK	absorptance	lo	hi	used	why_not_used
+aac_block_chinese	vhc	ASHRAE21-T1	Aerated concrete (oven-dried)	430-800	840		0.3612	0.6720	True	
+aac_block_chinese	vhc	CSTB	cellular concrete 1-3	400-800	1000		0.4000	0.8000	True	
+aac_block_chinese	vhc	AAUREV	Autoclaved aerated concrete (Xella)	390	850		0.3315	0.3315	True	
+aac_block_chinese	vhc	AAUREV	Aerated concrete YTONG	386	1000		0.3860	0.3860	True	
+aac_block_chinese	vhc	IESVE	Aerated Concrete Block	750	1000		0.7500	0.7500	True	
+aac_block_chinese	vhc	IESVE	Aerated Concrete Slab	500	840		0.4200	0.4200	True	
+aac_block_chinese	vhc	CAT	ISO 10456 aerated concrete / GB/T 11968 grade B05	500	1000		0.5000	0.5000	True	
+aac_block_chinese	sr	RA79	Colored slump block, plain (light cementitious masonry)				0.4400	0.4400	True	
+aac_block_chinese	sr	RA79	Painted slump block / masonry, white shades				0.6500	0.7400	True	
+aac_block_chinese	sr	CAT	fresh cream/white cementitious (attributed to Berdahl & Bretz 1997; that paper has no such row)				0.6500	0.6500	True	
+acoustic_ceiling_tile	vhc	ASHRAE21-T1	Acoustical tile	340-370	600-800		0.2040	0.2960	True	
+acoustic_ceiling_tile	vhc	ASHRAE21-T1	Tile and lay-in panels, plain or acoustic	290	590		0.1711	0.1711	True	
+acoustic_ceiling_tile	vhc	EPLUS-HOF05	F16 Acoustic tile	368	590		0.2171	0.2171	True	
+acoustic_ceiling_tile	vhc	IESVE	Acoustical Tile - Mineral Fibreboard	290	800		0.2320	0.2320	True	
+acoustic_ceiling_tile	vhc	BEPAC	Acoustic tile (DOE-2, D)	288	1340		0.3859	0.3859	True	
+acoustic_ceiling_tile	sr	CAT	Armstrong light reflectance of white ACT 0.80-0.86 (visible LR used as SR proxy)				0.7800	0.8600	True	
+acoustic_ceiling_tile	sr	BB97	white TiO2 coatings (analog for a white painted face)				0.7400	0.8500	True	
+adobe	vhc	CAT	Parra-Saldivar & Batty 2006: rho ~1700, cp 880-1200	1700	880-1200		1.4960	2.0400	True	
+adobe	vhc	CAT	Meza et al. 2021	1570	1209		1.8981	1.8981	True	
+adobe	vhc	BEPAC	Brick, mud (India, I, at 50 C)	1731	880		1.5233	1.5233	True	
+adobe	vhc	AAU	Clay for unfired bricks (measured)	1788	545		0.9745	0.9745	True	
+adobe	sr	OKE87	soils (dark wet 0.05 to light dry 0.40)				0.0500	0.4000	False	includes dark wet soils
+adobe	sr	OKE87	desert				0.2000	0.4500	True	
+adobe	sr	RA79	Burnt adobe block walls 0.34-0.36; desert soil 0.29				0.2900	0.3600	True	
+adobe	sr	CAT	regional adobe 0.18-0.32 (catalogue region notes)				0.1800	0.3200	True	
+aluminum	vhc	ISO12524	Aluminum	2800	880		2.4640	2.4640	True	
+aluminum	vhc	ASHRAE21-33	Aluminum (alloy 1100)	2740	896		2.4550	2.4550	True	
+aluminum	vhc	ANNEX14	Aluminum	2700	880		2.3760	2.3760	True	
+aluminum	vhc	IESVE	Aluminium	2800	896		2.5088	2.5088	True	
+aluminum	vhc	BEPAC	Aluminium (ESP, NBN, SPPS)	2700	880		2.3760	2.3760	True	
+aluminum	vhc	INC	Aluminium 6061	2700	896		2.4192	2.4192	True	
+aluminum	vhc	AAU	Aluminum (25 C)	2761	770		2.1260	2.1260	True	
+aluminum	vhc	BEPAC	Duraluminium (SPPS)	2800	580		1.6240	1.6240	False	cp 580 is inconsistent with every other Al-alloy value (770-905)
+aluminum	sr	BEPAC	Aluminium (polished)			0.1-0.4	0.6000	0.9000	True	
+aluminum	sr	BEPAC	Aluminium (dull, rough polish)			0.4-0.65	0.3500	0.6000	True	
+aluminum	sr	ETB	Aluminum, polished 0.30; anodized 0.15			0.15-0.3	0.7000	0.8500	True	
+aluminum	sr	CAT	Berdahl & Bretz 1997 'bare aluminum 0.60-0.65' (not in that paper)				0.5500	0.6500	True	
+aluminum_composite_panel	vhc	ISO12524	Aluminum	2800	880		2.4640	2.4640	True	
+aluminum_composite_panel	vhc	ASHRAE21-33	Aluminum (alloy 1100)	2740	896		2.4550	2.4550	True	
+aluminum_composite_panel	vhc	ANNEX14	Aluminum	2700	880		2.3760	2.3760	True	
+aluminum_composite_panel	vhc	IESVE	Aluminium	2800	896		2.5088	2.5088	True	
+aluminum_composite_panel	vhc	BEPAC	Aluminium (ESP, NBN, SPPS)	2700	880		2.3760	2.3760	True	
+aluminum_composite_panel	vhc	INC	Aluminium 6061	2700	896		2.4192	2.4192	True	
+aluminum_composite_panel	vhc	AAU	Aluminum (25 C)	2761	770		2.1260	2.1260	True	
+aluminum_composite_panel	vhc	BEPAC	Duraluminium (SPPS)	2800	580		1.6240	1.6240	False	cp 580 is inconsistent with every other Al-alloy value (770-905)
+aluminum_composite_panel	vhc	ISO12524	Polyethylene (low density) core	920	2200		2.0240	2.0240	True	
+aluminum_composite_panel	vhc	INC	Polyethylene, HD (at ~300K) core	959	2000		1.9180	1.9180	True	
+aluminum_composite_panel	vhc	CAT	volume-weighted 4 mm panel (0.3 Al + 3.4 PE + 0.3 Al)				2.2000	2.2000	True	
+aluminum_composite_panel	sr	CAT	CRRC metal-wall panels: white PVDF 0.70-0.82 ... dark anodized 0.08-0.15				0.0800	0.8200	True	
+aluminum_composite_panel	sr	EPA08	ENERGY STAR steep-slope metal products, initial SR				0.2000	0.9000	False	roofing products, kept as context only
+asphalt_bitumen	vhc	ASHRAE21-33	Asphalt	2110	920		1.9412	1.9412	True	
+asphalt_bitumen	vhc	OKE87	asphalt (2110 kg/m3), heat capacity				1.9400	1.9400	True	
+asphalt_bitumen	vhc	IESVE	Asphalt	1700	1000		1.7000	1.7000	True	
+asphalt_bitumen	vhc	IESVE	Asphalt Mastic Roofing	2325	837		1.9460	1.9460	True	
+asphalt_bitumen	vhc	BEPAC	Poured asphalt (NBN, T)	2100	920		1.9320	1.9320	True	
+asphalt_bitumen	vhc	CAT	ASHRAE 'Asphalt (bitumen with inert fill)' 1602 kg/m3 x cp ~1050	1602	1050		1.6821	1.6821	True	
+asphalt_bitumen	vhc	BEPAC	Asphalt (ESP, E)	2300	1700		3.9100	3.9100	False	cp 1700 is far above every other asphalt value
+asphalt_bitumen	sr	EPA08	new asphalt ~0.05 rising to 0.15-0.20 with age				0.0500	0.2000	True	
+asphalt_bitumen	sr	OKE87	asphalt				0.0500	0.2000	True	
+asphalt_bitumen	sr	BEPAC	Asphalt (new) 0.91-0.93; weathered 0.82-0.89			0.82-0.93	0.0700	0.1800	True	
+asphalt_bitumen	sr	RA79	Weathered asphalt driveway				0.1900	0.1900	True	
+bamboo_finish	vhc	CAT	Shah et al. 2016: laminated bamboo rho 700-1100, cp 1700-1800	700-1100	1700-1800		1.1900	1.9800	True	
+bamboo_finish	sr	CAT	light-tan bamboo finish 0.42; carbonised ~0.25				0.2500	0.4200	True	
+bamboo_finish	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+bamboo_finish	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+bamboo_structural	vhc	CAT	Shah et al. 2016: Guadua rho 600-900, cp 1700-1800	600-900	1700-1800		1.0200	1.6200	True	
+bamboo_structural	sr	CAT	natural bamboo 0.35-0.45				0.3500	0.4500	True	
+brick_clay_facing	vhc	ASHRAE21-T1	Brick, fired clay (1600-2400 rows; cp 0.80)	1600-2400	800		1.2800	1.9200	True	
+brick_clay_facing	vhc	ASHRAE21-T1	Brick, fired clay 1120-1440 rows	1120-1440	800		0.8960	1.1520	False	lightweight / hollow-unit densities, not a solid facing or load-bearing brick
+brick_clay_facing	vhc	EPLUS-HOF05	M01 100mm brick / Brick fired clay 1920-2080	1920-2080	790		1.5168	1.6432	True	
+brick_clay_facing	vhc	ASHRAE21-33	Brick, building	1970	800		1.5760	1.5760	True	
+brick_clay_facing	vhc	ANNEX14	heavy brick	2100	840		1.7640	1.7640	True	
+brick_clay_facing	vhc	IESVE	Brickwork (Outer Leaf)	1700	800		1.3600	1.3600	True	
+brick_clay_facing	vhc	IESVE	Face Brick - BK04 (DOE-2)	2083	921		1.9184	1.9184	True	
+brick_clay_facing	vhc	BEPAC	Brick, outer leaf (ESP, E)	2000	650		1.3000	1.3000	True	
+brick_clay_facing	vhc	BEPAC	Brickwork, outer leaf (Netherlands, S)	2100	840		1.7640	1.7640	True	
+brick_clay_facing	vhc	BEPAC	Brick (ASHRAE, A)	1920	796		1.5283	1.5283	True	
+brick_clay_facing	vhc	OKE87	brick (1830 kg/m3), heat capacity				1.3700	1.3700	True	
+brick_clay_facing	sr	RA79	brick walls (brown scratch 0.28 ... buff plain 0.51)				0.2800	0.5100	True	
+brick_clay_facing	sr	OKE87	brick walls				0.2000	0.4000	True	
+brick_clay_facing	sr	ETB	Brick, common light red 0.55; common red 0.68; wire cut red 0.52			0.52-0.68	0.3200	0.4800	True	
+brick_clay_facing	sr	CAT	red clay brick 0.25-0.35				0.2500	0.3500	True	
+brick_exterior_masonry	vhc	ASHRAE21-T1	Brick, fired clay (1600-2400 rows; cp 0.80)	1600-2400	800		1.2800	1.9200	True	
+brick_exterior_masonry	vhc	ASHRAE21-T1	Brick, fired clay 1120-1440 rows	1120-1440	800		0.8960	1.1520	False	lightweight / hollow-unit densities, not a solid facing or load-bearing brick
+brick_exterior_masonry	vhc	EPLUS-HOF05	M01 100mm brick / Brick fired clay 1920-2080	1920-2080	790		1.5168	1.6432	True	
+brick_exterior_masonry	vhc	ASHRAE21-33	Brick, building	1970	800		1.5760	1.5760	True	
+brick_exterior_masonry	vhc	ANNEX14	heavy brick	2100	840		1.7640	1.7640	True	
+brick_exterior_masonry	vhc	IESVE	Brickwork (Outer Leaf)	1700	800		1.3600	1.3600	True	
+brick_exterior_masonry	vhc	IESVE	Face Brick - BK04 (DOE-2)	2083	921		1.9184	1.9184	True	
+brick_exterior_masonry	vhc	BEPAC	Brick, outer leaf (ESP, E)	2000	650		1.3000	1.3000	True	
+brick_exterior_masonry	vhc	BEPAC	Brickwork, outer leaf (Netherlands, S)	2100	840		1.7640	1.7640	True	
+brick_exterior_masonry	vhc	BEPAC	Brick (ASHRAE, A)	1920	796		1.5283	1.5283	True	
+brick_exterior_masonry	vhc	OKE87	brick (1830 kg/m3), heat capacity				1.3700	1.3700	True	
+brick_exterior_masonry	sr	OKE87	brick walls				0.2000	0.4000	True	
+brick_exterior_masonry	sr	BEPAC	Brick (dark)			0.63-0.89	0.1100	0.3700	True	
+brick_exterior_masonry	sr	RA79	brown brick walls				0.2800	0.3600	True	
+brick_exterior_masonry	sr	CAT	red/brown load-bearing brick 0.22-0.32				0.2200	0.3200	True	
+brick_sand_lime_calcium_silicate	vhc	BEPAC	Calcium silicate brick (Netherlands, S)	2000	840		1.6800	1.6800	True	
+brick_sand_lime_calcium_silicate	vhc	CAT	ISO 10456 / EN 771-2 calcium silicate brick rho 1600-2200, cp 900-1000	1600-2200	900-1000		1.4400	2.2000	True	
+brick_sand_lime_calcium_silicate	sr	RA79	light cementitious masonry: plain slump block 0.44; white-painted masonry 0.65-0.74				0.4400	0.7400	True	
+brick_sand_lime_calcium_silicate	sr	CAT	white/cream masonry 0.55-0.68 (attributed to Berdahl & Bretz 1997; not in that paper)				0.5500	0.6800	True	
+carpet	vhc	ISO12524	Carpet or textile flooring (as listed by Johra)	260	1300		0.3380	0.3380	True	
+carpet	vhc	EPLUS-HOF05	F17 Carpet	288	1380		0.3974	0.3974	True	
+carpet	vhc	IESVE	Wilton Carpet	186	1360		0.2530	0.2530	True	
+carpet	vhc	BEPAC	Carpet, synthetic (ESP, E)	160	2500		0.4000	0.4000	True	
+carpet	sr	BEPAC	Cloth, cotton, black / deep blue / red; wool black; felt black			0.562-0.98	0.0200	0.4380	True	
+carpet	sr	CAT	IES Lighting Handbook medium-gray carpet luminous reflectance ~0.20 (proxy)				0.1500	0.2200	True	
+ceramic_tile_glazed	vhc	BEPAC	Ceramic tiles, dry (CSTC, T)	2000	850		1.7000	1.7000	True	
+ceramic_tile_glazed	vhc	BEPAC	Floor tiles, dry (SPPS, T)	1700	850		1.4450	1.4450	True	
+ceramic_tile_glazed	vhc	BEPAC	Floor bricks, ceramic tiles (Netherlands, S)	1700	840		1.4280	1.4280	True	
+ceramic_tile_glazed	vhc	BEPAC	Terracotta tiles (NBN, T)	1700	840		1.4280	1.4280	True	
+ceramic_tile_glazed	vhc	BEPAC	Clay tile paver (DOE-2, D)	1920	837		1.6070	1.6070	True	
+ceramic_tile_glazed	vhc	ISO12524	Porcelain ceramic	2300	840		1.9320	1.9320	False	porcelain row; porcelain has its own entry
+ceramic_tile_glazed	vhc	CAT	Garcia et al. 2011 ceramic body	2000	840		1.6800	1.6800	True	
+ceramic_tile_glazed	sr	ETB	White Dutch tile 0.18; brick, glazed 0.35			0.18-0.35	0.6500	0.8200	True	
+ceramic_tile_glazed	sr	BEPAC	Tile (light)			0.3-0.5	0.5000	0.7000	True	
+ceramic_tile_glazed	sr	CAT	LBNL Cool Colors white glazed ceramic 0.75-0.80				0.7000	0.8000	True	
+ceramic_tile_glazed	sr	CAT	coloured glazes: cobalt ~0.25, green ~0.35 (catalogue, glazed roof tile)				0.2500	0.3500	True	
+ceramic_tile_porcelain	vhc	ISO12524	Porcelain ceramic	2300	840		1.9320	1.9320	True	
+ceramic_tile_porcelain	vhc	CAT	EPD S-P-06762 rho 2380-2450 x Garcia et al. 2011 cp 840	2380-2450	840		1.9992	2.0580	True	
+ceramic_tile_porcelain	sr	ETB	Porcelain			0.5	0.5000	0.5000	True	
+ceramic_tile_porcelain	sr	BEPAC	Tile (light)			0.3-0.5	0.5000	0.7000	True	
+ceramic_tile_porcelain	sr	CAT	Daltile cool-roof porcelain paver ~0.55				0.5000	0.5500	True	
+ceramic_tile_porcelain	sr	CAT	coloured glazes: cobalt ~0.25 (catalogue, glazed roof tile)				0.2500	0.2500	True	
+ceramic_tile_unglazed	vhc	BEPAC	Ceramic tiles, dry (CSTC, T)	2000	850		1.7000	1.7000	True	
+ceramic_tile_unglazed	vhc	BEPAC	Floor tiles, dry (SPPS, T)	1700	850		1.4450	1.4450	True	
+ceramic_tile_unglazed	vhc	BEPAC	Floor bricks, ceramic tiles (Netherlands, S)	1700	840		1.4280	1.4280	True	
+ceramic_tile_unglazed	vhc	BEPAC	Terracotta tiles (NBN, T)	1700	840		1.4280	1.4280	True	
+ceramic_tile_unglazed	vhc	BEPAC	Clay tile paver (DOE-2, D)	1920	837		1.6070	1.6070	True	
+ceramic_tile_unglazed	vhc	ISO12524	Porcelain ceramic	2300	840		1.9320	1.9320	False	porcelain row; porcelain has its own entry
+ceramic_tile_unglazed	vhc	IESVE	Clay Tile	1900	800		1.5200	1.5200	True	
+ceramic_tile_unglazed	vhc	ANNEX14	terra cotta	1700	840		1.4280	1.4280	True	
+ceramic_tile_unglazed	vhc	CAT	Garcia et al. 2011	2000	840		1.6800	1.6800	True	
+ceramic_tile_unglazed	sr	BB97	red clay tile				0.3300	0.3300	True	
+ceramic_tile_unglazed	sr	RA79	Red clay mission tile				0.2600	0.2600	True	
+ceramic_tile_unglazed	sr	BEPAC	Clay tiles (red/brown)			0.6-0.69	0.3100	0.4000	True	
+ceramic_tile_unglazed	sr	ETB	Tile, clay red			0.64	0.3600	0.3600	True	
+charred_wood_shou_sugi_ban	vhc	ASHRAE21-T1	Western red cedar 350; Eastern white pine 400 (softwood substrates)	350-400	1600-1700		0.5600	0.6800	True	
+charred_wood_shou_sugi_ban	vhc	ASHRAE21-T1	Douglas fir/larch 535-580; Southern pine 570-660	535-660	1600-1700		0.8560	1.1220	True	
+charred_wood_shou_sugi_ban	vhc	CAT	substrate Cryptomeria (sugi) rho 380-400 x cp 1630	380-400	1630		0.6194	0.6520	True	
+charred_wood_shou_sugi_ban	vhc	CAT	char layer only (Friquin 2010): rho 200-400 x cp ~1000	300	1000		0.3000	0.3000	False	the char is a 2-10 mm surface layer; the bulk substrate is the wood
+charred_wood_shou_sugi_ban	sr	CAT	near-black carbon surface 0.04-0.12 (attributed to Berdahl & Bretz 1997; not in that paper)				0.0400	0.1200	True	
+charred_wood_shou_sugi_ban	sr	OKE87	black paint (analog for a carbon-black surface)				0.0200	0.1500	False	paint analog only
+charred_wood_shou_sugi_ban	sr	ETB	Graphite			0.84	0.1600	0.1600	True	
+chinese_glazed_roof_tile	vhc	IESVE	Clay Tile	1900	800		1.5200	1.5200	True	
+chinese_glazed_roof_tile	vhc	BEPAC	Roof tile / Tiles, hanging (CIBSE, C)	1900	800		1.5200	1.5200	True	
+chinese_glazed_roof_tile	vhc	BEPAC	Tiles, clay (ESP, E)	1900	837		1.5903	1.5903	True	
+chinese_glazed_roof_tile	vhc	BEPAC	Well burnt clay tiles (Netherlands, S)	2000	840		1.6800	1.6800	True	
+chinese_glazed_roof_tile	vhc	BEPAC	Roof tiles, dry, rho 1800-2000 (SPPS, T)	1800-2000	850		1.5300	1.7000	True	
+chinese_glazed_roof_tile	vhc	BEPAC	Roof tiles, moist (SPPS, T)	1900	1010		1.9190	1.9190	False	moist condition
+chinese_glazed_roof_tile	vhc	ANNEX14	terra cotta	1700	840		1.4280	1.4280	True	
+chinese_glazed_roof_tile	vhc	OKE87	tile (1920 kg/m3), heat capacity				1.7700	1.7700	True	
+chinese_glazed_roof_tile	vhc	EPLUS-HOF05	F14 Slate or tile	1920	1260		2.4192	2.4192	False	cp 1.26 is ASHRAE's 13 mm slate-shingle row; not a fired-clay value (the catalogue rejects it too)
+chinese_glazed_roof_tile	vhc	CAT	GB/T 21149-2017 rho 1900-2100 x cp 840	1900-2100	840		1.5960	1.7640	True	
+chinese_glazed_roof_tile	sr	CAT	CRRC glazed clay tile aged 0.35-0.62; yellow ~0.60, green ~0.35, cobalt ~0.25				0.2500	0.6200	True	
+chinese_glazed_roof_tile	sr	EPA08	cool-coloured tiles (initial)				0.2500	0.7000	False	cool-pigment products, context only
+chinese_gray_brick_qingzhuan	vhc	CAT	Wang et al. 2017 qingzhuan rho 1700 x cp 900 (alt. ASHRAE cp 800)	1700	800-900		1.3600	1.5300	True	
+chinese_gray_brick_qingzhuan	vhc	OKE87	brick (1830 kg/m3), heat capacity				1.3700	1.3700	True	
+chinese_gray_brick_qingzhuan	sr	OKE87	brick walls				0.2000	0.4000	True	
+chinese_gray_brick_qingzhuan	sr	BEPAC	Brick (dark)			0.63-0.89	0.1100	0.3700	False	includes blue-black engineering bricks
+chinese_gray_brick_qingzhuan	sr	CAT	medium-gray mineral surface 0.30-0.40				0.3000	0.4000	True	
+clay_brick_tropical	vhc	CAT	Hall & Hamilton 2015: rho 1500-1800 x ASHRAE cp 800	1500-1800	800		1.2000	1.4400	True	
+clay_brick_tropical	vhc	EPLUS-HOF05	Brick - fired clay 1440-1760 kg/m3	1440-1760	790		1.1376	1.3904	True	
+clay_brick_tropical	vhc	BEPAC	Brick, burned (Netherlands, S)	1300-1700	840		1.0920	1.4280	True	
+clay_brick_tropical	vhc	BEPAC	Brick, burnt (India, I, at 50 C)	1820	880		1.6016	1.6016	True	
+clay_brick_tropical	sr	OKE87	brick walls				0.2000	0.4000	True	
+clay_brick_tropical	sr	RA79	light red scratch brick 0.38; orange ruffled brick 0.41				0.3800	0.4100	True	
+clay_brick_tropical	sr	ETB	Brick, common light red 0.55; common red 0.68			0.55-0.68	0.3200	0.4500	True	
+clay_roof_tile	vhc	IESVE	Clay Tile	1900	800		1.5200	1.5200	True	
+clay_roof_tile	vhc	BEPAC	Roof tile / Tiles, hanging (CIBSE, C)	1900	800		1.5200	1.5200	True	
+clay_roof_tile	vhc	BEPAC	Tiles, clay (ESP, E)	1900	837		1.5903	1.5903	True	
+clay_roof_tile	vhc	BEPAC	Well burnt clay tiles (Netherlands, S)	2000	840		1.6800	1.6800	True	
+clay_roof_tile	vhc	BEPAC	Roof tiles, dry, rho 1800-2000 (SPPS, T)	1800-2000	850		1.5300	1.7000	True	
+clay_roof_tile	vhc	BEPAC	Roof tiles, moist (SPPS, T)	1900	1010		1.9190	1.9190	False	moist condition
+clay_roof_tile	vhc	ANNEX14	terra cotta	1700	840		1.4280	1.4280	True	
+clay_roof_tile	vhc	OKE87	tile (1920 kg/m3), heat capacity				1.7700	1.7700	True	
+clay_roof_tile	vhc	EPLUS-HOF05	F14 Slate or tile	1920	1260		2.4192	2.4192	False	cp 1.26 is ASHRAE's 13 mm slate-shingle row; not a fired-clay value (the catalogue rejects it too)
+clay_roof_tile	vhc	CAT	ASHRAE 'Brick, fired clay' analog	1920	800		1.5360	1.5360	True	
+clay_roof_tile	sr	BB97	red clay tile				0.3300	0.3300	True	
+clay_roof_tile	sr	RA79	Red clay mission tile				0.2600	0.2600	True	
+clay_roof_tile	sr	EPA08	traditional clay or concrete tiles				0.1000	0.3000	True	
+clay_roof_tile	sr	BEPAC	Clay tiles (red/brown) 0.60-0.69; (purple, dark) 0.81-0.82			0.6-0.82	0.1800	0.4000	True	
+clay_roof_tile	sr	ETB	Tile, clay red			0.64	0.3600	0.3600	True	
+cob	vhc	CAT	Goodhew & Griffiths 2005: rho ~1500 x cp ~1000	1500	1000		1.5000	1.5000	True	
+cob	vhc	BEPAC	Earth, common (ESP, E)	1460	879		1.2833	1.2833	True	
+cob	sr	OKE87	soils				0.0500	0.4000	False	includes dark wet soils
+cob	sr	OKE87	desert				0.2000	0.4500	True	
+cob	sr	CAT	earth wall 0.28 (lime-washed cob ~0.60 is the coating)				0.2800	0.2800	True	
+cob	sr	RA79	Desert soil, natural				0.2900	0.2900	True	
+compressed_earth_block	vhc	CAT	Ben Mansour et al. 2016 rho 1610-2194 x cp 900	1610-2194	900		1.4490	1.9746	True	
+compressed_earth_block	vhc	CAT	Turco et al. 2024 average rho ~1800 x cp 900	1800	900		1.6200	1.6200	True	
+compressed_earth_block	sr	CAT	EPA stabilised earth 0.25-0.38				0.2500	0.3800	True	
+compressed_earth_block	sr	OKE87	soils (light dry)				0.4000	0.4000	True	
+concrete_cast_in_place	vhc	ISO12524	medium density concrete 1-3	1800-2200	1000		1.8000	2.2000	True	
+concrete_cast_in_place	vhc	ISO12524	high density concrete / reinforced concrete (1-2 %)	2300-2400	1000		2.3000	2.4000	True	
+concrete_cast_in_place	vhc	ASHRAE21-T1	Sand and gravel or stone aggregate concretes	2080-2400	800-1000		1.6640	2.4000	True	
+concrete_cast_in_place	vhc	EPLUS-HOF05	Concrete: sand and gravel or stone aggregate	2080-2400	900		1.8720	2.1600	True	
+concrete_cast_in_place	vhc	ANNEX14	heavy concrete / heavy reinforced concrete	2200-2400	840		1.8480	2.0160	True	
+concrete_cast_in_place	vhc	IESVE	Cast Concrete (Dense)	2100	840		1.7640	1.7640	True	
+concrete_cast_in_place	vhc	IESVE	Cast Concrete	2000	1000		2.0000	2.0000	True	
+concrete_cast_in_place	vhc	EC2	Standard Eurocode 2 concrete	2200	900		1.9800	1.9800	True	
+concrete_cast_in_place	vhc	OKE87	concrete (2400 kg/m3), heat capacity				2.1100	2.1100	True	
+concrete_cast_in_place	sr	OKE87	concrete walls				0.1000	0.3500	True	
+concrete_cast_in_place	sr	RA79	Concrete slab, grey, smooth				0.3600	0.3600	True	
+concrete_cast_in_place	sr	LBL31721	Threlkeld: new concrete 0.33, old concrete 0.22 (LBL-31721 text, Fig. 10)				0.2200	0.3300	True	
+concrete_cast_in_place	sr	BEPAC	Concrete and plain concrete tile			0.65-0.8	0.2000	0.3500	True	
+concrete_cast_in_place	sr	ETB	Concrete			0.6	0.4000	0.4000	True	
+concrete_cast_in_place	sr	CAT	Levinson & Akbari 2001 LBNL-48334: new OPC 0.35-0.40, weathered grey 0.25				0.2500	0.4000	True	
+concrete_pavement	vhc	ISO12524	medium density concrete 1-3	1800-2200	1000		1.8000	2.2000	True	
+concrete_pavement	vhc	ISO12524	high density concrete / reinforced concrete (1-2 %)	2300-2400	1000		2.3000	2.4000	True	
+concrete_pavement	vhc	ASHRAE21-T1	Sand and gravel or stone aggregate concretes	2080-2400	800-1000		1.6640	2.4000	True	
+concrete_pavement	vhc	EPLUS-HOF05	Concrete: sand and gravel or stone aggregate	2080-2400	900		1.8720	2.1600	True	
+concrete_pavement	vhc	ANNEX14	heavy concrete / heavy reinforced concrete	2200-2400	840		1.8480	2.0160	True	
+concrete_pavement	vhc	IESVE	Cast Concrete (Dense)	2100	840		1.7640	1.7640	True	
+concrete_pavement	vhc	IESVE	Cast Concrete	2000	1000		2.0000	2.0000	True	
+concrete_pavement	vhc	EC2	Standard Eurocode 2 concrete	2200	900		1.9800	1.9800	True	
+concrete_pavement	vhc	OKE87	concrete (2400 kg/m3), heat capacity				2.1100	2.1100	True	
+concrete_pavement	sr	EPA08	conventional pavements, asphalt and concrete together				0.0500	0.4000	False	the 0.05 end is new asphalt
+concrete_pavement	sr	CAT	EPA Cool Pavements Fig. 4: new concrete ~0.40, aged ~0.25				0.2500	0.4000	True	
+concrete_pavement	sr	OKE87	concrete walls				0.1000	0.3500	True	
+concrete_pavement	sr	RA79	Concrete slab, grey, smooth				0.3600	0.3600	True	
+concrete_precast	vhc	ISO12524	medium density concrete 1-3	1800-2200	1000		1.8000	2.2000	True	
+concrete_precast	vhc	ISO12524	high density concrete / reinforced concrete (1-2 %)	2300-2400	1000		2.3000	2.4000	True	
+concrete_precast	vhc	ASHRAE21-T1	Sand and gravel or stone aggregate concretes	2080-2400	800-1000		1.6640	2.4000	True	
+concrete_precast	vhc	EPLUS-HOF05	Concrete: sand and gravel or stone aggregate	2080-2400	900		1.8720	2.1600	True	
+concrete_precast	vhc	ANNEX14	heavy concrete / heavy reinforced concrete	2200-2400	840		1.8480	2.0160	True	
+concrete_precast	vhc	IESVE	Cast Concrete (Dense)	2100	840		1.7640	1.7640	True	
+concrete_precast	vhc	IESVE	Cast Concrete	2000	1000		2.0000	2.0000	True	
+concrete_precast	vhc	EC2	Standard Eurocode 2 concrete	2200	900		1.9800	1.9800	True	
+concrete_precast	vhc	OKE87	concrete (2400 kg/m3), heat capacity				2.1100	2.1100	True	
+concrete_precast	sr	OKE87	concrete walls				0.1000	0.3500	True	
+concrete_precast	sr	RA79	Concrete slab, grey, smooth				0.3600	0.3600	True	
+concrete_precast	sr	LBL31721	Threlkeld: new concrete 0.33, old concrete 0.22 (LBL-31721 text, Fig. 10)				0.2200	0.3300	True	
+concrete_precast	sr	BEPAC	Concrete and plain concrete tile			0.65-0.8	0.2000	0.3500	True	
+concrete_precast	sr	ETB	Concrete			0.6	0.4000	0.4000	True	
+concrete_precast	sr	CAT	Levinson & Akbari 2001 LBNL-48334: new OPC 0.35-0.40, weathered grey 0.25				0.2500	0.4000	True	
+concrete_precast	sr	CAT	Levinson & Akbari 2001: new precast with OPC 0.35-0.45				0.3500	0.4500	True	
+concrete_precast	sr	RA79	colored / plain concrete masonry units 0.31-0.44				0.3100	0.4400	True	
+concrete_roof_tile	vhc	IESVE	Concrete Tiles	2100	837		1.7577	1.7577	True	
+concrete_roof_tile	vhc	BEPAC	Conc. tiles (ESP, E)	2100	837		1.7577	1.7577	True	
+concrete_roof_tile	vhc	BEPAC	Conc. roof tiles, dry (SPPS, T)	2100	930		1.9530	1.9530	True	
+concrete_roof_tile	vhc	BEPAC	Conc. roof tiles, moist (SPPS, T)	2100	1000		2.1000	2.1000	False	moist condition
+concrete_roof_tile	vhc	CAT	rho ~2100 x cp 840 (ASHRAE concrete rows)	2100	840		1.7640	1.7640	True	
+concrete_roof_tile	sr	BB97	red concrete tile (Parker et al.)				0.1800	0.1800	True	
+concrete_roof_tile	sr	EPA08	traditional clay or concrete tiles				0.1000	0.3000	True	
+concrete_roof_tile	sr	BEPAC	Concrete and plain concrete tile			0.65-0.8	0.2000	0.3500	True	
+concrete_roof_tile	sr	ETB	Tile, concrete uncolored 0.65; black 0.91			0.65-0.91	0.0900	0.3500	True	
+concrete_roof_tile	sr	CAT	CRRC gray concrete tile ~0.25 (aged 0.20)				0.2000	0.2800	True	
+coral_aggregate_concrete	vhc	CAT	Da et al. 2016 rho 1700-2000 x Hao et al. 2021 cp ~900	1700-2000	900		1.5300	1.8000	True	
+coral_aggregate_concrete	sr	CAT	Levinson et al. 2010 weathered light concrete 0.40-0.55				0.4000	0.5500	True	
+coral_aggregate_concrete	sr	ETB	Concrete			0.6	0.4000	0.4000	True	
+coral_aggregate_concrete	sr	RA79	Colored slump block, plain				0.4400	0.4400	True	
+cork	vhc	BEPAC	Cork tiles (ESP, E)	530	1800		0.9540	0.9540	True	
+cork	vhc	IESVE	Cork Tiles	530	1800		0.9540	0.9540	True	
+cork	vhc	CAT	ASHRAE 'Linoleum/cork tile' 465 kg/m3 x cp ~1900	465	1900		0.8835	0.8835	True	
+cork	vhc	BEPAC	Cork / cork board (insulation, 100-160 kg/m3)	100-160	1760-1888		0.1760	0.3021	False	insulation cork board, not the cork tile the entry describes
+cork	sr	ETB	Cork			0.45	0.5500	0.5500	True	
+cork	sr	CAT	natural cork ~0.30 (attributed to Oke; not in Oke's table)				0.2200	0.3200	True	
+corrugated_metal_tropical	vhc	ISO12524	steel	7800	450		3.5100	3.5100	True	
+corrugated_metal_tropical	vhc	ASHRAE21-33	Steel (mild)	7830	500		3.9150	3.9150	True	
+corrugated_metal_tropical	vhc	EPLUS-HOF05	F08 Metal surface	7824	500		3.9120	3.9120	True	
+corrugated_metal_tropical	vhc	ANNEX14	Steel 1-2	7800	480-530		3.7440	4.1340	True	
+corrugated_metal_tropical	vhc	IESVE	Steel	7800	480		3.7440	3.7440	True	
+corrugated_metal_tropical	vhc	BEPAC	Steel (ESP E; Netherlands S)	7800	502-505		3.9156	3.9390	True	
+corrugated_metal_tropical	vhc	BEPAC	Aluminium or steel siding (DOE-2, D)	7680	418		3.2102	3.2102	True	
+corrugated_metal_tropical	vhc	AAU	steel (25 C)	7104	500		3.5520	3.5520	True	
+corrugated_metal_tropical	sr	BEPAC	Iron, galvanised (new) 0.64-0.66; (aged/very dirty) 0.89-0.92			0.64-0.92	0.0800	0.3600	True	
+corrugated_metal_tropical	sr	ETB	Iron, galvanized new 0.64; dirty 0.92			0.64-0.92	0.0800	0.3600	True	
+corrugated_metal_tropical	sr	LBL31721	measured corrugated metal roof albedo 0.17 (LBL-31721 text)				0.1700	0.1700	True	
+corrugated_metal_tropical	sr	CAT	CRRC bare galvanized/Zincalume new 0.60-0.67, 3-yr 0.25-0.40				0.2500	0.6700	True	
+cross_laminated_timber_clt	vhc	ASHRAE21-T1	Hem/fir, spruce/pine/fir 390-500; Spruce 400	390-500	1600-1700		0.6240	0.8500	True	
+cross_laminated_timber_clt	vhc	ASHRAE21-T1	Douglas fir/larch	535-580	1600-1700		0.8560	0.9860	True	
+cross_laminated_timber_clt	vhc	CAT	FPInnovations CLT Handbook rho 490 x cp 1600	490	1600		0.7840	0.7840	True	
+cross_laminated_timber_clt	vhc	CAT	ETA-11/0190 rho 480 x cp 1600	480	1600		0.7680	0.7680	True	
+cross_laminated_timber_clt	sr	CAT	fresh softwood 0.35-0.50; weathered CLT 0.25-0.30				0.2500	0.5000	True	
+cross_laminated_timber_clt	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+cross_laminated_timber_clt	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+eifs_stucco	vhc	ASHRAE21-T1	Expanded polystyrene, molded beads (cp 1.5)	16-29	1500		0.0240	0.0435	True	
+eifs_stucco	vhc	EPLUS-HOF05	Expanded polystyrene, molded beads 16-32 kg/m3	16-32	1210		0.0194	0.0387	True	
+eifs_stucco	vhc	ANNEX14	EPS 1-5	11-30	1470		0.0162	0.0441	True	
+eifs_stucco	vhc	AAUREV	Mineral wool boards (DELPHIN 646-648) for mineral-wool ETICS	112-168	840		0.0941	0.1411	True	
+eifs_stucco	vhc	CAT	assembly average: 75 mm EPS + 10 mm render (area-weighted)				0.0800	0.0800	True	
+eifs_stucco	vhc	EPLUS-HOF05	F06 EIFS finish (lamina)	1856	840		1.5590	1.5590	False	the lamina is the applied finish system (rule: coatings ignored)
+eifs_stucco	vhc	BEPAC	Decorative render (synthetic resin), SPPS	1100	900		0.9900	0.9900	False	the lamina is the applied finish system (rule: coatings ignored)
+eifs_stucco	sr	CAT	LBNL Cool Walls light EIFS 0.55-0.65 (aged 0.45)				0.4500	0.6500	True	
+eifs_stucco	sr	RA79	coloured / painted masonry and stucco 0.21-0.74 (adobe red ... pearl white)				0.2100	0.7400	True	
+engineered_wood	vhc	ASHRAE21-T1	Plywood (douglas fir) / plywood-wood panels	450-540	1880		0.8460	1.0152	True	
+engineered_wood	vhc	ASHRAE21-T1	Oriented strand board (OSB)	650	1880		1.2220	1.2220	True	
+engineered_wood	vhc	EPLUS-HOF05	Plywood (Douglas Fir) / G02 16mm plywood	540-544	1210		0.6534	0.6582	True	
+engineered_wood	vhc	ISO12524	Plywood 4-8	300-1000	1600		0.4800	1.6000	True	
+engineered_wood	vhc	ISO12524	Oriented strand board (OSB) 1	650	1700		1.1050	1.1050	True	
+engineered_wood	vhc	BR443	plywood typical density 500 x BR443 plywood cp	500	1700		0.8500	0.8500	True	
+engineered_wood	vhc	IESVE	Plywood - PW01 (DOE-2)	545	1213		0.6611	0.6611	True	
+engineered_wood	vhc	BEPAC	Plywood, dry (NBN, T)	600	1880		1.1280	1.1280	True	
+engineered_wood	vhc	BEPAC	Plywood (Netherlands, S)	700	1880		1.3160	1.3160	True	
+engineered_wood	vhc	BEPAC	Plywood (ESP, E)	700	1420		0.9940	0.9940	True	
+engineered_wood	vhc	BEPAC	Plywood (India, I)	640	1760		1.1264	1.1264	True	
+engineered_wood	vhc	BEPAC	Plywood (ESP, E)	560	2500		1.4000	1.4000	False	cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC
+engineered_wood	sr	CAT	plywood ~0.35 (attributed to ASHRAE HOF 2021 ch.26 Table 2, which is an air-space emittance table)				0.2800	0.3800	True	
+engineered_wood	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+engineered_wood	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+exposed_aggregate_concrete	vhc	ISO12524	medium density concrete 1-3	1800-2200	1000		1.8000	2.2000	True	
+exposed_aggregate_concrete	vhc	ISO12524	high density concrete / reinforced concrete (1-2 %)	2300-2400	1000		2.3000	2.4000	True	
+exposed_aggregate_concrete	vhc	ASHRAE21-T1	Sand and gravel or stone aggregate concretes	2080-2400	800-1000		1.6640	2.4000	True	
+exposed_aggregate_concrete	vhc	EPLUS-HOF05	Concrete: sand and gravel or stone aggregate	2080-2400	900		1.8720	2.1600	True	
+exposed_aggregate_concrete	vhc	ANNEX14	heavy concrete / heavy reinforced concrete	2200-2400	840		1.8480	2.0160	True	
+exposed_aggregate_concrete	vhc	IESVE	Cast Concrete (Dense)	2100	840		1.7640	1.7640	True	
+exposed_aggregate_concrete	vhc	IESVE	Cast Concrete	2000	1000		2.0000	2.0000	True	
+exposed_aggregate_concrete	vhc	EC2	Standard Eurocode 2 concrete	2200	900		1.9800	1.9800	True	
+exposed_aggregate_concrete	vhc	OKE87	concrete (2400 kg/m3), heat capacity				2.1100	2.1100	True	
+exposed_aggregate_concrete	sr	OKE87	concrete walls				0.1000	0.3500	True	
+exposed_aggregate_concrete	sr	RA79	Concrete slab, grey, smooth				0.3600	0.3600	True	
+exposed_aggregate_concrete	sr	LBL31721	Threlkeld: new concrete 0.33, old concrete 0.22 (LBL-31721 text, Fig. 10)				0.2200	0.3300	True	
+exposed_aggregate_concrete	sr	BEPAC	Concrete and plain concrete tile			0.65-0.8	0.2000	0.3500	True	
+exposed_aggregate_concrete	sr	ETB	Concrete			0.6	0.4000	0.4000	True	
+exposed_aggregate_concrete	sr	CAT	Levinson & Akbari 2001 LBNL-48334: new OPC 0.35-0.40, weathered grey 0.25				0.2500	0.4000	True	
+exposed_aggregate_concrete	sr	CAT	Levinson et al. 2010 aggregate-exposed 0.30-0.55; dark basalt ~0.20				0.2000	0.5500	True	
+exposed_aggregate_concrete	sr	RA79	Pea gravel covered roofs, dark to light blend				0.1200	0.3400	True	
+fabric_upholstery	vhc	TEXT	Cotton 1 / hemp / viscose fabrics	326.74-398.47	1250		0.4084	0.4981	True	
+fabric_upholstery	vhc	CAT	Hens 'Building Physics' upholstery rho ~130 x cp ~1300	130	1300		0.1690	0.1690	True	
+fabric_upholstery	vhc	IESVE	Simulated Sheeps Wool	198	1360		0.2693	0.2693	True	
+fabric_upholstery	sr	BEPAC	Cloth, cotton, black / deep blue / red; wool black; felt black			0.562-0.98	0.0200	0.4380	True	
+fabric_upholstery	sr	CAT	IES fabric luminous reflectance ~0.30 (proxy)				0.2500	0.3200	True	
+fiber_cement_board	vhc	ASHRAE21-T1	Fiber/cement board 1000-1400	1000-1400	840		0.8400	1.1760	True	
+fiber_cement_board	vhc	ASHRAE21-T1	Cement board	1150	840		0.9660	0.9660	True	
+fiber_cement_board	vhc	CAT	ISO 10456 fibre cement rho 1200-1400 x cp 840	1200-1400	840		1.0080	1.1760	True	
+fiber_cement_board	vhc	ASHRAE21-T1	Fiber/cement board 300-400 (cp 1.88)	300-400	1880		0.5640	0.7520	False	cement-bonded wood-fibre board, not fibre-cement siding/board
+fiber_cement_board	vhc	ASHRAE21-T1	Asbestos/cement board	1900	1000		1.9000	1.9000	False	legacy asbestos-cement product
+fiber_cement_board	sr	CAT	CRRC fibre-cement: white 0.70-0.80 ... dark 0.06-0.15; unprimed grey ~0.30				0.0600	0.8000	True	
+fiber_cement_board	sr	BEPAC	Asbestos cement (new) 0.61; (very dirty) 0.83			0.61-0.83	0.1700	0.3900	True	
+foam_insulation_exposed	vhc	ASHRAE21-T1	Expanded polystyrene, molded beads	16-29	1500		0.0240	0.0435	True	
+foam_insulation_exposed	vhc	ASHRAE21-T1	Extruded polystyrene	22-58	1500		0.0330	0.0870	True	
+foam_insulation_exposed	vhc	ASHRAE21-T1	Polyisocyanurate	26-37	1500		0.0390	0.0555	True	
+foam_insulation_exposed	vhc	EPLUS-HOF05	Expanded polystyrene, molded beads / extruded	16-32	1210		0.0194	0.0387	True	
+foam_insulation_exposed	vhc	ANNEX14	EPS 1-5	11-30	1470		0.0162	0.0441	True	
+foam_insulation_exposed	sr	CAT	white EPS 0.65; pink XPS ~0.35; blue XPS ~0.25				0.2500	0.6500	True	
+glass_block	vhc	OKE87	glass (2480 kg/m3), heat capacity				1.6600	1.6600	True	
+glass_block	vhc	ASHRAE21-33	Glass, crown (soda-lime)	2470	750		1.8525	1.8525	True	
+glass_block	vhc	ISO12524	Glass 2 (soda-lime)	2500	750		1.8750	1.8750	True	
+glass_block	vhc	ASHRAE21-T1	Architectural (soda-lime float) glass	2500	840		2.1000	2.1000	True	
+glass_block	vhc	ANNEX14	Glass 1	2500	840		2.1000	2.1000	True	
+glass_block	vhc	BEPAC	Glass (India, I)	2350	880		2.0680	2.0680	True	
+glass_block	vhc	BEPAC	Glass, mirror and float (Netherlands, S)	2500	840		2.1000	2.1000	True	
+glass_block	vhc	BEPAC	Glass 4mm clear float (ESP, E)	2500	750		1.8750	1.8750	True	
+glass_block	vhc	EPLUS-HOF05	F09 Opaque spandrel glass	2528	880		2.2246	2.2246	True	
+glass_block	vhc	IESVE	Plate-Glass Cladding	2710	837		2.2683	2.2683	True	
+glass_block	vhc	IESVE	Glass Block	2500	837		2.0925	2.0925	True	
+glass_block	vhc	BEPAC	Glass bricks (SBR, T)	2500	840		2.1000	2.1000	True	
+glass_block	vhc	CAT	assembly with cavity on full-block volume: rho ~400 x cp 879 = 0.352, representative 0.38				0.3520	0.3800	False	assembly volume (cavity included); the material is soda-lime glass
+glass_block	sr	EPLUS-GLASS	CLEAR 2.5-12MM / LOW IRON front SR (one pane)				0.0640	0.0800	True	
+glass_block	sr	CAT	LBNL IGDB / EN 410 glass-block records ~0.15				0.1500	0.1500	True	
+glass_clear_float	vhc	OKE87	glass (2480 kg/m3), heat capacity				1.6600	1.6600	True	
+glass_clear_float	vhc	ASHRAE21-33	Glass, crown (soda-lime)	2470	750		1.8525	1.8525	True	
+glass_clear_float	vhc	ISO12524	Glass 2 (soda-lime)	2500	750		1.8750	1.8750	True	
+glass_clear_float	vhc	ASHRAE21-T1	Architectural (soda-lime float) glass	2500	840		2.1000	2.1000	True	
+glass_clear_float	vhc	ANNEX14	Glass 1	2500	840		2.1000	2.1000	True	
+glass_clear_float	vhc	BEPAC	Glass (India, I)	2350	880		2.0680	2.0680	True	
+glass_clear_float	vhc	BEPAC	Glass, mirror and float (Netherlands, S)	2500	840		2.1000	2.1000	True	
+glass_clear_float	vhc	BEPAC	Glass 4mm clear float (ESP, E)	2500	750		1.8750	1.8750	True	
+glass_clear_float	vhc	EPLUS-HOF05	F09 Opaque spandrel glass	2528	880		2.2246	2.2246	True	
+glass_clear_float	vhc	IESVE	Plate-Glass Cladding	2710	837		2.2683	2.2683	True	
+glass_clear_float	sr	EPLUS-GLASS	CLEAR 2.5MM-12MM, LOW IRON 2.5-5MM				0.0640	0.0800	True	
+glass_clear_float	sr	IESVE	Clear Float 4-12mm				0.0600	0.0700	True	
+glass_clear_float	sr	OKE87	glass, zenith angle <40 deg				0.0800	0.0800	True	
+glass_curtain_wall	vhc	OKE87	glass (2480 kg/m3), heat capacity				1.6600	1.6600	True	
+glass_curtain_wall	vhc	ASHRAE21-33	Glass, crown (soda-lime)	2470	750		1.8525	1.8525	True	
+glass_curtain_wall	vhc	ISO12524	Glass 2 (soda-lime)	2500	750		1.8750	1.8750	True	
+glass_curtain_wall	vhc	ASHRAE21-T1	Architectural (soda-lime float) glass	2500	840		2.1000	2.1000	True	
+glass_curtain_wall	vhc	ANNEX14	Glass 1	2500	840		2.1000	2.1000	True	
+glass_curtain_wall	vhc	BEPAC	Glass (India, I)	2350	880		2.0680	2.0680	True	
+glass_curtain_wall	vhc	BEPAC	Glass, mirror and float (Netherlands, S)	2500	840		2.1000	2.1000	True	
+glass_curtain_wall	vhc	BEPAC	Glass 4mm clear float (ESP, E)	2500	750		1.8750	1.8750	True	
+glass_curtain_wall	vhc	EPLUS-HOF05	F09 Opaque spandrel glass	2528	880		2.2246	2.2246	True	
+glass_curtain_wall	vhc	IESVE	Plate-Glass Cladding	2710	837		2.2683	2.2683	True	
+glass_curtain_wall	sr	EPLUS-GLASS	LoE CLEAR/TINT, PYR, REF A-D CLEAR/TINT 6MM (front)				0.0900	0.3410	True	
+glass_curtain_wall	sr	IESVE	Stopsol 0.20-0.27, Suncool 0.09-0.32, Kappafloat 0.16-0.20				0.0900	0.3200	True	
+glass_curtain_wall	sr	CAT	LBNL IGDB typical low-e IGU exterior 0.15-0.30				0.1500	0.3000	True	
+glass_frosted	vhc	OKE87	glass (2480 kg/m3), heat capacity				1.6600	1.6600	True	
+glass_frosted	vhc	ASHRAE21-33	Glass, crown (soda-lime)	2470	750		1.8525	1.8525	True	
+glass_frosted	vhc	ISO12524	Glass 2 (soda-lime)	2500	750		1.8750	1.8750	True	
+glass_frosted	vhc	ASHRAE21-T1	Architectural (soda-lime float) glass	2500	840		2.1000	2.1000	True	
+glass_frosted	vhc	ANNEX14	Glass 1	2500	840		2.1000	2.1000	True	
+glass_frosted	vhc	BEPAC	Glass (India, I)	2350	880		2.0680	2.0680	True	
+glass_frosted	vhc	BEPAC	Glass, mirror and float (Netherlands, S)	2500	840		2.1000	2.1000	True	
+glass_frosted	vhc	BEPAC	Glass 4mm clear float (ESP, E)	2500	750		1.8750	1.8750	True	
+glass_frosted	vhc	EPLUS-HOF05	F09 Opaque spandrel glass	2528	880		2.2246	2.2246	True	
+glass_frosted	vhc	IESVE	Plate-Glass Cladding	2710	837		2.2683	2.2683	True	
+glass_frosted	sr	EPLUS-GLASS	CLEAR 2.5MM-12MM (float before etching)				0.0640	0.0750	True	
+glass_frosted	sr	CAT	LBNL IGDB/NFRC 300 hemispherical ~0.10				0.1000	0.1000	True	
+glass_tempered	vhc	OKE87	glass (2480 kg/m3), heat capacity				1.6600	1.6600	True	
+glass_tempered	vhc	ASHRAE21-33	Glass, crown (soda-lime)	2470	750		1.8525	1.8525	True	
+glass_tempered	vhc	ISO12524	Glass 2 (soda-lime)	2500	750		1.8750	1.8750	True	
+glass_tempered	vhc	ASHRAE21-T1	Architectural (soda-lime float) glass	2500	840		2.1000	2.1000	True	
+glass_tempered	vhc	ANNEX14	Glass 1	2500	840		2.1000	2.1000	True	
+glass_tempered	vhc	BEPAC	Glass (India, I)	2350	880		2.0680	2.0680	True	
+glass_tempered	vhc	BEPAC	Glass, mirror and float (Netherlands, S)	2500	840		2.1000	2.1000	True	
+glass_tempered	vhc	BEPAC	Glass 4mm clear float (ESP, E)	2500	750		1.8750	1.8750	True	
+glass_tempered	vhc	EPLUS-HOF05	F09 Opaque spandrel glass	2528	880		2.2246	2.2246	True	
+glass_tempered	vhc	IESVE	Plate-Glass Cladding	2710	837		2.2683	2.2683	True	
+glass_tempered	sr	EPLUS-GLASS	CLEAR 2.5MM-12MM				0.0640	0.0750	True	
+glass_tempered	sr	IESVE	Clear Float 4-12mm				0.0600	0.0700	True	
+glass_tempered	sr	CAT	NFRC 300 clear tempered rho_e 0.08				0.0800	0.0800	True	
+glass_tinted	vhc	OKE87	glass (2480 kg/m3), heat capacity				1.6600	1.6600	True	
+glass_tinted	vhc	ASHRAE21-33	Glass, crown (soda-lime)	2470	750		1.8525	1.8525	True	
+glass_tinted	vhc	ISO12524	Glass 2 (soda-lime)	2500	750		1.8750	1.8750	True	
+glass_tinted	vhc	ASHRAE21-T1	Architectural (soda-lime float) glass	2500	840		2.1000	2.1000	True	
+glass_tinted	vhc	ANNEX14	Glass 1	2500	840		2.1000	2.1000	True	
+glass_tinted	vhc	BEPAC	Glass (India, I)	2350	880		2.0680	2.0680	True	
+glass_tinted	vhc	BEPAC	Glass, mirror and float (Netherlands, S)	2500	840		2.1000	2.1000	True	
+glass_tinted	vhc	BEPAC	Glass 4mm clear float (ESP, E)	2500	750		1.8750	1.8750	True	
+glass_tinted	vhc	EPLUS-HOF05	F09 Opaque spandrel glass	2528	880		2.2246	2.2246	True	
+glass_tinted	vhc	IESVE	Plate-Glass Cladding	2710	837		2.2683	2.2683	True	
+glass_tinted	sr	EPLUS-GLASS	BRONZE/GREY/GREEN/BLUE 3-12MM				0.0440	0.0630	True	
+glass_tinted	sr	IESVE	'Antisun' float bronze/grey/green/blue 0.04-0.06; 'Spectrafloat' bronze 0.10				0.0400	0.1000	True	
+glass_tinted	sr	CAT	LBNL IGDB tinted float ~0.05				0.0500	0.0500	True	
+glulam	vhc	ASHRAE21-T1	Hem/fir, spruce/pine/fir 390-500; Spruce 400	390-500	1600-1700		0.6240	0.8500	True	
+glulam	vhc	ASHRAE21-T1	Douglas fir/larch	535-580	1600-1700		0.8560	0.9860	True	
+glulam	vhc	CAT	ASHRAE Douglas fir/larch 530 x cp 1630 (GL24h/GL28h)	530	1630		0.8639	0.8639	True	
+glulam	sr	CAT	oiled/natural softwood 0.30-0.45				0.3000	0.4500	True	
+glulam	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+glulam	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+grass_turf	vhc	ASHRAE21-33	Sand	1520	800		1.2160	1.2160	True	
+grass_turf	vhc	BEPAC	Earth, common (ESP, E)	1460	879		1.2833	1.2833	True	
+grass_turf	vhc	BEPAC	Alluvial clay, 40 % sands (India, I)	1958	840		1.6447	1.6447	True	
+grass_turf	vhc	BEPAC	Black cotton clay (India, I)	1683-1899	880		1.4810	1.6711	True	
+grass_turf	vhc	IESVE	Soil	1842	837		1.5418	1.5418	True	
+grass_turf	vhc	IESVE	Cultivated sandy soil 12.5-25 % moisture	1800-2000	1190-1480		2.1420	2.9600	True	
+grass_turf	vhc	IESVE	Cultivated clay soil 12.5-25 % moisture	1800-2000	1250-1550		2.2500	3.1000	True	
+grass_turf	vhc	IESVE	London Clay	1900	1000		1.9000	1.9000	True	
+grass_turf	vhc	IESVE	Cultivated peat soil 133-366 % moisture	700-1100	3300-3650		2.3100	4.0150	False	organic peat, not the mineral soil the entry describes
+grass_turf	vhc	CAT	ASHRAE HOF 2021 ch.26 'Soils' (Salomone & Marlowe 1989): dry loam	1500	900		1.3500	1.3500	True	
+grass_turf	vhc	CAT	Sailor & Hagos 2011: moist soil substrate rho ~1200 x cp ~1000	1200	1000		1.2000	1.2000	True	
+grass_turf	sr	OKE87	grass (long to short)				0.1600	0.2600	True	
+grass_turf	sr	CAT	Oke Table 1.1 short green vegetation 0.20-0.25; dormant turf 0.15				0.1500	0.2500	True	
+gravel_crushed_stone	vhc	IESVE	Gravel (loose bed)	1840	840		1.5456	1.5456	True	
+gravel_crushed_stone	vhc	IESVE	Stone Chippings	1800	1000		1.8000	1.8000	True	
+gravel_crushed_stone	vhc	IESVE	Roof Gravel/Slag - RG01	1674	881		1.4748	1.4748	True	
+gravel_crushed_stone	vhc	CAT	bulk gravel rho ~1600 x cp ~900	1600	900		1.4400	1.4400	True	
+gravel_crushed_stone	vhc	ISO12524	source rock: sedimentary 2600 / crystalline 2800 kg/m3	2600-2800	1000		2.6000	2.8000	True	
+gravel_crushed_stone	sr	RA79	Pea gravel covered, dark to light blend 0.12-0.34; white marble chips 0.49				0.1200	0.4900	True	
+gravel_crushed_stone	sr	CAT	EPA gravel ballast 0.20-0.35				0.2000	0.3500	True	
+green_roof	vhc	CAT	EnergyPlus Material:RoofVegetation default substrate rho 1100 x cp 1200 (Sailor & Hagos 2011)	1100	1200		1.3200	1.3200	True	
+green_roof	vhc	IESVE	Cultivated peat soil 133 % moisture (moist organic growing medium)	700	3300		2.3100	2.3100	True	
+green_roof	sr	OKE87	grass; agricultural crops				0.1600	0.2600	True	
+green_roof	sr	CAT	extensive green roof ~0.25 (0.20-0.25)				0.2000	0.2500	True	
+green_roof	sr	CAT	intensive roof gardens 0.15-0.22				0.1500	0.2200	True	
+gypsum_board	vhc	BR443	standard wallboard, density up to 700 kg/m3 x BR443 default cp	700	840		0.5880	0.5880	True	
+gypsum_board	vhc	BR443	higher density board, up to 900 kg/m3 x BR443 default cp	900	840		0.7560	0.7560	True	
+gypsum_board	vhc	ISO12524	Gypsum plasterboard	900	1000		0.9000	0.9000	True	
+gypsum_board	vhc	ASHRAE21-T1	Gypsum or plaster board	640	1150		0.7360	0.7360	True	
+gypsum_board	vhc	EPLUS-HOF05	G01a 19mm gypsum board	800	1090		0.8720	0.8720	True	
+gypsum_board	vhc	IESVE	Gypsum Plasterboard	950	840		0.7980	0.7980	True	
+gypsum_board	vhc	BEPAC	Gypsum or plaster board (DOE-2, D)	800	837		0.6696	0.6696	True	
+gypsum_board	vhc	BEPAC	Gypsum plaster board (ASHRAE, A)	800	1088		0.8704	0.8704	True	
+gypsum_board	vhc	BEPAC	Gypsum plaster board, rho 800-1400 (Netherlands, S)	1100	840		0.9240	0.9240	True	
+gypsum_board	sr	BEPAC	Plaster			0.3-0.5	0.5000	0.7000	True	
+gypsum_board	sr	CAT	paper-faced gypsum white 0.60-0.70 (attributed to ASHRAE ch.26 Table 2, an air-space table)				0.6000	0.7000	True	
+gypsum_plaster_juss	vhc	ANNEX14	Gypsum plaster	975	840		0.8190	0.8190	True	
+gypsum_plaster_juss	vhc	ISO12524	Gypsum plastering 1-2	1000-1300	1000		1.0000	1.3000	True	
+gypsum_plaster_juss	vhc	ASHRAE21-33	Gypsum	1200	1080		1.2960	1.2960	True	
+gypsum_plaster_juss	vhc	IESVE	Gypsum Plastering	1200	837		1.0044	1.0044	True	
+gypsum_plaster_juss	vhc	BEPAC	Gypsum plaster (Netherlands, S)	1120	960		1.0752	1.0752	True	
+gypsum_plaster_juss	vhc	BEPAC	Gypsum plastering (Netherlands, S)	1300	840		1.0920	1.0920	True	
+gypsum_plaster_juss	vhc	BEPAC	Plaster, with or without light granules, rho 800-1099 (NBN, T)	949	840		0.7972	0.7972	True	
+gypsum_plaster_juss	vhc	CAT	Binici et al. 2014: traditional gypsum-earth plasters rho 850-1100 x cp 840	850-1100	840		0.7140	0.9240	False	citation could not be found or verified (CBM 54 / doi 10.1016/j.conbuildmat.2013.12.046); if accepted its 0.714 lower end would make this entry and the Stage 1 'plaster' group borderline
+gypsum_plaster_juss	vhc	ISO12524	Gypsum insulating plaster	600	1000		0.6000	0.6000	False	lightweight-aggregate insulating plaster
+gypsum_plaster_juss	vhc	BEPAC	Plaster with light granules, rho <800 (NBN, T)	800	840		0.6720	0.6720	False	lightweight-granule plaster
+gypsum_plaster_juss	sr	BEPAC	Plaster			0.3-0.5	0.5000	0.7000	True	
+gypsum_plaster_juss	sr	CAT	cream/off-white plaster 0.50-0.60				0.5000	0.6000	True	
+hardwood_maple	vhc	ASHRAE21-T1	Maple (12 % MC)	635-700	1600-1700		1.0160	1.1900	True	
+hardwood_maple	vhc	EPLUS-HOF05	Maple - 25mm	671	1630		1.0937	1.0937	True	
+hardwood_maple	vhc	ISO12524	Timber 2 (hardwood)	700	1600		1.1200	1.1200	True	
+hardwood_maple	vhc	IESVE	Hard Wood - WD11 (DOE-2)	721	1255		0.9049	0.9049	True	
+hardwood_maple	vhc	BEPAC	Maple, oak and similar hard woods (ASHRAE, A)	720	1256		0.9043	0.9043	True	
+hardwood_maple	vhc	BEPAC	Hard wood (Netherlands, S)	800	1880		1.5040	1.5040	True	
+hardwood_maple	vhc	FPL99	Maple sugar / red / black / silver (12 % MC)	500-660	1600		0.8000	1.0560	False	specific-gravity basis (ovendry weight), not density at 12 % MC
+hardwood_maple	sr	CAT	LBNL Cool Walls light wood species ~0.45 (new 0.48, aged 0.35)				0.3500	0.4800	True	
+hardwood_maple	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+hardwood_maple	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+hardwood_oak	vhc	ASHRAE21-T1	Oak (12 % MC)	660-750	1600-1700		1.0560	1.2750	True	
+hardwood_oak	vhc	EPLUS-HOF05	Oak - 25mm	704	1630		1.1475	1.1475	True	
+hardwood_oak	vhc	ISO12524	Timber 2 (hardwood)	700	1600		1.1200	1.1200	True	
+hardwood_oak	vhc	IESVE	Hard Wood - WD11 (DOE-2)	721	1255		0.9049	0.9049	True	
+hardwood_oak	vhc	BEPAC	Maple, oak and similar hard woods (ASHRAE, A)	720	1256		0.9043	0.9043	True	
+hardwood_oak	vhc	BEPAC	Hard wood, dry (NBN, T)	700	1880		1.3160	1.3160	True	
+hardwood_oak	vhc	BEPAC	Hard wood (Netherlands, S)	800	1880		1.5040	1.5040	True	
+hardwood_oak	vhc	BEPAC	Timber (India, I, at 50 C)	720	1680		1.2096	1.2096	True	
+hardwood_oak	vhc	ASHRAE21-33	Oak, white	750	2390		1.7925	1.7925	False	cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC
+hardwood_oak	vhc	IESVE	Oak (Radial)	700	2390		1.6730	1.6730	False	cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC
+hardwood_oak	vhc	BEPAC	Oak, beech, ash, walnut, meranti, dry (SPPS)	649	2120		1.3759	1.3759	False	cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC
+hardwood_oak	sr	CAT	medium wood ~0.30 (new 0.32, aged 0.25)				0.2500	0.3200	True	
+hardwood_oak	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+hardwood_oak	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+hempcrete	vhc	CAT	Collet & Pretot 2014 rho 291-336 x cp 1250-1557	291-336	1250-1557		0.3638	0.5232	True	
+hempcrete	vhc	AAUREV	Hemp lime 2	300	1560		0.4680	0.4680	True	
+hempcrete	vhc	AAUREV	Hemp lime 1	602.6	1068		0.6436	0.6436	True	
+hempcrete	vhc	AAUREV	Hemp insulation	440	1560		0.6864	0.6864	True	
+hempcrete	sr	RA79	tan / buff masonry 0.39-0.44 (analog)				0.3900	0.4400	True	
+hempcrete	sr	CAT	light tan-cream mineral surface 0.45				0.4500	0.4500	True	
+hempcrete	sr	BEPAC	Plaster (lime-rendered finish, analog)			0.45-0.65	0.3500	0.5500	True	
+kawara_tile_japanese	vhc	IESVE	Clay Tile	1900	800		1.5200	1.5200	True	
+kawara_tile_japanese	vhc	BEPAC	Roof tile / Tiles, hanging (CIBSE, C)	1900	800		1.5200	1.5200	True	
+kawara_tile_japanese	vhc	BEPAC	Tiles, clay (ESP, E)	1900	837		1.5903	1.5903	True	
+kawara_tile_japanese	vhc	BEPAC	Well burnt clay tiles (Netherlands, S)	2000	840		1.6800	1.6800	True	
+kawara_tile_japanese	vhc	BEPAC	Roof tiles, dry, rho 1800-2000 (SPPS, T)	1800-2000	850		1.5300	1.7000	True	
+kawara_tile_japanese	vhc	BEPAC	Roof tiles, moist (SPPS, T)	1900	1010		1.9190	1.9190	False	moist condition
+kawara_tile_japanese	vhc	ANNEX14	terra cotta	1700	840		1.4280	1.4280	True	
+kawara_tile_japanese	vhc	OKE87	tile (1920 kg/m3), heat capacity				1.7700	1.7700	True	
+kawara_tile_japanese	vhc	EPLUS-HOF05	F14 Slate or tile	1920	1260		2.4192	2.4192	False	cp 1.26 is ASHRAE's 13 mm slate-shingle row; not a fired-clay value (the catalogue rejects it too)
+kawara_tile_japanese	vhc	CAT	JIS A 5208 rho ~1900 x cp 840	1900	840		1.5960	1.5960	True	
+kawara_tile_japanese	sr	BEPAC	Clay tiles (purple, dark)			0.81-0.82	0.1800	0.1900	True	
+kawara_tile_japanese	sr	EPA08	traditional clay or concrete tiles				0.1000	0.3000	True	
+kawara_tile_japanese	sr	CAT	dark unglazed clay tile aged 0.15-0.25; kawara ~0.18				0.1500	0.2500	True	
+laterite_stone_block	vhc	CAT	IS 3620 rho 1600-2000 x ASHRAE porous-limestone cp ~840	1600-2000	840		1.3440	1.6800	True	
+laterite_stone_block	vhc	ISO12524	light sedimentary rock / porous lava	1500-1600	1000		1.5000	1.6000	True	
+laterite_stone_block	sr	OKE87	stone				0.2000	0.3500	True	
+laterite_stone_block	sr	ETB	Sandstone, red			0.73	0.2700	0.2700	True	
+laterite_stone_block	sr	CAT	deep-red mineral surface 0.18-0.28				0.1800	0.2800	True	
+lime_surkhi_plaster	vhc	EPLUS-HOF05	Concrete: Cement/lime - mortar - and stucco	1280-1920	900		1.1520	1.7280	True	
+lime_surkhi_plaster	vhc	BEPAC	Cement and lime plastering (Netherlands, S)	1600	840		1.3440	1.3440	True	
+lime_surkhi_plaster	vhc	BEPAC	Limestone mortar (NBN, T)	1600	840		1.3440	1.3440	True	
+lime_surkhi_plaster	vhc	BEPAC	Limestone mortar, moist (NBN, T)	1600	840		1.3440	1.3440	False	moist condition (same product)
+lime_surkhi_plaster	vhc	CAT	Assael et al. 2010 rho 1700-1850 x Cerny et al. 2014 cp ~900	1700-1850	900		1.5300	1.6650	True	
+lime_surkhi_plaster	sr	BEPAC	Plaster			0.3-0.5	0.5000	0.7000	True	
+lime_surkhi_plaster	sr	CAT	pale-pink mineral plaster 0.45-0.60				0.4500	0.6000	True	
+lime_wash	vhc	EPLUS-HOF05	Concrete: Cement/lime - mortar - and stucco	1280-1920	900		1.1520	1.7280	True	
+lime_wash	vhc	BEPAC	Cement and lime plastering (Netherlands, S)	1600	840		1.3440	1.3440	True	
+lime_wash	vhc	BEPAC	Limestone mortar (NBN, T)	1600	840		1.3440	1.3440	True	
+lime_wash	vhc	BEPAC	Limestone mortar, moist (NBN, T)	1600	840		1.3440	1.3440	False	moist condition (same product)
+lime_wash	vhc	CAT	ISO 10456 lime plaster rho 1600 x cp 1000 (bulk of the coat)	1600	1000		1.6000	1.6000	True	
+lime_wash	sr	OKE87	whitewash				0.5000	0.9000	True	
+lime_wash	sr	CAT	fresh white lime 0.75; Santamouris lime-wash 0.70-0.85				0.7000	0.8500	True	
+mdf	vhc	ISO12524	Fiberboard 3-4 (600-800 kg/m3)	600-800	1700		1.0200	1.3600	True	
+mdf	vhc	ASHRAE21-T1	Hardboard, medium density	800	1300		1.0400	1.0400	True	
+mdf	vhc	BEPAC	Hardboard, medium density siding (DOE-2, D)	640	1172		0.7501	0.7501	True	
+mdf	vhc	BEPAC	Hardboard, medium density (ESP, E)	600	2000		1.2000	1.2000	False	cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC
+mdf	vhc	CAT	ASHRAE 'Particleboard, medium density' 801 x 1178 (ASHRAE 2021 prints cp 1.30)	801	1178		0.9436	0.9436	True	
+mdf	vhc	ISO12524	Fiberboard 1-2 (250-400 kg/m3)	250-400	1700		0.4250	0.6800	False	low-density softboard, not MDF
+mdf	sr	CAT	light-brown engineered wood ~0.40 (0.30-0.42)				0.3000	0.4200	True	
+metal_roofing_copper	vhc	ISO12524	copper	8900	380		3.3820	3.3820	True	
+metal_roofing_copper	vhc	ASHRAE21-33	Copper (electrolytic)	8910	390		3.4749	3.4749	True	
+metal_roofing_copper	vhc	ANNEX14	Copper 1-2	8300-8900	390		3.2370	3.4710	True	
+metal_roofing_copper	vhc	IESVE	Copper	8900	418		3.7202	3.7202	True	
+metal_roofing_copper	vhc	BEPAC	Copper (Netherlands, S)	9000	390		3.5100	3.5100	True	
+metal_roofing_copper	sr	BEPAC	Copper (polished) 0.18-0.50; (dull) 0.40-0.65			0.18-0.65	0.3500	0.8200	True	
+metal_roofing_copper	sr	ETB	Copper, polished 0.18; tarnished 0.64			0.18-0.64	0.3600	0.8200	True	
+metal_roofing_copper	sr	CAT	new polished copper 0.74; green patina 0.35				0.3500	0.7400	True	
+metal_roofing_galvanized	vhc	ISO12524	steel	7800	450		3.5100	3.5100	True	
+metal_roofing_galvanized	vhc	ASHRAE21-33	Steel (mild)	7830	500		3.9150	3.9150	True	
+metal_roofing_galvanized	vhc	EPLUS-HOF05	F08 Metal surface	7824	500		3.9120	3.9120	True	
+metal_roofing_galvanized	vhc	ANNEX14	Steel 1-2	7800	480-530		3.7440	4.1340	True	
+metal_roofing_galvanized	vhc	IESVE	Steel	7800	480		3.7440	3.7440	True	
+metal_roofing_galvanized	vhc	BEPAC	Steel (ESP E; Netherlands S)	7800	502-505		3.9156	3.9390	True	
+metal_roofing_galvanized	vhc	BEPAC	Aluminium or steel siding (DOE-2, D)	7680	418		3.2102	3.2102	True	
+metal_roofing_galvanized	vhc	AAU	steel (25 C)	7104	500		3.5520	3.5520	True	
+metal_roofing_galvanized	sr	BEPAC	Iron, galvanised (new) 0.64-0.66; (aged/very dirty) 0.89-0.92			0.64-0.92	0.0800	0.3600	True	
+metal_roofing_galvanized	sr	ETB	Iron, galvanized new 0.64; dirty 0.92			0.64-0.92	0.0800	0.3600	True	
+metal_roofing_galvanized	sr	WG66	Bright galvanized iron				0.3500	0.3500	True	
+metal_roofing_galvanized	sr	CAT	ORNL/CRRC galvanized steel new 0.61; weathered 0.30				0.3000	0.6100	True	
+metal_roofing_zinc	vhc	ISO12524	zinc	7200	380		2.7360	2.7360	True	
+metal_roofing_zinc	vhc	ASHRAE21-33	Zinc, cast / hot-rolled	7130	390		2.7807	2.7807	True	
+metal_roofing_zinc	vhc	ANNEX14	Zinc	7000	390		2.7300	2.7300	True	
+metal_roofing_zinc	vhc	BEPAC	Zinc (Netherlands, S)	7200	390		2.8080	2.8080	True	
+metal_roofing_zinc	sr	BEPAC	Zinc (polished)			0.55	0.4500	0.4500	True	
+metal_roofing_zinc	sr	CAT	VMZINC / Rheinzink pre-weathered zinc 0.15-0.25				0.1500	0.2500	True	
+mineral_wool_stone_wool	vhc	ASHRAE21-T1	Rock and slag wool batts (cp 0.8)	32-45	800		0.0256	0.0360	True	
+mineral_wool_stone_wool	vhc	ASHRAE21-T1	Rock wool board, floors/walls/roofing	64-180	800		0.0512	0.1440	True	
+mineral_wool_stone_wool	vhc	LANGMANS	Mineral wool (perpendicular to fibres) 2	18.3	840		0.0154	0.0154	True	
+mineral_wool_stone_wool	vhc	AAUREV	Mineral wool DELPHIN 644 ... 649	37-195	840		0.0311	0.1638	True	
+mineral_wool_stone_wool	vhc	CAT	EN 13162 stone wool rho 40 x cp 840	40	840		0.0336	0.0336	True	
+mineral_wool_stone_wool	sr	CAT	light-cream/yellow-gray fibrous mineral 0.65-0.75				0.6500	0.7500	True	
+mirror_reflective_glass	vhc	OKE87	glass (2480 kg/m3), heat capacity				1.6600	1.6600	True	
+mirror_reflective_glass	vhc	ASHRAE21-33	Glass, crown (soda-lime)	2470	750		1.8525	1.8525	True	
+mirror_reflective_glass	vhc	ISO12524	Glass 2 (soda-lime)	2500	750		1.8750	1.8750	True	
+mirror_reflective_glass	vhc	ASHRAE21-T1	Architectural (soda-lime float) glass	2500	840		2.1000	2.1000	True	
+mirror_reflective_glass	vhc	ANNEX14	Glass 1	2500	840		2.1000	2.1000	True	
+mirror_reflective_glass	vhc	BEPAC	Glass (India, I)	2350	880		2.0680	2.0680	True	
+mirror_reflective_glass	vhc	BEPAC	Glass, mirror and float (Netherlands, S)	2500	840		2.1000	2.1000	True	
+mirror_reflective_glass	vhc	BEPAC	Glass 4mm clear float (ESP, E)	2500	750		1.8750	1.8750	True	
+mirror_reflective_glass	vhc	EPLUS-HOF05	F09 Opaque spandrel glass	2528	880		2.2246	2.2246	True	
+mirror_reflective_glass	vhc	IESVE	Plate-Glass Cladding	2710	837		2.2683	2.2683	True	
+mirror_reflective_glass	sr	EPLUS-GLASS	REF A-D CLEAR/TINT 6MM (front)				0.0900	0.3410	True	
+mirror_reflective_glass	sr	IESVE	Reflectafloat 0.28; Stopsol 0.20-0.27; Suncool 0.09-0.32; Luxguard 0.07-0.27				0.0700	0.3200	True	
+mirror_reflective_glass	sr	CAT	LBNL IGDB reflective glass 0.25-0.55				0.2500	0.5500	True	
+mud_plaster_earthen	vhc	CAT	Hall & Allinson 2010 rho 1400-1700 x cp 900-1000	1400-1700	900-1000		1.2600	1.7000	True	
+mud_plaster_earthen	vhc	BEPAC	Earth, common (ESP, E)	1460	879		1.2833	1.2833	True	
+mud_plaster_earthen	sr	OKE87	soils				0.0500	0.4000	False	includes dark wet soils
+mud_plaster_earthen	sr	CAT	earth-tone mineral finish 0.28-0.40				0.2800	0.4000	True	
+mud_plaster_earthen	sr	RA79	Desert soil, natural				0.2900	0.2900	True	
+mud_plaster_earthen	sr	OKE87	desert				0.2000	0.4500	False	sand surfaces
+mudbrick_mesopotamian	vhc	CAT	Dabaieh et al. 2020 rho 1650-1900 x Parra-Saldivar & Batty cp 900-1200	1650-1900	900-1200		1.4850	2.2800	True	
+mudbrick_mesopotamian	vhc	BEPAC	Brick, mud (India, I, at 50 C)	1731	880		1.5233	1.5233	True	
+mudbrick_mesopotamian	sr	CAT	light earth-tone 0.35; earthen finish 0.30-0.45				0.3000	0.4500	True	
+mudbrick_mesopotamian	sr	OKE87	desert				0.2000	0.4500	False	sand surfaces
+mudbrick_mesopotamian	sr	RA79	Desert soil, natural				0.2900	0.2900	True	
+natural_linoleum	vhc	BEPAC	Linoleum (NBN, T; Netherlands, S)	1200	1470		1.7640	1.7640	True	
+natural_linoleum	vhc	BEPAC	Linoleum tile (DOE-2, D)	1730	1256		2.1729	2.1729	True	
+natural_linoleum	vhc	CAT	ASHRAE 'Linoleum' (Kumaran 2002) rho ~1200 x cp ~1590	1200	1590		1.9080	1.9080	True	
+natural_linoleum	vhc	CAT	WUFI 'Linoleum' rho 1180-1250 x cp 1500-1600	1180-1250	1500-1600		1.7700	2.0000	True	
+natural_linoleum	sr	ETB	Linoleum, red-brown			0.84	0.1600	0.1600	True	
+natural_linoleum	sr	CAT	Forbo LRV ~0.35 (proxy)				0.3500	0.3500	True	
+paint_matte	vhc	BR443	standard wallboard, density up to 700 kg/m3 x BR443 default cp	700	840		0.5880	0.5880	True	
+paint_matte	vhc	BR443	higher density board, up to 900 kg/m3 x BR443 default cp	900	840		0.7560	0.7560	True	
+paint_matte	vhc	ISO12524	Gypsum plasterboard	900	1000		0.9000	0.9000	True	
+paint_matte	vhc	ASHRAE21-T1	Gypsum or plaster board	640	1150		0.7360	0.7360	True	
+paint_matte	vhc	EPLUS-HOF05	G01a 19mm gypsum board	800	1090		0.8720	0.8720	True	
+paint_matte	vhc	IESVE	Gypsum Plasterboard	950	840		0.7980	0.7980	True	
+paint_matte	vhc	BEPAC	Gypsum or plaster board (DOE-2, D)	800	837		0.6696	0.6696	True	
+paint_matte	vhc	BEPAC	Gypsum plaster board (ASHRAE, A)	800	1088		0.8704	0.8704	True	
+paint_matte	vhc	BEPAC	Gypsum plaster board, rho 800-1400 (Netherlands, S)	1100	840		0.9240	0.9240	True	
+paint_matte	sr	OKE87	paints: whitewash 0.50-0.90; black 0.02-0.15				0.0200	0.9000	True	
+paint_matte	sr	RA79	painted walls (wood paneling avocado green 0.15 ... painted slump block pearl white 0.74)				0.1500	0.7400	True	
+paint_matte	sr	BB97	white roof coatings (Table 1)				0.7400	0.8500	True	
+paint_matte	sr	CAT	white acrylic / alkyd paint (LBNL pigment db, CRRC)				0.7000	0.8500	True	
+paint_semigloss	vhc	BR443	standard wallboard, density up to 700 kg/m3 x BR443 default cp	700	840		0.5880	0.5880	True	
+paint_semigloss	vhc	BR443	higher density board, up to 900 kg/m3 x BR443 default cp	900	840		0.7560	0.7560	True	
+paint_semigloss	vhc	ISO12524	Gypsum plasterboard	900	1000		0.9000	0.9000	True	
+paint_semigloss	vhc	ASHRAE21-T1	Gypsum or plaster board	640	1150		0.7360	0.7360	True	
+paint_semigloss	vhc	EPLUS-HOF05	G01a 19mm gypsum board	800	1090		0.8720	0.8720	True	
+paint_semigloss	vhc	IESVE	Gypsum Plasterboard	950	840		0.7980	0.7980	True	
+paint_semigloss	vhc	BEPAC	Gypsum or plaster board (DOE-2, D)	800	837		0.6696	0.6696	True	
+paint_semigloss	vhc	BEPAC	Gypsum plaster board (ASHRAE, A)	800	1088		0.8704	0.8704	True	
+paint_semigloss	vhc	BEPAC	Gypsum plaster board, rho 800-1400 (Netherlands, S)	1100	840		0.9240	0.9240	True	
+paint_semigloss	sr	OKE87	paints: whitewash 0.50-0.90; black 0.02-0.15				0.0200	0.9000	True	
+paint_semigloss	sr	RA79	painted walls (wood paneling avocado green 0.15 ... painted slump block pearl white 0.74)				0.1500	0.7400	True	
+paint_semigloss	sr	BB97	white roof coatings (Table 1)				0.7400	0.8500	True	
+paint_semigloss	sr	CAT	white acrylic / alkyd paint (LBNL pigment db, CRRC)				0.7000	0.8500	True	
+painted_concrete_exterior	vhc	ISO12524	medium density concrete 1-3	1800-2200	1000		1.8000	2.2000	True	
+painted_concrete_exterior	vhc	ISO12524	high density concrete / reinforced concrete (1-2 %)	2300-2400	1000		2.3000	2.4000	True	
+painted_concrete_exterior	vhc	ASHRAE21-T1	Sand and gravel or stone aggregate concretes	2080-2400	800-1000		1.6640	2.4000	True	
+painted_concrete_exterior	vhc	EPLUS-HOF05	Concrete: sand and gravel or stone aggregate	2080-2400	900		1.8720	2.1600	True	
+painted_concrete_exterior	vhc	ANNEX14	heavy concrete / heavy reinforced concrete	2200-2400	840		1.8480	2.0160	True	
+painted_concrete_exterior	vhc	IESVE	Cast Concrete (Dense)	2100	840		1.7640	1.7640	True	
+painted_concrete_exterior	vhc	IESVE	Cast Concrete	2000	1000		2.0000	2.0000	True	
+painted_concrete_exterior	vhc	EC2	Standard Eurocode 2 concrete	2200	900		1.9800	1.9800	True	
+painted_concrete_exterior	vhc	OKE87	concrete (2400 kg/m3), heat capacity				2.1100	2.1100	True	
+painted_concrete_exterior	sr	OKE87	paints: whitewash 0.50-0.90; black 0.02-0.15				0.0200	0.9000	True	
+painted_concrete_exterior	sr	RA79	painted walls (wood paneling avocado green 0.15 ... painted slump block pearl white 0.74)				0.1500	0.7400	True	
+painted_concrete_exterior	sr	BB97	white roof coatings (Table 1)				0.7400	0.8500	True	
+painted_concrete_exterior	sr	CAT	CRRC white elastomeric/acrylic coatings 0.80-0.87				0.7000	0.8700	True	
+painted_metal_exterior	vhc	ISO12524	steel	7800	450		3.5100	3.5100	True	
+painted_metal_exterior	vhc	ASHRAE21-33	Steel (mild)	7830	500		3.9150	3.9150	True	
+painted_metal_exterior	vhc	EPLUS-HOF05	F08 Metal surface	7824	500		3.9120	3.9120	True	
+painted_metal_exterior	vhc	ANNEX14	Steel 1-2	7800	480-530		3.7440	4.1340	True	
+painted_metal_exterior	vhc	IESVE	Steel	7800	480		3.7440	3.7440	True	
+painted_metal_exterior	vhc	BEPAC	Steel (ESP E; Netherlands S)	7800	502-505		3.9156	3.9390	True	
+painted_metal_exterior	vhc	BEPAC	Aluminium or steel siding (DOE-2, D)	7680	418		3.2102	3.2102	True	
+painted_metal_exterior	vhc	AAU	steel (25 C)	7104	500		3.5520	3.5520	True	
+painted_metal_exterior	vhc	ISO12524	Aluminum	2800	880		2.4640	2.4640	True	
+painted_metal_exterior	vhc	ASHRAE21-33	Aluminum (alloy 1100)	2740	896		2.4550	2.4550	True	
+painted_metal_exterior	vhc	ANNEX14	Aluminum	2700	880		2.3760	2.3760	True	
+painted_metal_exterior	vhc	IESVE	Aluminium	2800	896		2.5088	2.5088	True	
+painted_metal_exterior	vhc	BEPAC	Aluminium (ESP, NBN, SPPS)	2700	880		2.3760	2.3760	True	
+painted_metal_exterior	vhc	INC	Aluminium 6061	2700	896		2.4192	2.4192	True	
+painted_metal_exterior	vhc	AAU	Aluminum (25 C)	2761	770		2.1260	2.1260	True	
+painted_metal_exterior	vhc	BEPAC	Duraluminium (SPPS)	2800	580		1.6240	1.6240	False	cp 580 is inconsistent with every other Al-alloy value (770-905)
+painted_metal_exterior	sr	EPA08	ENERGY STAR steep-slope metal roofing, initial				0.2000	0.9000	True	
+painted_metal_exterior	sr	ETB	Steel, vitreous enameled green 0.76 / blue 0.80 / dark red 0.81			0.76-0.81	0.1900	0.2400	True	
+painted_metal_exterior	sr	CAT	CRRC factory-painted metal panels 0.30 (dark bronze) - 0.70 (white)				0.3000	0.7000	True	
+palm_thatch	vhc	CAT	Noor et al. 2013 Nypa frond rho 80-120 x cp ~1300	80-120	1300		0.1040	0.1560	True	
+palm_thatch	vhc	ASHRAE21-T1	Straw thatch 240 / Reed thatch 270 (CIBSE 2006; no cp) x straw-board cp 1300-2100 (BEPAC India / Netherlands)	240-270	1300-2100		0.3120	0.5670	True	
+palm_thatch	sr	CAT	dry vegetative surfaces 0.15-0.22; new thatch up to ~0.35				0.1500	0.3500	True	
+plaster_cement	vhc	ASHRAE21-T1	Cement plaster, sand aggregate	1860	840		1.5624	1.5624	True	
+plaster_cement	vhc	EPLUS-HOF05	F07 25mm stucco	1856	840		1.5590	1.5590	True	
+plaster_cement	vhc	EPLUS-HOF05	Concrete: Cement/lime - mortar - and stucco	1280-1920	900		1.1520	1.7280	True	
+plaster_cement	vhc	IESVE	Cement Plaster	1860	800		1.4880	1.4880	True	
+plaster_cement	vhc	IESVE	Cement Mortar - CM01 (DOE-2)	1858	837		1.5551	1.5551	True	
+plaster_cement	vhc	IESVE	Granolithic Render/Screed	2085	837		1.7451	1.7451	True	
+plaster_cement	vhc	BEPAC	Cement plaster (Netherlands, S)	1762-1900	840		1.4801	1.5960	True	
+plaster_cement	vhc	BEPAC	Rendering 1-8 % m.c. (ESP, E)	1329-1431	1000		1.3290	1.4310	True	
+plaster_cement	vhc	IESVE	External Rendering (CIBSE)	1300	1000		1.3000	1.3000	True	
+plaster_cement	vhc	IESVE	Stucco - HF-A1	2659	837		2.2256	2.2256	False	density inconsistent with the DOE-2 stucco record (116 lb/ft3 = 1858 kg/m3); transcription error
+plaster_cement	sr	BEPAC	Cement mortar, screed 0.73; Plaster 0.30-0.50			0.3-0.73	0.2700	0.7000	True	
+plaster_cement	sr	CAT	Doulos et al. 2004: gray cement render ~0.35; white cement render ~0.60				0.3000	0.6000	True	
+plaster_lime	vhc	EPLUS-HOF05	Concrete: Cement/lime - mortar - and stucco	1280-1920	900		1.1520	1.7280	True	
+plaster_lime	vhc	BEPAC	Cement and lime plastering (Netherlands, S)	1600	840		1.3440	1.3440	True	
+plaster_lime	vhc	BEPAC	Limestone mortar (NBN, T)	1600	840		1.3440	1.3440	True	
+plaster_lime	vhc	BEPAC	Limestone mortar, moist (NBN, T)	1600	840		1.3440	1.3440	False	moist condition (same product)
+plaster_lime	vhc	CAT	ASHRAE 'Sand/cement/lime plaster, conditioned' 1440 (CIBSE 2006) x cp 840	1440	840		1.2096	1.2096	True	
+plaster_lime	sr	BEPAC	Plaster			0.3-0.5	0.5000	0.7000	True	
+plaster_lime	sr	OKE87	whitewash				0.5000	0.9000	True	
+plaster_lime	sr	CAT	Santamouris white lime render 0.70-0.85 (new 0.82, aged 0.65)				0.6500	0.8500	True	
+polished_granite_chinese	vhc	EPLUS-HOF05	Calcitic - dolomitic - limestone - marble - and granite 2560 / 2880	2560-2880	790		2.0224	2.2752	True	
+polished_granite_chinese	vhc	ISO12524	granite	2600	1000		2.6000	2.6000	True	
+polished_granite_chinese	vhc	ANNEX14	granite 1-3	2700-3000	840		2.2680	2.5200	True	
+polished_granite_chinese	vhc	IESVE	Granite (Red)	2650	900		2.3850	2.3850	True	
+polished_granite_chinese	vhc	BEPAC	Granite (NBN 2875; SPPS 2750; Netherlands 3000)	2750-3000	840		2.3100	2.5200	True	
+polished_granite_chinese	sr	BEPAC	Stone, Granite (red)			0.55	0.4500	0.4500	True	
+polished_granite_chinese	sr	CAT	Doulos et al. 2004: G654 dark 0.08-0.15; G603 light 0.28-0.45				0.0800	0.4500	True	
+polished_sealed_concrete_floor	vhc	ISO12524	medium density concrete 1-3	1800-2200	1000		1.8000	2.2000	True	
+polished_sealed_concrete_floor	vhc	ISO12524	high density concrete / reinforced concrete (1-2 %)	2300-2400	1000		2.3000	2.4000	True	
+polished_sealed_concrete_floor	vhc	ASHRAE21-T1	Sand and gravel or stone aggregate concretes	2080-2400	800-1000		1.6640	2.4000	True	
+polished_sealed_concrete_floor	vhc	EPLUS-HOF05	Concrete: sand and gravel or stone aggregate	2080-2400	900		1.8720	2.1600	True	
+polished_sealed_concrete_floor	vhc	ANNEX14	heavy concrete / heavy reinforced concrete	2200-2400	840		1.8480	2.0160	True	
+polished_sealed_concrete_floor	vhc	IESVE	Cast Concrete (Dense)	2100	840		1.7640	1.7640	True	
+polished_sealed_concrete_floor	vhc	IESVE	Cast Concrete	2000	1000		2.0000	2.0000	True	
+polished_sealed_concrete_floor	vhc	EC2	Standard Eurocode 2 concrete	2200	900		1.9800	1.9800	True	
+polished_sealed_concrete_floor	vhc	OKE87	concrete (2400 kg/m3), heat capacity				2.1100	2.1100	True	
+polished_sealed_concrete_floor	sr	RA79	Concrete slab, grey, smooth				0.3600	0.3600	True	
+polished_sealed_concrete_floor	sr	OKE87	concrete				0.1000	0.3500	True	
+polished_sealed_concrete_floor	sr	CAT	Levinson et al. 2011 Cool Floors: polished light-gray 0.45-0.55; white-cement 0.65-0.72				0.4500	0.7200	True	
+rammed_earth	vhc	CAT	Stefan et al. 2023 rho 1490-2150 x cp 701-999	1490-2150	701-999		1.0445	2.1479	True	
+rammed_earth	vhc	BEPAC	Earth, common (ESP, E)	1460	879		1.2833	1.2833	True	
+rammed_earth	sr	CAT	Levinson & Akbari 2002 red-brown mineral soils 0.20-0.35				0.2000	0.3500	True	
+rammed_earth	sr	RA79	Desert soil, natural				0.2900	0.2900	True	
+rubber_flooring	vhc	ISO12524	Rubber / hard rubber	1200	1400		1.6800	1.6800	True	
+rubber_flooring	vhc	ISO12524	EPDM	1150	1000		1.1500	1.1500	True	
+rubber_flooring	vhc	ASHRAE21-33	Rubber, vulcanized, soft	1100	2000		2.2000	2.2000	True	
+rubber_flooring	vhc	BEPAC	Rubber (NBN, T)	1500	1470		2.2050	2.2050	True	
+rubber_flooring	vhc	BEPAC	Rubber, rho 1200-1500 (Netherlands, S)	1350	1470		1.9845	1.9845	True	
+rubber_flooring	vhc	BEPAC	Rubber tiles (ESP, E)	1600	2000		3.2000	3.2000	True	
+rubber_flooring	vhc	CAT	ASHRAE 'Rubber tile, 1.0 in.' 1906 x cp ~1382	1906	1382		2.6341	2.6341	True	
+rubber_flooring	sr	ETB	Soft rubber, gray			0.65	0.3500	0.3500	True	
+rubber_flooring	sr	CAT	CRRC dark EPDM 0.06-0.10				0.0600	0.1000	True	
+shoji_screen_washi	vhc	ASHRAE21-T1	Laminated paperboard	480	1380		0.6624	0.6624	True	
+shoji_screen_washi	vhc	ASHRAE21-T1	Homogeneous board from repulped paper	480	1170		0.5616	0.5616	True	
+shoji_screen_washi	vhc	ASHRAE21-33	Paper	930	1300		1.2090	1.2090	True	
+shoji_screen_washi	vhc	ASHRAE21-T1	Western red cedar / Spruce (lattice frame)	350-400	1600-1700		0.5600	0.6800	True	
+shoji_screen_washi	vhc	CAT	area-weighted panel: 15 % softwood frame + 85 % paper				0.4500	0.4500	False	area-weighted assembly value, not a material value
+shoji_screen_washi	sr	CAT	Kamata & Kuwasawa 2014 washi hemispherical reflectance 0.55-0.65				0.5500	0.6500	True	
+shoji_screen_washi	sr	BEPAC	Paper (white, bond)			0.25-0.28	0.7200	0.7500	True	
+softwood_pine	vhc	ASHRAE21-T1	Southern pine 570-660; Southern yellow pine 500; Eastern white pine 400	400-660	1600-1700		0.6400	1.1220	True	
+softwood_pine	vhc	EPLUS-HOF05	Southern Pine - 25mm	615	1630		1.0025	1.0025	True	
+softwood_pine	vhc	EPLUS-HOF05	Softwood - 25mm	496	1630		0.8085	0.8085	True	
+softwood_pine	vhc	ISO12524	Timber 1 (softwood)	500	1600		0.8000	0.8000	True	
+softwood_pine	vhc	BR443	timber/softwood typical density 500 x BR443 timber cp	500	1600		0.8000	0.8000	True	
+softwood_pine	vhc	BEPAC	Fir, pine etc. (ASHRAE, A) / Softwood (DOE-2, D)	512	1382		0.7076	0.7076	True	
+softwood_pine	vhc	BEPAC	Resinous wood, dry (NBN, T)	525	1880		0.9870	0.9870	True	
+softwood_pine	vhc	BEPAC	Softwood (Netherlands, S)	550	1880		1.0340	1.0340	True	
+softwood_pine	vhc	BEPAC	Softwood (ESP, E)	630	2760		1.7388	1.7388	False	cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC
+softwood_pine	vhc	BEPAC	Pine, fir / Pitchpine (SPPS)	424-649	2120-3920		0.8989	2.5441	False	cp above 1.9 kJ/(kg K) implies wood above 20 % MC (FPL10 Table 4-8); in-service air-dry wood is ~12 % MC
+softwood_pine	sr	CAT	Santamouris: unfinished pine ~0.40 (new 0.42, aged 0.30)				0.3000	0.4200	True	
+softwood_pine	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+softwood_pine	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+softwood_spruce	vhc	ASHRAE21-T1	Spruce 400; Hem/fir, spruce/pine/fir 390-500	390-500	1600-1700		0.6240	0.8500	True	
+softwood_spruce	vhc	EPLUS-HOF05	Hem-Fir - Spruce-Pine-Fir - 25mm	447	1630		0.7286	0.7286	True	
+softwood_spruce	vhc	FPL99	Spruce black / red / sitka / engelmann / white, 12 % humidity	370-430	1600		0.5920	0.6880	True	
+softwood_spruce	sr	CAT	light softwood ~0.45 (new 0.48, aged 0.32)				0.3200	0.4800	True	
+softwood_spruce	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+softwood_spruce	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+soil_earth	vhc	ASHRAE21-33	Sand	1520	800		1.2160	1.2160	True	
+soil_earth	vhc	BEPAC	Earth, common (ESP, E)	1460	879		1.2833	1.2833	True	
+soil_earth	vhc	BEPAC	Alluvial clay, 40 % sands (India, I)	1958	840		1.6447	1.6447	True	
+soil_earth	vhc	BEPAC	Black cotton clay (India, I)	1683-1899	880		1.4810	1.6711	True	
+soil_earth	vhc	IESVE	Soil	1842	837		1.5418	1.5418	True	
+soil_earth	vhc	IESVE	Cultivated sandy soil 12.5-25 % moisture	1800-2000	1190-1480		2.1420	2.9600	True	
+soil_earth	vhc	IESVE	Cultivated clay soil 12.5-25 % moisture	1800-2000	1250-1550		2.2500	3.1000	True	
+soil_earth	vhc	IESVE	London Clay	1900	1000		1.9000	1.9000	True	
+soil_earth	vhc	IESVE	Cultivated peat soil 133-366 % moisture	700-1100	3300-3650		2.3100	4.0150	False	organic peat, not the mineral soil the entry describes
+soil_earth	vhc	CAT	ASHRAE HOF 2021 ch.26 'Soils' (Salomone & Marlowe 1989): dry loam	1500	900		1.3500	1.3500	True	
+soil_earth	vhc	CAT	ASHRAE HOF 2021 ch.26 'Soils': moist soil at 25 % gravimetric water ~2.4				2.4000	2.4000	True	
+soil_earth	sr	OKE87	soils (dark wet to light dry)				0.0500	0.4000	True	
+soil_earth	sr	RA79	Desert soil, natural				0.2900	0.2900	True	
+stabilised_earth_tile	vhc	CAT	Morel et al. 2007 rho 1800-2000 x cp ~860	1800-2000	860		1.5480	1.7200	True	
+stabilised_earth_tile	sr	CAT	light earth-tone masonry 0.32-0.45				0.3200	0.4500	True	
+stabilised_earth_tile	sr	RA79	tan / buff slump block 0.39-0.43				0.3900	0.4300	True	
+stainless_steel	vhc	ISO12524	stainless steel	7900	460		3.6340	3.6340	True	
+stainless_steel	vhc	BEPAC	Stainless steel, 5-20 % Ni (SPPS)	7850-8000	480		3.7680	3.8400	True	
+stainless_steel	vhc	INC	Stainless steel AISI 304	7900	477		3.7683	3.7683	True	
+stainless_steel	vhc	INC	Stainless steel AISI 316	8238	468		3.8554	3.8554	True	
+stainless_steel	vhc	CAT	304 stainless rho 7900 x cp ~500 (attributed to ASHRAE ch.33 Table 3, which has no stainless row)	7900	500		3.9500	3.9500	True	
+stainless_steel	sr	BEPAC	Steel (unoxidised/polished/stainless)			0.2	0.8000	0.8000	True	
+stainless_steel	sr	CAT	brushed stainless 0.50-0.60 (attributed to ASHRAE ch.26 Table 2, an air-space table)				0.5000	0.6000	True	
+steel_structural	vhc	ISO12524	steel	7800	450		3.5100	3.5100	True	
+steel_structural	vhc	ASHRAE21-33	Steel (mild)	7830	500		3.9150	3.9150	True	
+steel_structural	vhc	EPLUS-HOF05	F08 Metal surface	7824	500		3.9120	3.9120	True	
+steel_structural	vhc	ANNEX14	Steel 1-2	7800	480-530		3.7440	4.1340	True	
+steel_structural	vhc	IESVE	Steel	7800	480		3.7440	3.7440	True	
+steel_structural	vhc	BEPAC	Steel (ESP E; Netherlands S)	7800	502-505		3.9156	3.9390	True	
+steel_structural	vhc	BEPAC	Aluminium or steel siding (DOE-2, D)	7680	418		3.2102	3.2102	True	
+steel_structural	vhc	AAU	steel (25 C)	7104	500		3.5520	3.5520	True	
+steel_structural	sr	BEPAC	Iron (polished/bright) 0.40-0.65; heavily rusted 0.737			0.4-0.737	0.2630	0.6000	True	
+steel_structural	sr	ETB	Steel, vitreous enameled green / blue / dark red			0.76-0.81	0.1900	0.2400	True	
+steel_structural	sr	CAT	painted steel ~0.35; unpainted weathered mill scale 0.15-0.25				0.1500	0.3500	True	
+stone_basalt_volcanic_mena	vhc	ISO12524	basalt	2850	1000		2.8500	2.8500	True	
+stone_basalt_volcanic_mena	vhc	BEPAC	Basalt (NBN 2875; SPPS 2900; Netherlands 3000)	2875-3000	840		2.4150	2.5200	True	
+stone_basalt_volcanic_mena	vhc	CAT	ASHRAE 'Basalt, glass, mica' rho 2940 x cp 840	2940	840		2.4696	2.4696	True	
+stone_basalt_volcanic_mena	vhc	ISO12524	porous lava	1600	1000		1.6000	1.6000	False	vesicular lava, not the dense basalt ashlar described
+stone_basalt_volcanic_mena	sr	BEPAC	Stone, Slate (dark stone analog)			0.79-0.93	0.0700	0.2100	True	
+stone_basalt_volcanic_mena	sr	CAT	very dark stone 0.05-0.12				0.0500	0.1200	True	
+stone_coral_cut	vhc	CAT	Farid et al. 2020 rho 1200-1600 x ASHRAE limestone cp 840	1200-1600	840		1.0080	1.3440	True	
+stone_coral_cut	vhc	ISO12524	light sedimentary rock	1500	1000		1.5000	1.5000	True	
+stone_coral_cut	vhc	ISO12524	extra soft limestone	1600	1000		1.6000	1.6000	True	
+stone_coral_cut	vhc	ASHRAE21-33	Limestone (1650 kg/m3)	1650	909		1.4998	1.4998	True	
+stone_coral_cut	sr	BEPAC	Stone, Limestone			0.33-0.53	0.4700	0.6700	True	
+stone_coral_cut	sr	ETB	Limestone, light			0.35	0.6500	0.6500	True	
+stone_coral_cut	sr	CAT	cream/pale limestone 0.45-0.55				0.4500	0.5500	True	
+stone_flagstone	vhc	ISO12524	silica sandstone	2600	1000		2.6000	2.6000	True	
+stone_flagstone	vhc	EPLUS-HOF05	Quartzitic and sandstone 1920-2880	1920-2880	790		1.5168	2.2752	True	
+stone_flagstone	vhc	IESVE	Sandstone	2200	712		1.5664	1.5664	True	
+stone_flagstone	vhc	BEPAC	Sandstone, rho 2000-2300 (SBR, SPPS, Netherlands)	2150	840		1.8060	1.8060	True	
+stone_flagstone	vhc	ANNEX14	hard stone 2-3	2200-2350	840		1.8480	1.9740	True	
+stone_flagstone	vhc	CAT	EnergyPlus 'Quartzitic and sandstone 2240' (catalogue reads cp 840; the dataset has 790)	2240	840		1.8816	1.8816	True	
+stone_flagstone	sr	OKE87	stone				0.2000	0.3500	True	
+stone_flagstone	sr	BEPAC	Stone, Sandstone			0.54-0.76	0.2400	0.4600	True	
+stone_flagstone	sr	ETB	Sandstone, light grey 0.62; red 0.73			0.62-0.73	0.2700	0.3800	True	
+stone_flagstone	sr	CAT	LBNL sandstone/flagstone 0.25-0.35				0.2500	0.3500	True	
+stone_granite	vhc	EPLUS-HOF05	Calcitic - dolomitic - limestone - marble - and granite 2560 / 2880	2560-2880	790		2.0224	2.2752	True	
+stone_granite	vhc	ISO12524	granite	2600	1000		2.6000	2.6000	True	
+stone_granite	vhc	ANNEX14	granite 1-3	2700-3000	840		2.2680	2.5200	True	
+stone_granite	vhc	IESVE	Granite (Red)	2650	900		2.3850	2.3850	True	
+stone_granite	vhc	BEPAC	Granite (NBN 2875; SPPS 2750; Netherlands 3000)	2750-3000	840		2.3100	2.5200	True	
+stone_granite	sr	BEPAC	Stone, Granite (red)			0.55	0.4500	0.4500	True	
+stone_granite	sr	ETB	Granite, reddish			0.55	0.4500	0.4500	True	
+stone_granite	sr	CAT	polished gray granite ~0.20; flamed/honed 0.25-0.30				0.2000	0.3000	True	
+stone_limestone	vhc	ISO12524	extra soft ... extra hard limestone	1600-2600	1000		1.6000	2.6000	True	
+stone_limestone	vhc	ASHRAE21-T1	Limestone (Kumaran 2002)	2400-2600	840		2.0160	2.1840	True	
+stone_limestone	vhc	ASHRAE21-33	Limestone	1650	909		1.4998	1.4998	True	
+stone_limestone	vhc	EPLUS-HOF05	Calcitic - dolomitic - limestone - marble - and granite 1600-2880	1600-2880	790		1.2640	2.2752	True	
+stone_limestone	vhc	BEPAC	Limestone (ESP, E)	2180	720		1.5696	1.5696	True	
+stone_limestone	vhc	BEPAC	Limestone (Netherlands, S)	2750	840		2.3100	2.3100	True	
+stone_limestone	sr	BEPAC	Stone, Limestone			0.33-0.53	0.4700	0.6700	True	
+stone_limestone	sr	ETB	Limestone, light 0.35; dark 0.50			0.35-0.5	0.5000	0.6500	True	
+stone_limestone	sr	CAT	Indiana limestone ~0.43 (new 0.45, aged 0.35)				0.3500	0.4500	True	
+stone_marble	vhc	EPLUS-HOF05	Calcitic - dolomitic - limestone - marble - and granite 2560 / 2880	2560-2880	790		2.0224	2.2752	True	
+stone_marble	vhc	ASHRAE21-33	Marble	2600	880		2.2880	2.2880	True	
+stone_marble	vhc	ISO12524	marble	2800	1000		2.8000	2.8000	True	
+stone_marble	vhc	ANNEX14	marble	2750	840		2.3100	2.3100	True	
+stone_marble	vhc	IESVE	Marble (White)	2600	802		2.0852	2.0852	True	
+stone_marble	vhc	BEPAC	Marble (Netherlands, S)	2750	840		2.3100	2.3100	True	
+stone_marble	sr	BEPAC	Stone, Marble			0.44-0.592	0.4080	0.5600	True	
+stone_marble	sr	ETB	Marble, white 0.44; dark 0.66			0.44-0.66	0.3400	0.5600	True	
+stone_marble	sr	CAT	Doulos et al. 2004 polished white marble ~0.55 (aged 0.45)				0.4500	0.5500	True	
+stone_slate	vhc	ISO12524	slate	2400	1000		2.4000	2.4000	True	
+stone_slate	vhc	IESVE	Slate Tiles	2700	753		2.0331	2.0331	True	
+stone_slate	vhc	IESVE	Slate - SL01 (DOE-2)	1602	1464		2.3453	2.3453	True	
+stone_slate	vhc	BEPAC	Slate (India, I, at 50 C)	2750	840		2.3100	2.3100	True	
+stone_slate	vhc	EPLUS-HOF05	F14 Slate or tile	1920	1260		2.4192	2.4192	True	
+stone_slate	vhc	OKE87	slate (2690 kg/m3), heat capacity				2.0600	2.0600	True	
+stone_slate	vhc	CAT	solid slate rho 2770 x cp 760 (attributed to ASHRAE ch.33 Table 3, which has no slate row)	2770	760		2.1052	2.1052	True	
+stone_slate	sr	OKE87	slate				0.1000	0.1000	True	
+stone_slate	sr	BEPAC	Stone, Slate			0.79-0.93	0.0700	0.2100	True	
+stone_slate	sr	ETB	Slate, blue grey			0.87	0.1300	0.1300	True	
+stone_slate	sr	CAT	dark slate 0.08-0.15				0.0800	0.1500	True	
+straw_bale	vhc	CAT	Tlaiji et al. 2022 rho 80-120 x cp 1500-1800	80-120	1500-1800		0.1200	0.2160	True	
+straw_bale	sr	CAT	fresh lime plaster on straw bale 0.50-0.65				0.5000	0.6500	True	
+straw_bale	sr	CAT	dry vegetative matter 0.15-0.35 (catalogue thatch)				0.1500	0.3500	True	
+tadelakt	vhc	EPLUS-HOF05	Concrete: Cement/lime - mortar - and stucco	1280-1920	900		1.1520	1.7280	True	
+tadelakt	vhc	BEPAC	Cement and lime plastering (Netherlands, S)	1600	840		1.3440	1.3440	True	
+tadelakt	vhc	BEPAC	Limestone mortar (NBN, T)	1600	840		1.3440	1.3440	True	
+tadelakt	vhc	BEPAC	Limestone mortar, moist (NBN, T)	1600	840		1.3440	1.3440	False	moist condition (same product)
+tadelakt	vhc	CAT	Lanas & Alvarez 2003 rho ~1820 x Assael et al. 2010 cp ~900	1820	900		1.6380	1.6380	True	
+tadelakt	sr	CAT	burnished lime: light ~0.62, ochre ~0.35, deep red ~0.22				0.2200	0.6200	True	
+tatami_mat	vhc	CAT	Tanaka et al. 2006 composite rho*cp 0.30-0.38; straw-core doko rho 130-170 x cp 2250	130-170	2250		0.2925	0.3825	True	
+tatami_mat	sr	CAT	pale cellulosic surface 0.45; weathered ~0.30				0.3000	0.4500	True	
+terrazzo_floor	vhc	EPLUS-HOF05	F18 Terrazzo	2560	790		2.0224	2.0224	True	
+terrazzo_floor	vhc	IESVE	Terrazzo - TZ01 (DOE-2)	2243	837		1.8774	1.8774	True	
+terrazzo_floor	vhc	CAT	typical installed rho ~2200 x cp ~800 (ASHRAE 2021 prints terrazzo cp 0.80)	2200	800		1.7600	1.7600	True	
+terrazzo_floor	vhc	CAT	70 % aggregate + 30 % cement: rho ~2350 x cp ~810	2350	810		1.9035	1.9035	True	
+terrazzo_floor	sr	BEPAC	Stone, Marble (chips)			0.44-0.592	0.4080	0.5600	True	
+terrazzo_floor	sr	ETB	Marble, white 0.44; dark 0.66			0.44-0.66	0.3400	0.5600	True	
+terrazzo_floor	sr	CAT	LBNL Cool Floors polished terrazzo 0.50-0.65				0.5000	0.6500	True	
+thatch	vhc	CAT	Dimitrijeva-Kajaca & Iljins 2011 rho 150-250 x cp ~1400	150-250	1400		0.2100	0.3500	True	
+thatch	vhc	ASHRAE21-T1	Straw thatch 240 / Reed thatch 270 (CIBSE 2006; no cp) x straw-board cp 1300-2100 (BEPAC India / Netherlands)	240-270	1300-2100		0.3120	0.5670	True	
+thatch	vhc	BEPAC	Straw thatch (ESP, E)	240	180		0.0432	0.0432	False	cp 180 J/(kg K) is an evident misprint
+thatch	sr	CAT	dry vegetative matter: new golden ~0.35, weathered 0.15-0.20				0.1500	0.3500	True	
+thermally_modified_wood	vhc	CAT	Borrega & Karenlampi 2008 post-treatment rho 380-450 x FPL10 Table 4-8 cp 1.4 (5 % MC) - 1.6 (12 % MC)	380-450	1400-1600		0.5320	0.7200	True	
+thermally_modified_wood	vhc	CAT	catalogue representative rho 400 x cp 1550	400	1550		0.6200	0.6200	True	
+thermally_modified_wood	sr	CAT	dark-medium brown wood 0.15-0.28				0.1500	0.2800	True	
+timber_decking	vhc	ASHRAE21-T1	Western red cedar 350; California redwood 390-450	350-450	1600-1700		0.5600	0.7650	True	
+timber_decking	vhc	ASHRAE21-T1	Southern pine (pressure-treated decking species)	570-660	1600-1700		0.9120	1.1220	True	
+timber_decking	vhc	CAT	Southern yellow pine 497 x cp 1633	497	1633		0.8116	0.8116	True	
+timber_decking	sr	CAT	new treated pine ~0.40; weathered decking ~0.25				0.2500	0.4000	True	
+timber_decking	sr	RA79	Shake cedar wood shingles, new, oiled / unoiled				0.2800	0.3200	True	
+timber_decking	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+tropical_hardwood_ipe	vhc	FPL10	Ipe average density 1,025 kg/m3 at 12 % MC (ch. 2) x Table 4-8 cp	1025	1600-1700		1.6400	1.7425	True	
+tropical_hardwood_ipe	vhc	FPL10	Ipe basic SG 0.92 (Table 5-3b) -> SG 1.078 at 12 % MC (Eq. 4-11) -> 1,207 kg/m3 x Table 4-8 cp	1207	1600-1700		1.9312	2.0519	True	
+tropical_hardwood_ipe	vhc	CAT	rho 1070 x cp 1700 (attributed to FPL 'Table 4-3a', which does not tabulate density)	1070	1700		1.8190	1.8190	True	
+tropical_hardwood_ipe	sr	CAT	dark wood 0.15-0.22 (Doulos et al. 2004)				0.1500	0.2200	True	
+tropical_hardwood_merbau	vhc	FPL10	Merbau ~800 kg/m3 at 12 % MC (ch. 2; basic SG 0.64 gives 798 by Eq. 4-11) x Table 4-8 cp	800	1600-1700		1.2800	1.3600	True	
+tropical_hardwood_merbau	vhc	CAT	Intsia bijuga rho 800-900 x cp 1700	800-900	1700		1.3600	1.5300	True	
+tropical_hardwood_merbau	sr	CAT	dark-medium wood 0.18-0.26				0.1800	0.2600	True	
+tropical_hardwood_teak	vhc	FPL10	Teak basic SG 0.55 (Table 5-3b) -> ~675 kg/m3 at 12 % MC (Eq. 4-11) x Table 4-8 cp	675	1600-1700		1.0800	1.1475	True	
+tropical_hardwood_teak	vhc	CAT	Tectona grandis rho 630-720 x cp 1630	630-720	1630		1.0269	1.1736	True	
+tropical_hardwood_teak	sr	CAT	medium-tone wood 0.30-0.40				0.3000	0.4000	True	
+tropical_hardwood_teak	sr	WG66	Wood (freshly planed)				0.4000	0.4000	True	
+uk_dense_engineering_brick	vhc	ASHRAE21-T1	Brick, fired clay 2240-2400	2240-2400	800		1.7920	1.9200	True	
+uk_dense_engineering_brick	vhc	EPLUS-HOF05	Brick - fired clay 2240-2400 kg/m3	2240-2400	790		1.7696	1.8960	True	
+uk_dense_engineering_brick	vhc	ANNEX14	heavy brick	2100	840		1.7640	1.7640	True	
+uk_dense_engineering_brick	vhc	CAT	CIBSE Guide A dense clay brick rho 2100 x cp 800	2100	800		1.6800	1.6800	True	
+uk_dense_engineering_brick	vhc	CAT	Hammond & Jones ICE rho 2050-2400 x cp 800	2050-2400	800		1.6400	1.9200	True	
+uk_dense_engineering_brick	sr	ETB	Brick, blue			0.89	0.1100	0.1100	True	
+uk_dense_engineering_brick	sr	BEPAC	Brick (dark)			0.63-0.89	0.1100	0.3700	True	
+uk_dense_engineering_brick	sr	CAT	Staffordshire blue ~0.08; Accrington red ~0.22				0.0800	0.2200	True	
+vinyl_lvt_linoleum	vhc	ISO12524	Plastic (floor covering)	1700	1400		2.3800	2.3800	True	
+vinyl_lvt_linoleum	vhc	ISO12524	PVC 1	1390	900		1.2510	1.2510	True	
+vinyl_lvt_linoleum	vhc	BEPAC	PVC tiles (NBN, T)	1200	1470		1.7640	1.7640	True	
+vinyl_lvt_linoleum	vhc	BEPAC	Linoleum (NBN, T; Netherlands, S)	1200	1470		1.7640	1.7640	True	
+vinyl_lvt_linoleum	vhc	BEPAC	Linoleum tile (DOE-2, D)	1730	1256		2.1729	2.1729	True	
+vinyl_lvt_linoleum	vhc	CAT	ASHRAE 'Linoleum/cork tile, 1/4 in.' 465 kg/m3 x cp ~1593	465	1593		0.7407	0.7407	False	a cork-based tile density; vinyl, LVT and linoleum are 1200-2000 kg/m3
+vinyl_lvt_linoleum	sr	ETB	Linoleum, red-brown			0.84	0.1600	0.1600	True	
+vinyl_lvt_linoleum	sr	CAT	IES resilient flooring luminous reflectance ~0.25 (proxy)				0.2000	0.2800	True	
+vinyl_lvt_linoleum	sr	CAT	Forbo linoleum LRV ~0.35 (proxy)				0.3500	0.3500	True	
+vinyl_siding	vhc	ISO12524	PVC 1-2	1390-1500	900-960		1.2510	1.4400	True	
+vinyl_siding	vhc	BEPAC	PVC (ESP, E)	1379	1004		1.3845	1.3845	True	
+vinyl_siding	vhc	ANNEX14	PVC slab	1200	1470		1.7640	1.7640	True	
+vinyl_siding	vhc	CAT	PVC rho 1380 x cp 900 (attributed to ASHRAE 2021 ch.26 Table 1, which has no PVC row)	1380	900		1.2420	1.2420	True	
+vinyl_siding	sr	CAT	CRRC vinyl siding: white 0.68-0.78, tan 0.30-0.45, dark 0.08-0.18				0.0800	0.7800	True	
+volcanic_pumice_concrete	vhc	ASHRAE21-T1	Low-mass aggregate concretes (expanded shale ... pumice) 960-1600	960-1600	840		0.8064	1.3440	True	
+volcanic_pumice_concrete	vhc	EPLUS-HOF05	Concrete: expanded shale - clay - slate - slags - cinders - pumice 960-1920	960-1920	840		0.8064	1.6128	True	
+volcanic_pumice_concrete	vhc	CAT	ISO 10456 lightweight aggregate concrete rho 800-1800 x cp 1000	800-1800	1000		0.8000	1.8000	True	
+volcanic_pumice_concrete	vhc	EPLUS-HOF05	... pumice 640 kg/m3	640	840		0.5376	0.5376	False	insulating grade, not the structural pumice concrete described
+volcanic_pumice_concrete	sr	CAT	Levinson et al. 2010 light-gray concrete 0.30-0.45				0.3000	0.4500	True	
+volcanic_pumice_concrete	sr	OKE87	concrete				0.1000	0.3500	False	normal-weight concrete
+water_surface	vhc	ASHRAE21-33	Water (Table 2, liquids) at 20 C: 998.20 kg/m3 x 4180	998.2	4180		4.1725	4.1725	True	
+water_surface	vhc	CAT	ASHRAE water at 25 C 997 x 4186	997	4186		4.1734	4.1734	True	
+water_surface	sr	OKE87	water, small zenith angle				0.0300	0.1000	True	
+wood_fiber_insulation_board	vhc	AAUREV	Wood fiber AiF Insulation Board (lowest product value listed)	140	1400		0.1960	0.1960	True	
+wood_fiber_insulation_board	vhc	AAUREV	Wood fiber Steico Insulation Board 314	168	1700		0.2856	0.2856	True	
+wood_fiber_insulation_board	vhc	AAUREV	Wood fiber PAVATEX Insulation Board 271	200	2000		0.4000	0.4000	True	
+wood_fiber_insulation_board	vhc	AAUREV	Wood fiber PAVATEX Insulation Board 272	300	1880		0.5640	0.5640	True	
+wood_fiber_insulation_board	vhc	AAUREV	Wood fiber ISOVER Insulation Board 2	320	1880		0.6016	0.6016	True	
+wood_fiber_insulation_board	vhc	AAUREV	Wood fiber AGEPAN UDP N+F (highest product value listed)	289	2100		0.6069	0.6069	True	
+wood_fiber_insulation_board	vhc	ISO12524	Fiberboard 1 (250 kg/m3)	250	1700		0.4250	0.4250	True	
+wood_fiber_insulation_board	vhc	ASHRAE21-T1	Sheathing / nail-base board (vegetable fibre) 290-400	290-400	1300		0.3770	0.5200	True	
+wood_fiber_insulation_board	vhc	CAT	Latif et al. 2014 rho 200 x cp 2100	200	2100		0.4200	0.4200	True	
+wood_fiber_insulation_board	sr	CAT	natural tan/beige cellulose-fibre surface 0.30-0.45				0.3000	0.4500	True	
+woven_bamboo_panel	vhc	CAT	Nurdiah 2016 rho 400-600 x Shah et al. 2016 cp 1700-1800	400-600	1700-1800		0.6800	1.0800	True	
+woven_bamboo_panel	sr	CAT	light natural wood/bamboo 0.35-0.45				0.3500	0.4500	True	
+zellige_mosaic_tile	vhc	BEPAC	Ceramic tiles, dry (CSTC, T)	2000	850		1.7000	1.7000	True	
+zellige_mosaic_tile	vhc	BEPAC	Floor tiles, dry (SPPS, T)	1700	850		1.4450	1.4450	True	
+zellige_mosaic_tile	vhc	BEPAC	Floor bricks, ceramic tiles (Netherlands, S)	1700	840		1.4280	1.4280	True	
+zellige_mosaic_tile	vhc	BEPAC	Terracotta tiles (NBN, T)	1700	840		1.4280	1.4280	True	
+zellige_mosaic_tile	vhc	BEPAC	Clay tile paver (DOE-2, D)	1920	837		1.6070	1.6070	True	
+zellige_mosaic_tile	vhc	ISO12524	Porcelain ceramic	2300	840		1.9320	1.9320	False	porcelain row; porcelain has its own entry
+zellige_mosaic_tile	vhc	CAT	Garcia et al. 2011 ceramic body rho 1900-2100 x cp 840	1900-2100	840		1.5960	1.7640	True	
+zellige_mosaic_tile	sr	CAT	CRRC glazed clay tile 0.30-0.65 colour-dependent				0.3000	0.6500	True	
+zellige_mosaic_tile	sr	CAT	coloured glazes: cobalt ~0.25 (catalogue, glazed roof tile)				0.2500	0.2500	True	

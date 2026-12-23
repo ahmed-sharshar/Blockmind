@@ -1,0 +1,138 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "gemini-4-neon",
+ "model_version": "gemini-4-neon",
+ "provider": "gemini",
+ "date_started": "2026-12-16T21:33:08.635441+00:00",
+ "temperature": null,
+ "sampling": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort low",
+ "reasoning_cap": 16384,
+ "effort": "low",
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "inlineData, media resolution not set (Gemini default)",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "4ec99444fb8365acc094174dda55428e46519e18188e1656061189b3008168f5",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "9ca6b4ee409d636a27057e89f22b57589ab8de129daee4a8a8b1af826f08cc64",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "format:choice",
+  "label": "format:on:choice",
+  "sampling": "greedy",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {},
+  "format_texts": {
+   "S1-A": {
+    "system": [
+     "Return exactly the requested JSON object and no explanation.",
+     "Return exactly the requested values, one per line, and no explanation."
+    ],
+    "user": [
+     "Required JSON structure (replace the placeholders with your selected values):\n{\"material\": \"<one listed material option>\", \"reflectance\": \"<one listed reflectance option>\"}",
+     "Reply with only your selected values for material and reflectance, one per line in that order, and nothing else (replace each placeholder with your selected value):\n<one listed material option>\n<one listed reflectance option>"
+    ]
+   },
+   "S1-P": {
+    "system": [
+     "Return only the requested JSON object without explanation.",
+     "Return exactly the requested values, one per line, and no explanation."
+    ],
+    "user": [
+     "Return exactly {\"heat_capacity_estimate\": <number>, \"thermal_mass\": \"<one listed option>\", \"porosity\": \"<one listed option>\"}.",
+     "Reply with only your selected values for heat_capacity_estimate, thermal_mass and porosity, one per line in that order, and nothing else (replace each placeholder with your selected value):\n<number>\n<one listed thermal_mass option>\n<one listed porosity option>"
+    ]
+   }
+  },
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "choice",
+   "S1-P": "choice"
+  },
+  "parse": {
+   "S1-A": "choice",
+   "S1-P": "choice"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {
+   "file": "data/benchmark/robustness/format_ablation.json",
+   "sha256": "126ae6fb1f8b98d45b99a31ca294111350afc0ab9b8aa4767be7f621490aa6d0"
+  }
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "gemini",
+  "model": "gemini-4-neon",
+  "stage": "s1",
+  "reasoning_cap": 16384,
+  "effort": "low",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort low",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 16384 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 3.0,
+   "output": 15.0,
+   "cache_write": 3.0,
+   "cache_read": 0.15
+  },
+  "batch_discount": 0.5,
+  "model_max_output": 65536,
+  "image_resolution": "inlineData, media resolution not set (Gemini default)",
+  "cache": "automatic provider prefix caching (cache_prefix_blocks ignored)",
+  "batch": "Gemini Batch API (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "thinkingConfig.thinkingLevel = low",
+  "identity": {
+   "provider": "gemini",
+   "model": "gemini-4-neon",
+   "stage": "s1",
+   "reasoning_cap": 16384,
+   "effort": "low",
+   "answer_format": "json_schema (provider structured outputs)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-16T21:33:08.635131+00:00",
+   "split": "test",
+   "subset": "robustness",
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "A",
+    "P"
+   ],
+   "requests": 396,
+   "batch": true,
+   "max_cost": 270.27,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

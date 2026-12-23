@@ -1,0 +1,114 @@
+{
+  "stage1": {
+    "l2s_1e1bafeb9f09c496bacb": "exact duplicate of l2s_9bf997998f3ff08f295e (scene_006_2azQ1b91cZZ_O91:E2): same photograph, same pixel, same physical point (the walks overlap); kept that one",
+    "l2s_296c1db9864cc9cf154f": "exact duplicate of l2s_62dd247a7346dee6391d (scene_007_2azQ1b91cZZ_O165:E1): same photograph, same pixel, same physical point (the walks overlap); kept that one",
+    "l2s_41b78cec323090b8a793": "exact duplicate of l2s_445177caadecd87cea19 (scene_001_1LXtFkjw3qL_O103:E4): same photograph, same pixel, same physical point (the walks overlap); kept that one",
+    "l2s_531c71d6037bcc5c9292": "ring not on the labelled surface (scene_041_qoiz87JEwZ2_O68:E2): ring centre on the Christmas garland hanging on the porch wall in all three frames (images 8, 11, 12); their labels (wall, paint_matte) describe the wall behind it",
+    "l2s_6ad65e6e901c5ac0586d": "ring not on the labelled surface (scene_002_1LXtFkjw3qL_O107:I3): anchor image 5: ring on a patio chair seen through the open doorway (image 3: on a glass pane); their labels are door / aluminum",
+    "l2s_6d4439e49cb2ad6a7cfc": "ring not on the labelled surface (scene_050_vyrNrziPKCB_O1335:I4): anchor image 1: ring on the black bar of an exercise machine; their labels are floor / engineered_wood and the floor there is carpet (already fails the same-surface gate)",
+    "l2s_7c73c4de265b1c7053a5": "exact duplicate of l2s_42a8ee1a5f8e6568e3b4 (scene_049_vyrNrziPKCB_O1342:E1): same photograph, same pixel, same physical point (the walks overlap); kept that one",
+    "l2s_9425a0ada5694cec2c74": "same photograph and pixel as scene_049_vyrNrziPKCB_O1342:E3 (l2s_c8b9c3fc6ce4235d805d) with a contradicting label ([['window', 'glass clear float', 'non_reflective'], ['window', 'glass clear float', 'reflective']]); one of the two is wrong and neither can be chosen without judgment",
+    "l2s_b9e74e361570063a2066": "exact duplicate of l2s_75719f016b6132a637ad (scene_043_rPc6DW4iMge_O220:E3): same photograph, same pixel, same physical point (the walks overlap); kept that one",
+    "l2s_c023a71035e777c1a26a": "exact duplicate of l2s_6a08a9d6fbd49293e027 (scene_001_1LXtFkjw3qL_O103:E1): same photograph, same pixel, same physical point (the walks overlap); kept that one",
+    "l2s_c8b9c3fc6ce4235d805d": "same photograph and pixel as scene_050_vyrNrziPKCB_O1335:E3 (l2s_9425a0ada5694cec2c74) with a contradicting label ([['window', 'glass clear float', 'non_reflective'], ['window', 'glass clear float', 'reflective']]); one of the two is wrong and neither can be chosen without judgment",
+    "l2s_d014e044d720169e81b6": "exact duplicate of l2s_23a0085df7a8f28ad04f (scene_006_2azQ1b91cZZ_O91:E4): same photograph, same pixel, same physical point (the walks overlap); kept that one",
+    "l2s_e9535dfb4cf83b92233a": "ring not on the labelled surface (scene_009_5ZKStnWn8Zo_O88:E3): its only image (10): ring centred on a recessed downlight; their labels are ceiling / paint_matte",
+    "l2s_efe48f7e330fcc0c2a3f": "ring not on the labelled surface (scene_001_1LXtFkjw3qL_O103:I4): its only image (4): ring centre on the patterned doormat at the image bottom; their labels are floor / stone_slate (the tile floor)"
+  },
+  "stage2_markers": {
+    "scene_001_1LXtFkjw3qL_O103:I4": "ring not on the labelled surface: its only image (4): ring centre on the patterned doormat at the image bottom; their labels are floor / stone_slate (the tile floor)",
+    "scene_002_1LXtFkjw3qL_O107:I3": "ring not on the labelled surface: anchor image 5: ring on a patio chair seen through the open doorway (image 3: on a glass pane); their labels are door / aluminum",
+    "scene_009_5ZKStnWn8Zo_O88:E3": "ring not on the labelled surface: its only image (10): ring centred on a recessed downlight; their labels are ceiling / paint_matte",
+    "scene_041_qoiz87JEwZ2_O68:E2": "ring not on the labelled surface: ring centre on the Christmas garland hanging on the porch wall in all three frames (images 8, 11, 12); their labels (wall, paint_matte) describe the wall behind it",
+    "scene_050_vyrNrziPKCB_O1335:I4": "ring not on the labelled surface: anchor image 1: ring on the black bar of an exercise machine; their labels are floor / engineered_wood and the floor there is carpet (already fails the same-surface gate)"
+  },
+  "stage2_items": {},
+  "stage2_cells": {
+    "P_surface:scene_001_1LXtFkjw3qL_O103:1": {
+      "shelter": "their shelter of this point is ['none', 'slats_lattice'] in walks scene_001_1LXtFkjw3qL_O103:E1 / scene_002_1LXtFkjw3qL_O107:E1: the same physical point, seen in the same photograph(s) ['3ffabcbad5894c6e8f03f54453a1e2e9_i1_2.jpg']; one label is wrong and neither can be chosen without judgment"
+    },
+    "P_surface:scene_001_1LXtFkjw3qL_O103:4": {
+      "shelter": "their shelter of this point is ['none', 'slats_lattice'] in walks scene_001_1LXtFkjw3qL_O103:E4 / scene_002_1LXtFkjw3qL_O107:E4: the same physical point, seen in the same photograph(s) ['3ffabcbad5894c6e8f03f54453a1e2e9_i1_2.jpg', '6c58b3d5819e4ca8b896f81230477c7e_i1_3.jpg']; one label is wrong and neither can be chosen without judgment"
+    },
+    "P_surface:scene_002_1LXtFkjw3qL_O107:3": {
+      "shelter": "their shelter of this point is ['none', 'slats_lattice'] in walks scene_001_1LXtFkjw3qL_O103:E4 / scene_002_1LXtFkjw3qL_O107:E4: the same physical point, seen in the same photograph(s) ['3ffabcbad5894c6e8f03f54453a1e2e9_i1_2.jpg', '6c58b3d5819e4ca8b896f81230477c7e_i1_3.jpg']; one label is wrong and neither can be chosen without judgment"
+    },
+    "P_surface:scene_002_1LXtFkjw3qL_O107:6": {
+      "shelter": "their shelter of this point is ['none', 'slats_lattice'] in walks scene_001_1LXtFkjw3qL_O103:E1 / scene_002_1LXtFkjw3qL_O107:E1: the same physical point, seen in the same photograph(s) ['3ffabcbad5894c6e8f03f54453a1e2e9_i1_2.jpg']; one label is wrong and neither can be chosen without judgment"
+    },
+    "P_surface:scene_049_vyrNrziPKCB_O1342:4": {
+      "reflectance": "their reflectance of this point is ['reflective', 'non_reflective'] in walks scene_049_vyrNrziPKCB_O1342:E3 / scene_050_vyrNrziPKCB_O1335:E3: the same physical point, seen in the same photograph(s) ['3aee6e0b4ca94608b3669b0660532664_i1_0.jpg']; one label is wrong and neither can be chosen without judgment"
+    },
+    "P_surface:scene_050_vyrNrziPKCB_O1335:1": {
+      "reflectance": "their reflectance of this point is ['reflective', 'non_reflective'] in walks scene_049_vyrNrziPKCB_O1342:E3 / scene_050_vyrNrziPKCB_O1335:E3: the same physical point, seen in the same photograph(s) ['3aee6e0b4ca94608b3669b0660532664_i1_0.jpg']; one label is wrong and neither can be chosen without judgment"
+    }
+  },
+  "question_items": {
+    "heating_sameside:scene_050_vyrNrziPKCB_O1335:-:5-6": "uses marker 5, which fails the Stage 2 marker identity gate (every Stage 2 item with that marker is dropped)",
+    "heating_sameside:scene_050_vyrNrziPKCB_O1335:-:6-5": "uses marker 5, which fails the Stage 2 marker identity gate (every Stage 2 item with that marker is dropped)",
+    "sametype_sameside:scene_015_D7N2EKCX4Sj_O628:2-4": "uses marker 2, which fails the Stage 2 marker identity gate (every Stage 2 item with that marker is dropped)",
+    "sametype_sameside:scene_050_vyrNrziPKCB_O1335:5-6": "uses marker 5, which fails the Stage 2 marker identity gate (every Stage 2 item with that marker is dropped)"
+  },
+  "doubtful_kept": {
+    "stage1:hp_48d30e05658dff3f04bd": "restored point (object 'floor', material 'glass'): the ring is on a vertical glass partition in front of a wood panel, so glass / reflective fit but the object name is wrong; only reflectance and physics are scored and the final prompt does not name the object",
+    "stage1:hp_561c6541f422bb8542c9": "wall / glass / reflective: the ring is on a light vertical striped panel beside a black window frame; whether it is glass or a painted panel cannot be told",
+    "stage1:l2s_603c0f8e80d1e9e9dca8": "furniture / softwood_spruce: the ring is on a woven (wicker-look) outdoor chair; the material is their call and not clearly wrong",
+    "stage2_marker:scene_043_rPc6DW4iMge_O220:I2": "ceiling / paint_matte: in its anchor image the ring touches the rim of a downlight; the inside of the ring is mostly ceiling",
+    "stage2_marker:scene_049_vyrNrziPKCB_O1342:I3": "ceiling / paint_matte: in its anchor image about half of the ring covers a downlight; the centre pixel is on the ceiling",
+    "stage2_marker:scene_032_b8cTxDM8gDG_O302:E2": "wall / glass_clear_float: anchor image 7 ring at the top edge of the glass wall where the white frame meets the sky",
+    "stage2_marker:scene_056_wc2JMjhGNzB_O53:I1": "floor / stone_marble / reflective: the ring sits on the reflection of an arch in the polished floor (consistent with reflective, noted for material)",
+    "stage2_marker:scene_040_q9vSo1VnCiC_O234:I2": "wall: catalogue entry paint_matte but finish 'polished'; matte paint and a polished finish contradict each other (finish kept: their label)",
+    "stage2_marker:scene_006_2azQ1b91cZZ_O91:E4": "floor / brick_clay_facing with finish 'painted' (same in walk 007): a terracotta tile floor; kept"
+  },
+  "cross_stage": {
+    "stage1:l2s_1e1bafeb9f09c496bacb": "Stage 2 marker scene_007_2azQ1b91cZZ_O165:E2: kept; a duplicate only in Stage 1 (in Stage 2 each walk asks about its own marker); the pair's Stage 2 labels agree on every scored field",
+    "stage1:l2s_296c1db9864cc9cf154f": "Stage 2 marker scene_006_2azQ1b91cZZ_O91:E1: kept; a duplicate only in Stage 1 (in Stage 2 each walk asks about its own marker); the pair's Stage 2 labels agree on every scored field",
+    "stage1:l2s_41b78cec323090b8a793": "Stage 2 marker scene_002_1LXtFkjw3qL_O107:E4: kept; a duplicate only in Stage 1 (in Stage 2 each walk asks about its own marker); its ['shelter'] cell is removed in stage2_cells for a separate contradiction (not a Stage 1 field)",
+    "stage1:l2s_531c71d6037bcc5c9292": "Stage 2 marker scene_041_qoiz87JEwZ2_O68:E2: removed in stage2_markers (same reason)",
+    "stage1:l2s_6ad65e6e901c5ac0586d": "Stage 2 marker scene_002_1LXtFkjw3qL_O107:I3: removed in stage2_markers (same reason)",
+    "stage1:l2s_6d4439e49cb2ad6a7cfc": "Stage 2 marker scene_050_vyrNrziPKCB_O1335:I4: removed in stage2_markers (same reason)",
+    "stage1:l2s_7c73c4de265b1c7053a5": "Stage 2 marker scene_050_vyrNrziPKCB_O1335:E1: kept; a duplicate only in Stage 1 (in Stage 2 each walk asks about its own marker); the pair's Stage 2 labels agree on every scored field",
+    "stage1:l2s_9425a0ada5694cec2c74": "Stage 2 marker scene_050_vyrNrziPKCB_O1335:E3: kept, but its reflectance cell is removed in stage2_cells (the same contradiction); its other cells stand",
+    "stage1:l2s_b9e74e361570063a2066": "Stage 2 marker scene_044_rPc6DW4iMge_O242:E3: kept; a duplicate only in Stage 1 (in Stage 2 each walk asks about its own marker); the pair's Stage 2 labels agree on every scored field",
+    "stage1:l2s_c023a71035e777c1a26a": "Stage 2 marker scene_002_1LXtFkjw3qL_O107:E1: kept; a duplicate only in Stage 1 (in Stage 2 each walk asks about its own marker); its ['shelter'] cell is removed in stage2_cells for a separate contradiction (not a Stage 1 field)",
+    "stage1:l2s_c8b9c3fc6ce4235d805d": "Stage 2 marker scene_049_vyrNrziPKCB_O1342:E3: kept, but its reflectance cell is removed in stage2_cells (the same contradiction); its other cells stand",
+    "stage1:l2s_d014e044d720169e81b6": "Stage 2 marker scene_007_2azQ1b91cZZ_O165:E4: kept; a duplicate only in Stage 1 (in Stage 2 each walk asks about its own marker); the pair's Stage 2 labels agree on every scored field",
+    "stage1:l2s_e9535dfb4cf83b92233a": "Stage 2 marker scene_009_5ZKStnWn8Zo_O88:E3: removed in stage2_markers (same reason)",
+    "stage1:l2s_efe48f7e330fcc0c2a3f": "Stage 2 marker scene_001_1LXtFkjw3qL_O103:I4: removed in stage2_markers (same reason)",
+    "stage2_cell:P_surface:scene_001_1LXtFkjw3qL_O103:1:shelter": "shelter is not a Stage 1 field: nothing to remove in Stage 1",
+    "stage2_cell:P_surface:scene_001_1LXtFkjw3qL_O103:4:shelter": "shelter is not a Stage 1 field: nothing to remove in Stage 1",
+    "stage2_cell:P_surface:scene_002_1LXtFkjw3qL_O107:3:shelter": "shelter is not a Stage 1 field: nothing to remove in Stage 1",
+    "stage2_cell:P_surface:scene_002_1LXtFkjw3qL_O107:6:shelter": "shelter is not a Stage 1 field: nothing to remove in Stage 1",
+    "stage2_cell:P_surface:scene_049_vyrNrziPKCB_O1342:4:reflectance": "Stage 1 point l2s_c8b9c3fc6ce4235d805d: removed in stage1 (same contradiction)",
+    "stage2_cell:P_surface:scene_050_vyrNrziPKCB_O1335:1:reflectance": "Stage 1 point l2s_9425a0ada5694cec2c74: removed in stage1 (same contradiction)",
+    "stage2_marker:scene_001_1LXtFkjw3qL_O103:I4": "Stage 1 point l2s_efe48f7e330fcc0c2a3f: same anchor photograph and pixel, wrong for the same reason, removed in stage1",
+    "stage2_marker:scene_002_1LXtFkjw3qL_O107:I3": "Stage 1 point l2s_6ad65e6e901c5ac0586d: same anchor photograph and pixel, wrong for the same reason, removed in stage1",
+    "stage2_marker:scene_009_5ZKStnWn8Zo_O88:E3": "Stage 1 point l2s_e9535dfb4cf83b92233a: same anchor photograph and pixel, wrong for the same reason, removed in stage1",
+    "stage2_marker:scene_041_qoiz87JEwZ2_O68:E2": "Stage 1 point l2s_531c71d6037bcc5c9292: same anchor photograph and pixel, wrong for the same reason, removed in stage1",
+    "stage2_marker:scene_050_vyrNrziPKCB_O1335:I4": "Stage 1 point l2s_6d4439e49cb2ad6a7cfc: same anchor photograph and pixel, wrong for the same reason, removed in stage1"
+  },
+  "created": "2026-12-09",
+  "notes": {
+    "stage2_items": "no Stage 2 item is removed on its own; drop every item / cell that uses a marker in stage2_markers",
+    "stage2_cells": "{item_id: {cell: reason}}: unscore only these cells (cell names as in the item's gold)",
+    "question_items": "items of the v5 reference question sets (the final builder rebuilds them)",
+    "visual_review": "Every crop on s1_l2b_doors (6), s1_generic_object (14), s1_restored (3), s1_flagged (18) and s1_new_sample (80) was looked at, plus paint_01-03 (25), same_point_01-02, markers_* (4 walks x 12 images) and allmarkers_01-16 (all 886 marker-image pairs). Only the cases above were flagged."
+  },
+  "inputs_sha256": {
+    "not_released/stage1_points_plain/items.jsonl": "b2de649b35a410c6054b03201385f5de9d46f41bbd7478278f47ce16e1952b79",
+    "data/stage1_points/answers.jsonl": "6033a4c1150245f822160ea1d3cf1ed281ead719502060fe2e7282df4ed05813",
+    "data/stage1_points/items.jsonl": "7660dac2de5c8df0c0d09b5966fe7319f5fb2fabbe8517ce631032137efaed61",
+    "data/stage1_points/answers.jsonl": "6033a4c1150245f822160ea1d3cf1ed281ead719502060fe2e7282df4ed05813",
+    "data/stage2_walks/manifest.json": "bc540be742f145dff8b65464503e190897acbe568013b72440df2208afa9ed2a",
+    "data/stage2_walks/answers.jsonl": "e31aaa704e07232a298d52d8585ef2acb5b8efaec11ccbe5422c5d161651bb88",
+    "data/stage2_walks/episodes.json": "53c38e118554c8343b46c72d14fad6f7549e1b2aad9d2da791f917d1be059bb5",
+    "not_released/question_sets_draft/manifest.json": "f8fde23cc9dbea9863298b6ab9ca662a61c74be047719658808eff9f609e3b44",
+    "not_released/question_sets_draft_extra/manifest.json": "7969a064c9b63a068e22a2d8739de87c3c21148a88b0c8ee6fd47471227ed397",
+    "annotations/annotator_1_stage1.json": "b4657f7c9ebadaea3a0a841b9551362720606ac37cb67cdd6983a7335776f5bb",
+    "annotations/annotator_1_stage2.json": "55c52afff90754afabc38f2879a115e9325fd0e8aa4bd5dd65cd7e1985fb156f",
+    "data/material_hierarchy.json": "c0523e26c4faa1a7ea48ca34b4e8be2b15809e13b39e1f7c855fac996e0d327b",
+    "data/annotation_tasks/stage2/dataset.json": "6c36f3da4c2239327bfc92830e68292b92dde2a1ab806e81e89f27a913e96bd9",
+    "data/annotation_tasks/stage2/collection-tasks.json": "e4164fe8c9be7db76d9d1bc09623287c066874c7ae4886e8117dc84496b43576",
+    "scripts/final_qc.py": "49ad6326c04bc4b0691198cb89ddd8aecffa1f846066763f4cd28de0fa1741c9"
+  }
+}

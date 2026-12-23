@@ -1,0 +1,1470 @@
+{
+ "protocol": "final-20261209",
+ "coder": "scripts/final_score.py code_note / marker_segment",
+ "method": "Marker-note pairs drawn at random from the v5 guided-note chains of 4 models (not_released/stage2_draft_runs/*_v5/notes.jsonl; 12 notes per model, one marker seen by that round). Hand coding by the scoring agent from the note text alone: is the marker mentioned; the material type the note gives it (first named material, final 14 types; None = none named); the reflectance it states (glossy / polished / reflective -> reflective, matte / dull -> non_reflective; None = not stated). Sample 1 (seed 20261209) was used to write the rules and is not reported. Sample 2 (seed 777) was coded blind to the coder output of version A, then used to fix 2 bugs; sample 3 (seed 4242) was coded blind to version B (the validation figure); 3 detection misses found there were fixed afterwards (version C, current). Sample 4 (seed 99, 6 notes per model) was hand-coded blind to the coder output of the current version C (the figure for the version in use; not used for any change).",
+ "samples": {
+  "777": [
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_016_D7N2EKCX4Sj_O66",
+    "round": 8,
+    "marker": 8,
+    "text": "\n\n- OPENING: Wooden-framed glass door (softwood_pine) leading to covered patio.\n- Marker 1: On white lace curtain (fabric), on the glass door.\n- Marker 5: On yellow-painted interior wall (plaster/gypsum with paint).\n- Marker 6: On blue patterned carpet (textile), floor of dining hall.\n- Marker 7: On a wooden beam/post (softwood_pine).\n- Marker 8: On a rough-sawn wooden post/beam (softwood_pine), adjacent to the glass door frame on the exterior/covered patio side.\n- Walkthrough: Interior dining hall -> Covered patio (light blue/white tiled floor, dark metal ceiling, string lights) -> Outdoor concrete area with bench.\n- Image 8 view: Exterior wooden siding wall (softwood_pine) with lantern and birdhouse, next to the glass door. View out to patio bench.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_027_Vvot9Ly1tCj_O617",
+    "round": 9,
+    "marker": 7,
+    "text": "\n\nMarker 1 is on the upper portion of a light-colored painted wall, indoors. Marker 3 is on the lower portion of the same wall near the floor, indoors. Marker 8 is on the light-colored painted ceiling/soffit, indoors. Marker 5 is on a clear glass tabletop, indoors. Marker 7 is on a white door frame/glass door panel (part of the opening structure), indoors. The OPENING is a glass door/threshold leading into a large open-plan living/dining area with light wood flooring, white cabinetry, a bar with a large mirror, and spherical hanging globe lights. The space connects to an outdoor area with a pool. Image 9 shows the door (Marker 7) open, revealing the interior with light wood floors, bar stools, dining chairs, and a \u201cPGI HOMES\u201d mat at the entrance; the flooring near the door is stone/tile.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_024_Uxmj2M2itWa_O12",
+    "round": 2,
+    "marker": 7,
+    "text": "\n\n- OPENING: A glass sliding door/panel frame, leading to an outdoor area with a concrete wall and greenery.\n- Marker 7: On a large, frosted/opaque glass panel (interior wall/partition), smooth finish.\n- Marker 2: On the indoor floor, which is polished and reflective.\n- Space: Interior room. Wall near opening has a textured, concrete-like finish.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_039_pRbA3pwrgk9_O406",
+    "round": 6,
+    "marker": 6,
+    "text": "\n\nMarker 2 is on a white painted interior wall (indoor, under roof). Marker 3 is on a white painted ceiling (indoor, under roof). Marker 6 is on a white painted ceiling/soffit (indoor, under roof). The OPENING is a large glass door assembly leading to an outdoor balcony with a city view. The space is an indoor living room under the roof, featuring a sofa, artwork, and dark flooring.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_018_EDJbREhghzL_O5",
+    "round": 7,
+    "marker": 6,
+    "text": "\n\n- OPENING: Large glass window/door with white frame and dark wood trim, connecting indoor study to a semi-outdoor balcony/patio.\n- Indoor space: Study/library with wood paneling, built-in bookcases, wooden flooring (marker 6), white plaster ceiling with molding (marker 2), glass cabinet panel (marker 5), dark wood window frame (marker 7), patterned fabric upholstery.\n- Outdoor balcony/patio: Semi-outdoor, covered by a roof structure, paved stone flooring (marker 3 points to stone/paver near grass). Marker 3 is on the outdoor paved surface.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_052_vyrNrziPKCB_O20",
+    "round": 5,
+    "marker": 6,
+    "text": "\n\nInterior upper landing/hallway. Carpeted floor, white ceiling with recessed lighting. Black wrought-iron railing overlooks lower level.\n- OPENING: Glass door with dark metal frame (Marker 8). Leads to outdoor patio with stone paving and railings, overlooking mountains.\n- Marker 8: Dark metal frame of the glass door.\n- Marker 7: Beige painted wall near ceiling.\n- Marker 6: White window frame adjacent to the door.\n- Marker 2: Beige wall further down hall near dark doorway.\nWall to right of door is beige painted.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_022_PX4nDJXEHrG_O995",
+    "round": 8,
+    "marker": 5,
+    "text": "\n\nMarker 4: smooth white overhead structure/ceiling above the sliding door. Marker 5: dark brown horizontally paneled wood wall. Marker 6: smooth white vaulted ceiling in the bedroom. Marker 7: circular mirror on the dark wood paneled wall. The OPENING is a large sliding glass door with a metal frame leading to an outdoor covered balcony. The bedroom features white vaulted ceilings, white walls, light-colored flooring, a gray tufted headboard, black nightstands, a ceiling fan, and an adjacent interior doorway with white paneled doors.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_034_e9zR4mvMWw7_O142",
+    "round": 1,
+    "marker": 3,
+    "text": "\n\nMarker 3: Ceiling surface, painted/plaster finish, under roof.  \nMarker 5: Wall surface with artwork, painted finish, indoor.  \nMarker 7: Hardwood floor, wooden material, polished finish, under roof.  \nOPENING: Large sliding glass door (glass panel with black metal frame), leading to outdoor patio/pool area.  \nSpace: Indoor dining room with wooden dining table/chairs, light-colored painted walls, recessed ceiling lights.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_047_sT4fr6TAbpF_O322",
+    "round": 9,
+    "marker": 1,
+    "text": "\n\nMarker 1: White, semi-transparent woven mesh roller blind/screen. Indoors under a roof, palm shadow visible.  \nMarker 2: Smooth, beige painted interior wall surrounding the blind.  \nMarker 4: White wall-mounted air conditioning unit.  \nMarker 5: Dark gray slim metal door frame (aluminum) with a glass panel; adjacent smooth white painted interior wall.  \nMarker 6: Smooth, white painted ceiling/overhang surface (covered area).  \nOPENING: Vertical, dark gray slim metal frame (aluminum), leading to an alcove with the roller blind, light-colored tiled/stone flooring, and recessed ceiling lighting. The adjacent indoor space (left) features a white textured surface (fabric upholstery). Previous views: light-colored interior wall, engineered wood cabinet, TV on wooden shelf.",
+    "hand": {
+     "marker": "present",
+     "type": "textile_soft",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_004_1LXtFkjw3qL_O162",
+    "round": 10,
+    "marker": 4,
+    "text": "\n\nMarker 1: Glossy red pig sculpture (plastic/resin) on dark tiled floor (ceramic/porcelain) in outdoor patio under roof.  \nMarker 3: Light blue/grey textured wall (plaster/render) next to OPENING.  \nMarker 4: Dark vertical frame (metal, likely aluminum/steel) of the glass door/window.  \nMarker 6: Light-colored wooden ceiling paneling (softwood/engineered wood) in high-ceilinged indoor space under a roof.  \nMarker 7: Dark, glossy tiled floor (ceramic/porcelain) in indoor space under a roof.  \nMarker 8: Metallic vertical panel/frame (metal, likely aluminum/steel) adjacent to the OPENING.  \nOPENING: Glass sliding door with metal frame, leading from interior (with fireplace, dark sofa, light wall) to outdoor paved patio with lounge chairs, greenery, and red pig sculpture, covered by a roof structure.",
+    "hand": {
+     "marker": "present",
+     "type": "metal",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_056_wc2JMjhGNzB_O53",
+    "round": 8,
+    "marker": 1,
+    "text": "\n\nOPENING: large arched doorway with dark metal and glass door (open).  \nMarker 1: floor, shiny, polished stone/concrete, reflective, under roof.  \nMarker 2: blue metal gate/door frame (right side), painted blue, decorative scrollwork, under roof.  \nMarker 3: left-side wall, white/light stone, smooth, plaster/paint/stone, under roof.  \nMarker 4: wall (near wall sconce), light cream/white, smooth, plaster/paint, under roof.  \nMarker 8: upper arch/ceiling, white, smooth, plaster/paint, under roof.  \nSpace: indoor foyer/hallway with arched openings, white columns, view into adjacent living area with large arched windows, chandelier, and highly reflective polished floor.",
+    "hand": {
+     "marker": "present",
+     "type": "stone",
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_056_wc2JMjhGNzB_O53",
+    "round": 3,
+    "marker": 3,
+    "text": "\n\nThe OPENING is a large arched doorway with a dark metal and glass door (open). Marker 3 is on the left-side wall (white, smooth, plaster/paint, under roof). Marker 4 is on the right-side wall (white/cream, smooth, plaster/paint, under roof, near a wall sconce). Marker 8 is on the upper arch/ceiling (white, smooth, plaster/paint, under roof). The floor is shiny (polished stone/concrete). The space is an indoor foyer/hallway with arched openings, white columns, a dark wooden dresser, and a tall mirror.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_038_p5wJjkQkbXX_O597",
+    "round": 10,
+    "marker": 6,
+    "text": "\nMarker 1: Ceiling (recessed light), gypsum board with paint, under roof.  \nMarker 2: Wall (white wall), paint_matte, under roof.  \nMarker 3: Table top (white side table), painted wood-like, under roof.  \nMarker 4: Ceiling (recessed light), dark wood, under roof.  \nMarker 5: Wall (white wall), paint_matte, under roof.  \nMarker 6: Window (left wall), glass_clear_float, under roof.  \nMarker 7: Glass prisms (switch plate area), clear, under roof.  \nMarker 8: Panel (wooden, near opening), hardwood_oak (polished), under roof.  \nOPENING: Large glass sliding door (black frame) to outdoor patio.  \nSpaces: Previously dining room, now in adjacent hallway/room near dark wood door, now in kitchen/living area with large glass opening to outdoor patio.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_022_PX4nDJXEHrG_O995",
+    "round": 9,
+    "marker": 4,
+    "text": "\nOpened a glass sliding door (metal frame) to outdoor balcony (OPENING). Now in bedroom. Marker 1: white horizontal trim (painted drywall/metal) under roof. Marker 3: clear glass panel (sliding door), metal frame. Marker 4: curved ceiling trim (painted metal/drywall) under roof. Marker 5: dark wood accent wall (horizontal engineered/hardwood panels). Marker 6: ceiling (gypsum board/drywall) under roof. Marker 7: round reflective glass mirror on wood wall. Bedroom has bed, seating, ceiling fan.",
+    "hand": {
+     "marker": "present",
+     "type": "metal",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_019_HxpKQynjfin_O103",
+    "round": 5,
+    "marker": 1,
+    "text": "\nSo far: In room with sliding glass door opening to balcony. Marker 1: floor (patterned carpet/textile, under roof). Marker 2: wall (painted, under roof). Marker 5: sliding door glass (part of opening, under roof). Marker 6: ceiling (painted/wood trim, under roof). Opening leads to balcony. Current view shows curtains, lamp, sofa, and wall with framed map.",
+    "hand": {
+     "marker": "present",
+     "type": "textile_soft",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_039_pRbA3pwrgk9_O406",
+    "round": 3,
+    "marker": 5,
+    "text": "\n<|begin_of_box|>Marker 5 is on a gypsum board wall (matte white, indoor, under roof). OPENING is a sliding door (likely glass) leading to an outdoor area. Current space is a living room.<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_018_EDJbREhghzL_O5",
+    "round": 5,
+    "marker": 7,
+    "text": "\nYou are in the indoor study/office, moving from the previous indoor space via the large sliding glass door (OPENING) to this area. Marker 6: hardwood floor (indoor, under roof). Marker 5: book on a hardwood bookshelf (indoor, under roof). Marker 7: hardwood window trim (indoor, under roof). Outdoor balcony has concrete pavement (under roof) and grass (under roof). Glass panels of the door are clear glass. Adjacent windows have wood frames (hardwood) and outdoor grass/turf (under roof). Outdoor area has concrete pavement (under roof). Now viewing indoor bookshelves and windows.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_009_5ZKStnWn8Zo_O88",
+    "round": 11,
+    "marker": 3,
+    "text": "\nYou are in outdoor patio, passed through sliding door from bedroom. Spaces: bathroom, bedroom, living room, outdoor patio. Marker 1: carpet (fabric_upholstery) in bedroom, under roof. Marker 2: door frame (engineered_wood) in doorway, under roof. Marker 3: bedroom ceiling (gypsum_board), under roof. Marker 4: exterior wall (paint_matte) with light fixture, under roof. Marker 5: living room window (glass_frosted), under roof. Marker 6: ceiling light fixture (paint_matte), under roof. Marker 8: patio floor (concrete), under roof. Opening: sliding door to patio.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_041_qoiz87JEwZ2_O68",
+    "round": 4,
+    "marker": 6,
+    "text": "\nMarker 5: Black metal rack bar (painted, indoor, under roof). Marker 6: Wooden door frame (natural finish, indoor, under roof). Marker 8: Wooden door frame (natural finish, indoor, under roof). Opening: Front door with glass panels. Spaces passed: None yet (still inside, approaching front door).",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_043_rPc6DW4iMge_O220",
+    "round": 1,
+    "marker": 4,
+    "text": "\n<|begin_of_box|>Marker 2: wall (gypsum board), matte finish, indoor. Marker 4: wall (gypsum board), matte finish, indoor. OPENING: doorway between hallway and living room (vertical opening on left). Spaces: Hallway \u2192 Living room via opening.<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_053_vyrNrziPKCB_O87",
+    "round": 6,
+    "marker": 3,
+    "text": "\n<|begin_of_box|>OPENING is between indoor (beige wall) and outdoor patio. Spaces: indoor room \u2192 outdoor patio. Markers: 1) Black metal door frame (painted, ornate, opening frame); 2) Beige indoor wall (matte paint, under roof); 3) Ceiling vent (gypsum board, matte, under roof); 4) Black metal railing (outdoor, open sky); 5) Clear glass window (indoor, under roof); 1) White electrical outlet (gypsum board, matte, under roof); 5) Clear glass window (exterior, under roof); 8) Carpet (light-colored, under roof).<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_015_D7N2EKCX4Sj_O628",
+    "round": 9,
+    "marker": 2,
+    "text": "\nMarker 1: Wall (right interior), paint matte, under roof.  \nMarker 2: Vegetation (trees/bushes), natural, open sky.  \nMarker 3: Ceiling, gypsum board, under roof.  \nMarker 5: Wall (framed pictures), paint matte, under roof.  \nMarker 6: Ceiling (porch), wood (hardwood/softwood), under roof.  \nMarker 7: Wooden door frame (vertical right of sliding door), hardwood/softwood, under roof.  \nOpening: Sliding glass door to outdoor/balcony.  \nSpaces: Indoor (left) to outdoor (right via opening), now in outdoor space (deck with wooden railings and flooring).",
+    "hand": {
+     "marker": "present",
+     "type": "ground_vegetation_water",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_021_PX4nDJXEHrG_O621",
+    "round": 6,
+    "marker": 3,
+    "text": "\n<|begin_of_box|>So far: Marker 1 (recessed light fixture with metal/plastic housing on gypsum board ceiling, indoor/under roof); Marker 4 (gypsum board ceiling, indoor/under roof); Marker 3 (wooden door with glass panels, part of opening to outdoor space); Marker 2 (hardwood floor, indoor/under roof). Opening is doorway to outdoor area. Walked from indoor space (gypsum board ceiling, hardwood floor) through opening to outdoor space (stone-tiled floor, dark walls, glass windows, open to sky).<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_031_ac26ZMwG7aT_O449",
+    "round": 4,
+    "marker": 6,
+    "text": "\nCurrent space: living/dining area. Opening is sliding glass door to outdoor patio. Marker 1: window pane (glass_clear_float), under roof. Marker 4: ceiling beam (wood, under roof). Marker 6: floor (concrete/stone, under roof). Opening: sliding glass door to patio.",
+    "hand": {
+     "marker": "present",
+     "type": "concrete_cement",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_034_e9zR4mvMWw7_O142",
+    "round": 6,
+    "marker": 1,
+    "text": "\n\nMarkers:  \n1: Indoor wall, smooth painted finish.  \n3: Ceiling, smooth finish, under roof.  \n5: Interior wall - mounted artwork.  \n7: Polished wooden floor, indoor.  \n\nOPENING: Sliding glass doors (clear glass, metal frame) connect indoor dining room to outdoor patio (pool, trees visible); walked through indoor dining room toward outdoor patio via OPENING.  \n\nSpaces: Passed through indoor dining room (via OPENING to outdoor patio); passed through kitchen/living area (consistent with polished wooden floor of Marker 7).",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_027_Vvot9Ly1tCj_O617",
+    "round": 11,
+    "marker": 7,
+    "text": "\n\nOPENING: Single doorway connects indoor to outdoor pool (initial pass); later links to kitchen/dining (Image 8). Spaces traversed: Indoor \u2192 OPENING (pool view) \u2192 indoor dining \u2192 kitchen/dining.  \nMarkers:  \n1: Interior wall, plaster/painted (matte, smooth), under roof.  \n2: Wall, plaster/painted (matte, smooth), under roof.  \n3: Door/door frame, wood (smooth, light - toned), under roof.  \n5: Glass dining table, clear float (clear, smooth), under roof.  \n6: Floor, glazed ceramic tile (smooth), under roof.  \n7: Glass panel of door, clear float (clear, smooth), under roof.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_013_82sE5b5pLXE_O510",
+    "round": 10,
+    "marker": 6,
+    "text": "\n\nMarkers: 1 (floor, polished - sealed concrete, polished/smooth, under roof); 2 (window, glass curtain wall, clear/smooth); 3 (ceiling, plaster - cement, smooth/white, under roof); 4 (glass pane, clear/smooth, multi - paned window, indoor - outdoor); 5 (ceiling, plaster - cement, smooth/white, under roof); 6 (wall, plaster, smooth, under roof); 7 (wall, concrete/cement - based, light - colored/smooth, outdoor); 8 (door frame, wood [hardwood oak], polished/brown, vertical/hard, indoor; connects to outdoor via glass door). OPENING: Glass - paneled indoor - outdoor connections (linking indoor to outdoor pool/plants). Spaces: Indoor living/dining (curved white plaster walls, stone - tiled floor, fireplace, wooden furniture) \u2194 outdoor pool/potted cacti; second indoor living/dining (curved stacked white plaster walls, ceiling 3, floor 1, round table, tall lamps) \u2194 outdoor plants/steps; indoor living room (piano, angular chairs, ottomans, bookshelves, curved plaster walls, large windows) includes markers 2,3,6; indoor living room (angular furniture, patterned rug, curved plaster walls, large windows) includes Marker 8 (wooden door frame, connects to outdoor, exterior wall light - colored).",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_003_1LXtFkjw3qL_O265",
+    "round": 6,
+    "marker": 8,
+    "text": "\n\nMarkers: #1 (door surface, engineered wood, white smooth, indoor); #2 (wall surface, red, material/finish unknown, indoor); #5 (wall surface, white, material/finish unknown, indoor); #8 (vertical surface near red wall, material/finish unknown, indoor). OPENING: Single opening marking indoor - to - outdoor transition, first in Image 4, visible again in Image 5. Spaces: Encountered enclosed indoor spaces (Images 1\u20133), accessed outdoor/semi - outdoor via OPENING (Image 4); Image 5 shows interior side of OPENING.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_027_Vvot9Ly1tCj_O617",
+    "round": 5,
+    "marker": 8,
+    "text": "\n\nOPENING: Single doorway (yellow label) connects indoor space to outdoor area with a pool. Spaces traversed: Moved from one indoor space to another via the OPENING (accessing a space with an outdoor pool view); continued through indoor spaces in subsequent images.  \nMarkers:  \n1: Interior wall (near ceiling), material likely plaster/painted, finish matte, smooth appearance, under roof.  \n3: Door/door frame, wood material, smooth finish, light - toned appearance, under roof.  \n5: Glass dining table, material glass (clear float), finish clear, smooth appearance, under roof.  \n8: Ceiling, recessed light fixture, metallic - finished, under roof.",
+    "hand": {
+     "marker": "present",
+     "type": "metal",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_017_D7N2EKCX4Sj_O9",
+    "round": 11,
+    "marker": 6,
+    "text": "\n\nMarkers:  \n1=Vertical wooden surface (hardwood oak, natural wood grain, indoor, under roof);  \n2=Glass pane (glass_clear_float, transparent, indoor);  \n3=Vertical wooden surface (hardwood oak, natural wood grain, indoor, under roof);  \n4=Vertical wooden surface (hardwood oak, natural wood grain, exterior wall, under roof);  \n5=Patterned carpet (carpet, patterned, indoor);  \n6=Concrete pavement (patio, concrete_cast_in_place, under roof of porch);  \n7=Green door (exterior, wood, natural wood grain, under roof);  \n8=Vertical wooden surface (log wall, exterior, under roof of porch);  \n\nOPENING: Open double - door entrance (glass with grid, connects indoor restaurant to outdoor patio) \u2013 traversed through to outdoor patio, then back to indoor restaurant.  \n\nSpaces traversed: Indoor restaurant \u2192 OPENING (outdoor patio) \u2192 back to indoor restaurant \u2192 exterior log cabin area \u2192 porch area (with concrete pavement and log columns).",
+    "hand": {
+     "marker": "present",
+     "type": "concrete_cement",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_016_D7N2EKCX4Sj_O66",
+    "round": 2,
+    "marker": 5,
+    "text": "\n\nOPENING: Indoor space connects to outdoor patio via sliding glass doors.  \nMarker 1: White lace curtain (decorative fabric) attached to wooden frame above glass.  \nMarker 5: Painted interior wall (solid color).  \nSurfaces: Wood frames (likely solid/engineered wood); clear glass (glass_clear_float).  \nSpaces: Transitioned from indoor room to outdoor patio (open to sky).  \n\nImage 2: Same opening shown, displaying sliding glass doors\u2019 two panels; Marker 1 remains the lace curtain on the frame.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_042_r1Q1Z4BcV1o_O469",
+    "round": 8,
+    "marker": 2,
+    "text": "\n\nMarkers: 2 (carpet, textile, entryway floor, indoor); 3 (wooden ceiling, solid wood planks, interior); 5 (wooden wainscoting, engineered wood, indoor wall trim). Image 8 shows a wooden ceiling (engineered wood, planks, roof - mounted), glass window (clear float, interior - facing exterior), and orange siding (paint, exterior wall). OPENING: Single opening (yellow label) connecting indoor to outdoor/semi - outdoor (covered porch, then paved area). Spaces: Indoor room (wood walls, window, flower cabinet) \u2192 through OPENING \u2192 covered porch (brick pavers, wooden ceiling, exterior view) \u2192 outdoor paved area (interlocking stones, trees, vehicles).",
+    "hand": {
+     "marker": "present",
+     "type": "textile_soft",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_038_p5wJjkQkbXX_O597",
+    "round": 3,
+    "marker": 7,
+    "text": "\n\nMarker 7: Red marker on smooth white interior wall (plaster_cement, matte finish), indoors.  \nOPENING: Vertical opening (yellow label) in Image 2, marking transition between indoor and another space.  \nSpaces traversed: Indoor residential area (dining room, kitchen, area near the opening).",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_024_Uxmj2M2itWa_O12",
+    "round": 10,
+    "marker": 2,
+    "text": "\n\nMarkers:  \n1: Interior ceiling overhang (metal, smooth industrial appearance).  \n2: Indoor glazed ceramic tile floor (reflective, smooth).  \n3: Exterior/semi - outdoor concrete wall (rough texture, visible bolts).  \n6: Interior light - colored plaster - like wall (smooth).  \n7: Interior light - colored plaster - like wall (smooth).  \n8: Exterior - to - semi - outdoor large clear glass window pane (smooth, reflective).  \nOPENING: Doorframe (interior to semi - outdoor transition, trees/sky visible).  \nSpaces passed: Interior \u2192 semi - outdoor via OPENING; current space is semi - outdoor.",
+    "hand": {
+     "marker": "present",
+     "type": "ceramic_tile",
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_009_5ZKStnWn8Zo_O88",
+    "round": 2,
+    "marker": 3,
+    "text": "\n\nNotes: Walk begins in a bathroom with glass - block walls, a large mirror, white cabinetry, recessed ceiling lights, and glazed ceramic floor tiles \u2192 proceeds through the OPENING (an open doorway connecting indoor spaces) \u2192 enters an adjacent small room \u2192 then moves into a bedroom (Image 2). Markers: 1 (carpet, indoor, soft texture); 3 (ceiling surface, indoor, smooth finish); 7 (ceiling surface, indoor, smooth finish). Key surfaces: Glass blocks (textured, interior partition), reflective mirror (mounted, interior), painted aluminum/steel door frames (geometric pattern, interior), recessed ceiling lights (interior), glazed ceramic floor tiles (light, interior), carpet (indoor, soft), ceiling panels (smooth, indoor). The OPENING connects two indoor spaces.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_024_Uxmj2M2itWa_O12",
+    "round": 6,
+    "marker": 2,
+    "text": "\n\nMarkers:  \n1: Dark horizontal structural element (interior ceiling overhang above windows) \u2013 Metal (smooth, industrial appearance).  \n2: Indoor glazed ceramic tile floor (reflective, smooth).  \n6: Light - colored plaster - like wall (smooth, interior space).  \n7: Light - colored plaster - like wall (smooth, interior space).  \nOPENING: Doorframe connecting interior to semi - outdoor (trees and sky visible, marking interior - semi - outdoor transition).  \nSpaces passed: From interior to semi - outdoor through the OPENING.",
+    "hand": {
+     "marker": "present",
+     "type": "ceramic_tile",
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_003_1LXtFkjw3qL_O265",
+    "round": 4,
+    "marker": 8,
+    "text": "Image 1-4: Markers 1-3 (smooth matte doors/cabinets, likely plaster/gypsum, under roof); Image 4 adds markers 2 (red wall, smooth painted surface), 5 (grey wall near staircase, matte), 8 (white wall, matte, near stairs, under roof). OPENING: right-side door frame (not visible, labeled). Spaces: Interior corridor with peach/red/grey walls, staircase with black steps (marker 8), leading to OPENING. Materials: plaster/gypsum (walls/doors), ceramic tile (stairs). Lighting: soft, consistent. OPENING marks transition to outdoor/semi-outdoor space. No surfaces under sky yet.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_028_Vvot9Ly1tCj_O599",
+    "round": 11,
+    "marker": 4,
+    "text": "Image 1-2: Marker 2 (painted matte ceiling, under roof), Marker 3 (light oak hardwood floor, under roof), beige plaster wall. Image 3: Marker 2 (painted matte ceiling), grey curtains (textile) over frosted glass OPENING (indoor-outdoor), stone flagstone accent wall. Image 4: Marker 2/5 (painted matte ceilings), Marker 6 (painted concrete/metal outdoor column, smooth, open sky); OPENING: glass sliding doors to patio (concrete floor). Spaces: Living room \u2192 patio. Image 5: OPENING (glass sliding doors, frosted glass), patio stone floor, textile curtain. Markers 2/3/5 (indoor), 6 (outdoor). Image 6: Marker 6 (painted concrete/metal column), patio \u2192 outdoor water area (tiled pool, landscaped). Surfaces: Indoors (painted ceilings, hardwood, plaster); outdoors (painted columns, stone tiles, frosted glass OPENING). Image 8: OPENING (glass sliding doors) frames indoor (beige wall, spherical pendant lights, framed art) and outdoor (white smooth wall, potted plant with gravel). Markers 2/3/5 (indoor), 6 (outdoor). Spaces: Living room \u2192 patio. Image 11: Marker 1 (ceramic tile pool edge, smooth, open sky), Marker 4/8 (painted white windows, smooth, open sky), Marker 7 (painted white exterior wall, smooth, under roof); OPENING: sliding door entry (indoor-outdoor transition). Spaces: Patio",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_039_pRbA3pwrgk9_O406",
+    "round": 4,
+    "marker": 5,
+    "text": "Image 3-4: OPENING (glass sliding door with white curtain, transitioning to balcony with cityscape). Marker 2 (white plaster/gypsum_board wall, smooth matte, adjacent to balcony rail). Marker 3 (white paint_matte ceiling, smooth, under roof). Surfaces: walls (plaster), ceiling (paint_matte), sofas (textiles: gray/white, brown), cushions (textiles), rug (purple), wooden shelf (hardwood_oak), metal chairs (balcony), balcony rail (metal?), speakers (hardwood_oak), TV (glass_clear_float). Spaces: Living room \u2192 OPENING (transition to balcony/semi-outdoor). Marker 5 (Image 3) confirmed: white plaster wall under matte ceiling. No new materials beyond wood, plaster, textiles, glass, metal.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_054_vyrNrziPKCB_O927",
+    "round": 1,
+    "marker": 1,
+    "text": "OPENING: Glass door with black frame, leading from outdoor/indoor threshold.  \nMarker 1: Beige painted plaster wall (matte finish), interior space, under roof.  \nSpaces: Entryway with tiled floor (ceramic or concrete), adjacent hallway visible through door.  \nPiano (wooden) and shag rug (textile) noted but unmarked.  \nCeiling: Painted, recessed lighting.  \nWalls: Smooth, light beige, no visible texture.  \nFloor: Large, light-colored tiles, glossy finish.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_018_EDJbREhghzL_O5",
+    "round": 4,
+    "marker": 6,
+    "text": "OPENING: Glass sliding door (glass_clear_float), covered balcony.  \n- **Interior**: Hardwood floor (hardwood_maple, Marker 6, smooth, under roof), metal birdcage (steel), wooden table (hardwood_maple), fabric chairs (upholstery). Large window frames (painted wood/metal, smooth). Decorative lamp (metal base, glass shade with pattern, under roof).  \n- **Balcony**: Wicker furniture (synthetic/rattan), concrete/ceramic tiles, aluminum/steel railing, metal table/chairs, granite stone fountain, stone planters (granite), grass turf (under roof).  \n- **Spaces**: Indoors \u2192 balcony (semi-outdoor, covered).  \n- **Additional**: Scenic urban view (high-rises, trees, garden), glass table, dark-framed windows, patterned lampshade.  \n- **Markers**: 6 (hardwood floor), window frames (painted wood/metal), lamp base (steel), balcony tiles (concrete/ceramic).  \n- **Roof status**: All indoor/balcony elements under roof; balcony semi-outdoor.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_042_r1Q1Z4BcV1o_O469",
+    "round": 2,
+    "marker": 7,
+    "text": "Image 1:  \n- **2**: Carpet (dark, textured) on entryway floor (indoor, under roof).  \n- **5**: Wooden wall paneling (horizontal, light-toned, smooth) at lower wall (indoor, under roof).  \n- **7**: Window frame (wood, matching wall panels) with multi-paned glass (indoor, under roof).  \n- **OPENING**: Wooden door (partially open) leading to outdoor paved area (open to sky).  \n- **Spaces**: Entryway with wooden beams, bench, transition to outdoor via OPENING.  \n- **Roof**: Exposed wooden beams overhead (indoor); ceiling structure of parallel wooden slats (light, smooth, engineered wood).  \n- **Floor**: Tile near OPENING, carpet underfoot.  \n\nImage 2:  \n- **3**: Wooden ceiling beam (light, smooth, engineered wood) under roof (joists visible).  \n- Walls: White-painted surface (matte finish) adjacent to ceiling.  \n- Spaces: Continuation of entryway; no new areas.  \n- OPENING remains unchanged.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_018_EDJbREhghzL_O5",
+    "round": 5,
+    "marker": 5,
+    "text": "OPENING: Glass sliding door (glass_clear_float), covered balcony.  \n- **Interior**: Hardwood floor (hardwood_maple, Marker 6, smooth, under roof), painted wood/metal window frames, metal railing (stainless_steel), bookshelf (hardwood_maple, Marker 5, smooth, under roof), decorative lamp (metal base, glass shade), glass table, fabric chairs, coffered ceiling beam (engineered_wood, Marker 7, under roof).  \n- **Spaces**: Indoors \u2192 balcony (semi-outdoor, covered); current view shows a library/reading area (indoors, under roof).  \n- **Markers**: 5 (bookshelf), 6 (floor), 7 (ceiling beam), window frames (painted wood/metal), lamp base (steel), balcony tiles (concrete/ceramic).  \n- **Roof status**: All elements under roof; balcony semi-outdoor.  \n- **Additional**: Large windows, scenic urban view, framed artwork, striped upholstery.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_050_vyrNrziPKCB_O1335",
+    "round": 6,
+    "marker": 5,
+    "text": "**Updated Notes**:  \n- **2**: Ceiling (plaster_cement, beige, under roof).  \n- **4**: Indoor wall (plaster_cement, beige, under roof).  \n- **5**: Dumbbell rack (black plastic/rubber, white carpet, near OPENING).  \n- **6**: Machine base (aluminum, matte, under roof).  \n- **OPENING**: Black metal gate (stainless_steel, decorative swirls) in dark wood frame; leads to outdoor area with stone structure (stone_flagstone, stacked) and concrete floor, open to sky.  \n- **Walls**: Beige plaster (under roof), yellow painted walls in home gym.  \n- **Spaces**: Home gym (yellow walls, carpet) \u2192 outdoor via OPENING.  \n- **Outdoor elements**: Stone structure (circular, stacked flagstone), concrete floor.  \n- **New in Image 6**: Confirms OPENING\u2019s dark wood frame and stainless_steel gate details.",
+    "hand": {
+     "marker": "present",
+     "type": "plastic_rubber",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_003_1LXtFkjw3qL_O265",
+    "round": 6,
+    "marker": 1,
+    "text": "Image 1-6: Markers 1-3 (smooth matte doors/cabinets, likely plaster/gypsum, under roof); Marker 2 (red wall, smooth painted, under roof, near white switch); Marker 5 (grey wall near staircase, matte); Marker 8 (white wall near stairs, matte, under roof). OPENING: grey door frame (Image 5) and glass/steel structure (Image 6) transitioning to outdoor/semi-outdoor space. Spaces: Interior corridor (peach/red/grey walls, black steps, ceramic tile), leading to OPENING with metal beams and glass roof. Materials: plaster/gypsum (walls/doors), painted surfaces (red, grey, white walls), ceramic tile (stairs/floor), aluminum/steel (beams/frame), glass (roof). Marker 2 on red wall (Image 6) has a light fixture. OPENING shows partial sky exposure via glass roof. Lighting: soft (Image 1-5), natural (Image 6).",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_013_82sE5b5pLXE_O510",
+    "round": 10,
+    "marker": 8,
+    "text": "OPENING: glass door with hardwood frame (markers 2,4,8) to semi-outdoor (pool, cacti, circular windows). Spaces: dining/living (stone-tiled), piano (terracotta/marble-like floor), modern living (floor-to-ceiling windows, skylights), semi-outdoor (pool, potted plants). Markers: 1 (painted concrete column, under roof), 2 (wooden frame), 3 (painted ceiling, smooth), 4 (hardwood door frame, smooth), 5 (painted ceiling, smooth, under roof), 6 (wooden cabinet), 7 (light-colored smooth exterior wall, open sky), 8 (hardwood frame, smooth). Indoor surfaces under roof except OPENING\u2019s outdoor side. Marker 7 adjacent to pool, light hue, smooth finish. Marker 5 near ceiling light fixture. All glass and frames consistent with earlier notes. Semi-outdoor features curved wall, large planters.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_044_rPc6DW4iMge_O242",
+    "round": 6,
+    "marker": 5,
+    "text": "**Updated Notes:**  \n- **Marker 1**: Beige wall (smooth, matte), under roof (Image 5\u20136).  \n- **Marker 3**: Beige painted wall (smooth, matte), under roof (consistent).  \n- **Marker 5**: Dark hardwood floor (glossy), under roof (consistent).  \n- **Marker 6**: White ceiling (textured, recessed lighting), under roof (Image 6).  \n- **OPENING 1\u20134**: Glass doors (varied frames/handles) to balcony (marina view, outdoor furniture).  \n- **Spaces**: Living room (white walls, dark hardwood, sofa, fireplace, TV), balcony (tiled floor, water view), bedroom (white walls, dark hardwood, bed, nightstand, ceiling fan).  \n- **Additional**: Textured curtain (tree pattern) near OPENING 3; zebra-patterned cushions on sofa (Image 6).  \n- **Image 6**: Ceiling fan, recessed lighting, bed with gray upholstery, nightstand with lamp, open doorway to adjacent space.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_010_5ZKStnWn8Zo_O548",
+    "round": 7,
+    "marker": 5,
+    "text": "OPENING: White-framed glass door (glass_clear_float) to outdoor greenery/brick area. Adjacent sliding glass doors (glass_clear_float). Indoors: modern decor, pool table, wooden fireplace (hardwood_maple), gold chandelier, wainscoting. Outdoor: palm plants, brickwork. Threshold open to sky; surfaces under roof except OPENING.  \n\n1: Beige wall, smooth matte paint, under roof.  \n4: White sliding door frame, smooth matte finish, under roof.  \n5: White sliding door frame, smooth matte finish, under roof.  \n6: Light beige carpet (textile), soft, under roof near pool table.  \n7: Fireplace surround, dark stone_granite, smooth, under roof.  \n\nImage 5: Sliding doors adjacent to OPENING, modern room with large glass openings, pool table, wooden fireplace, gold chandelier, wainscoting. Outdoor area: palm plants, brickwork. Threshold open to sky.  \n\nImage 7: Sliding glass door (glass_clear_float) with white frame; reflections of palm trees visible. Indoors: pool table, archways, recessed lighting. Floor: polished beige tiles (ceramic_tile_glazed). Marker 5 on door frame (same as 4).",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": "non_reflective"
+    }
+   }
+  ],
+  "4242": [
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_053_vyrNrziPKCB_O87",
+    "round": 10,
+    "marker": 8,
+    "text": "\n\nWalk path: Indoor \u2192 Outdoor Balcony \u2192 Indoor (Fireplace room) \u2192 Indoor (Bedroom).\nMarkers:\n1: Yellow-painted interior wall.\n2: Black metal gate panel (part of OPENING).\n3: White ceiling.\n4: Light-colored concrete floor (under roof overhang).\n5: Large window (glass).\n6: Light-colored exterior stucco wall (under roof overhang).\n8: Light-colored carpeted floor.\nOPENING: Black metal gate with decorative swirls.",
+    "hand": {
+     "marker": "present",
+     "type": "textile_soft",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_026_Vvot9Ly1tCj_O23",
+    "round": 4,
+    "marker": 5,
+    "text": "\n\n- **Marker 3**: On the light-colored wall (plaster/paint) next to a window with a white frame (visible in Image 4, and previously noted in Images 1-3).  \n- **OPENING**: A large glass sliding door with a white frame, separating the current interior room from an adjacent space (visible in Images 1, 3, and 4).  \n- The space is an interior room under a roof, with light-colored plaster/painted walls. It contains a dark wooden dresser, a mirror with a black frame, a beige armchair, a plant, and a window with a white frame.",
+    "hand": {
+     "marker": "absent",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_012_5ZKStnWn8Zo_O180",
+    "round": 2,
+    "marker": 5,
+    "text": "\n\nMarker 4: On a white window frame (likely painted wood or metal), overlooking greenery. Marker 8: On the smooth, white painted ceiling (under a roof). Marker 5: On the beige carpeted flooring. OPENING: A glass-paneled door leading to an outdoor/semi-outdoor space with visible trees and a railing. The space is an indoor bedroom featuring carpeted flooring, a bed, and framed wall art.",
+    "hand": {
+     "marker": "present",
+     "type": "textile_soft",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_004_1LXtFkjw3qL_O162",
+    "round": 4,
+    "marker": 7,
+    "text": "\n\nMarker 3 is on a light blue/grey textured wall (plaster/render) in a covered indoor space, adjacent to the glass door OPENING.  \nMarker 6 is on light-colored wooden ceiling paneling (softwood/engineered wood) in a high-ceilinged indoor space under a roof.  \nMarker 7 is on a dark, glossy tiled floor (ceramic/porcelain) in an indoor space under a roof.  \nThe OPENING is a glass door frame leading from the interior space (with the blue wall) to an outdoor paved patio/courtyard area, which is covered by a roof structure with wooden beams and has a dark brick wall in the background.",
+    "hand": {
+     "marker": "present",
+     "type": "ceramic_tile",
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_041_qoiz87JEwZ2_O68",
+    "round": 5,
+    "marker": 6,
+    "text": "\n\n- Marker 7: Small circular marker on the ceiling surface near the wall trim (plaster/paint material, light color), under a roof.\n- Marker 8: Small circular marker on the dark wood door frame adjacent to the decorative glass panel (wood material, dark finish).\n- OPENING: Dark wood front door with a large oval glass window and decorative leaded glass side panels.\n- Space: Indoor entryway/hallway under a roof, characterized by patterned wallpaper and a ceiling light fixture.",
+    "hand": {
+     "marker": "absent",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_025_VFuaQ6m2Qom_O391",
+    "round": 2,
+    "marker": 4,
+    "text": "\n\n- Marker 1: On the ceiling (white, decorative molding).\n- Marker 8: On the wall (light-colored, near the opening).\n- Marker 7: On the left door frame (white).\n- Marker 4: On the right door frame (white).\n- OPENING: Large glass French doors with white frames, leading to an outdoor patio area.\n- Space: Indoor living room with furniture (sofas, chairs), chandelier, under roof.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_024_Uxmj2M2itWa_O12",
+    "round": 8,
+    "marker": 2,
+    "text": "\n\n- OPENING: Large glass sliding door/window leading to outdoor patio/kitchen with concrete walls and greenery.\n- Marker 1: On dark metal frame of large glass window, near top, under roof.\n- Marker 2: On indoor polished, reflective floor.\n- Marker 3: On exterior concrete wall (outdoor kitchen), light grey cast-in-place concrete with tie holes, under roof overhang.\n- Marker 6: On interior wall, smooth grey concrete-like/plaster finish, under roof.\n- Marker 7: On frosted/opaque glass interior partition, smooth finish.\n- Spaces: Interior living/bedroom area with large windows, dark cabinet, TV. Outdoor patio/kitchen with stainless steel cabinets, black countertop, grill, and concrete half-walls. View includes cactus and trees.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_021_PX4nDJXEHrG_O621",
+    "round": 11,
+    "marker": 1,
+    "text": "\n\nMarkers: 1 (ceiling, smooth white plaster, indoor), 2 (floor, dark wood/hardwood, indoor), 3 (glass pane in door frame), 4 (wall/ceiling, smooth white plaster, indoor), 5 (sky, open to sky), 6 (interior wall/ceiling junction, smooth white plaster, indoor), 8 (exterior wall, dark stucco texture, outdoor/covered).\n\nOPENING: White door frame with glass panels, separating the outdoor covered patio from the interior room.\n\nSpaces: The walk proceeds from the outdoor covered area (dark stucco walls, stone pavers) through the OPENING into an interior room (white walls, dark wood flooring, furnished with chair and desk). View is from the exterior looking into the room.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_018_EDJbREhghzL_O5",
+    "round": 9,
+    "marker": 3,
+    "text": "\n\n- OPENING: Large glass door with white frame, connecting indoor study to semi-outdoor balcony/patio.\n- Indoor space: Study/library with wood paneling, built-in bookcases. Wooden flooring (marker 6, wood). White plaster ceiling with molding (marker 2, plaster). Glass cabinet panel (marker 5, glass). Dark wood window frame (marker 7, wood).\n- Outdoor balcony/patio: Semi-outdoor, covered by roof. Paved stone flooring (marker 3, stone).",
+    "hand": {
+     "marker": "present",
+     "type": "stone",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_014_ARNzJeq3xxb_O310",
+    "round": 7,
+    "marker": 8,
+    "text": "\n\nMarker 1 is on the polished hardwood floor indoors. Marker 4 is on the white painted ceiling with a recessed light, indoors. Marker 7 is on a glass window on the right wall, indoors. Marker 8 is on a light-colored painted wall (plaster) to the right, indoors. The OPENING is a gray door with glass panels (interior side of the entry to the outdoor deck area). The walk passes through an enclosed interior hallway/living space with white walls, hardwood floors, recessed lighting, a beige sofa, and a large wall painting.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_031_ac26ZMwG7aT_O449",
+    "round": 11,
+    "marker": 4,
+    "text": "\n\n- Marker 1: Dark wood window frame (living room, under roof).\n- Marker 2: Smooth concrete floor (covered porch, under roof).\n- Marker 3: Blue window frame (exterior wall, light plaster finish).\n- Marker 4: Thick rustic wooden ceiling beam (living room, under roof).\n- Marker 6: Concrete/tile floor near OPENING (living room).\n- Marker 7: Light wood ceiling beams/paneling (covered porch, under roof).\n- Marker 8: Reflection of beige sofa in glass window (porch area, blue frame).\n- OPENING: Glass door with wooden frame (living room \u2192 covered porch).\n- Spaces: Living room (indoor) \u2192 Covered Porch (semi-outdoor). View of grassy yard.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_030_VzqfbhrpDEA_O1301",
+    "round": 11,
+    "marker": 3,
+    "text": "\n\n- **Marker 1**: Exterior window (clear glass, dark gray frame).\n- **Marker 2**: Interior wall (painted plaster), light beige/yellow.\n- **Marker 3**: Exterior eave/soffit (dark wood/painted).\n- **Marker 4**: Interior wall (painted plaster), light beige.\n- **Marker 5**: Exterior wall (smooth plaster/render), light beige.\n- **Marker 6**: Exterior wall (smooth painted plaster/render), white.\n- **Marker 8**: Interior ceiling (plaster with exposed dark wood beams).\n- **OPENING**: Doorway with dark gray frame, transitioning between interior hallway and exterior. Lantern light fixture on the wall.\n- **Space**: Indoor hallway/landing (dark wood handrail, black metal balusters, carpeted floor). Exterior entry area (smooth white plaster wall, lantern).",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_010_5ZKStnWn8Zo_O548",
+    "round": 8,
+    "marker": 6,
+    "text": "\nIn a game room/adjacent space, OPENING is the left-side sliding glass door (game room to outdoor patio). Marker 1: interior wall panel (painted engineered wood, matte, under roof). Marker 4: metal railing (steel, outdoor, open sky). Marker 5: door frame (painted metal, under roof). Marker 6: floor (light vinyl/carpet, under roof). Marker 7: fireplace surround (stone, under roof).",
+    "hand": {
+     "marker": "present",
+     "type": "plastic_rubber",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_013_82sE5b5pLXE_O510",
+    "round": 11,
+    "marker": 5,
+    "text": "\nSo far, walking through interior living/dining space. OPENING is glass sliding door to outdoor area. Marker 1: interior floor, stone tile, under roof. Marker 2: exterior window glass, clear, under roof. Marker 3: interior ceiling, smooth, under roof. Marker 4: exterior door frame (sliding door), wood, smooth, under roof. Marker 5: interior ceiling, smooth, under roof. Marker 6: interior wall, plaster/paint, smooth, under roof. Marker 7: exterior window glass, clear, under roof. Marker 8: exterior door frame (operable window), wood, smooth, under roof. Now near the sliding door opening, viewing exterior of door frames and glass.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_045_rPc6DW4iMge_O85",
+    "round": 5,
+    "marker": 4,
+    "text": "\nMarker 8: Wall-mounted fixture on interior wall, material unknown (plastic/metal), matte finish, indoors under roof. Marker 4: Glass panel of window (with grid), material glass_clear_float, clear, smooth, indoors under roof. OPENING: Large sliding glass door connecting indoor living space to outdoor patio with water view. Space passed through: Indoor living area to outdoor patio.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_017_D7N2EKCX4Sj_O9",
+    "round": 1,
+    "marker": 3,
+    "text": "\n<|begin_of_box|>Marker 2: Glass (clear float) on left glass door, transparent, under roof. Marker 3: Wood (hardwood) on right wall, natural finish, under roof. OPENING: Large glass door between indoor dining area and outdoor patio. Spaces: Started in indoor dining room, passed through opening to outdoor patio.<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_044_rPc6DW4iMge_O242",
+    "round": 1,
+    "marker": 3,
+    "text": "\n<|begin_of_box|>Opening: Glass door to outdoor space (right, leads to balcony).  \nMarker 3: Interior wall (painted, matte, gypsum/plaster, under roof).  \nMarker 5: Dark hardwood floor (polished, under roof).  \nSpace: Living room, moving toward opening to outdoor area.<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_038_p5wJjkQkbXX_O597",
+    "round": 6,
+    "marker": 1,
+    "text": "\nMarker 7: Glass prisms on light - colored wall (switch plate area), clear, under roof.  \nMarker 1: Ceiling (recessed light fixture), gypsum board with paint, under roof.  \nMarker 3: Table top (white side table), painted wood - like, under roof.  \nMarker 6: Window (left wall), glass_clear_float, under roof.  \nOPENING: Dark wood door between indoor spaces.  \nSpaces: Previously dining room, now in adjacent hallway/room near dark wood door, now in kitchen/living area with large glass opening to outdoor patio.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_043_rPc6DW4iMge_O220",
+    "round": 2,
+    "marker": 6,
+    "text": "\n<|begin_of_box|>Marker 2: wall (gypsum board), matte finish, indoor. Marker 4: wall (gypsum board), matte finish, indoor. Marker 1: ceiling light fixture (metal/plastic), indoor under roof. Marker 6: curtain (fabric upholstery), indoor. OPENING: doorway between hallway and living room. Spaces: Hallway \u2192 Living room via opening.<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "textile_soft",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_041_qoiz87JEwZ2_O68",
+    "round": 4,
+    "marker": 6,
+    "text": "\nMarker 5: Black metal rack bar (painted, indoor, under roof). Marker 6: Wooden door frame (natural finish, indoor, under roof). Marker 8: Wooden door frame (natural finish, indoor, under roof). Opening: Front door with glass panels. Spaces passed: None yet (still inside, approaching front door).",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_016_D7N2EKCX4Sj_O66",
+    "round": 10,
+    "marker": 7,
+    "text": "\nSo far: OPENING is glass door with wooden frame (indoor to outdoor patio). Marker 1: lace curtain (textile, white lace, indoor under roof). Marker 7: wooden beam (solid wood, natural finish, indoor under roof). Marker 8: wooden beam (solid wood, natural finish, under roof in covered entry). Marker 2: wall-mounted light fixture (metal/painted, on wooden log wall, under roof in covered entry). Marker 4: door handle (metal, on green door, outdoor patio under roof). Spaces: indoor dining area \u2192 glass door opening \u2192 outdoor patio (covered, under roof) looking toward interior.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_055_vyrNrziPKCB_O965",
+    "round": 4,
+    "marker": 1,
+    "text": "\nMarker 1: Wooden door (hardwood_oak, brown finish) on dresser, indoors, under roof.  \nMarker 2: Wall (gypsum_board, light beige, matte) on left wall, indoors, under roof.  \nMarker 4: Carpet (light patterned) on floor, indoors, under roof.  \nMarker 7: Ceiling (gypsum_board, white, smooth) above, indoors, under roof.  \nMarker 3: Glass door (glass_clear_float, dark frame) in opening, semi-outdoor transition, under roof.  \nOPENING: Doorway to the right (indoor to semi-outdoor space).  \nSpaces: Currently in a room with furniture, passing through the opening to another area.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_027_Vvot9Ly1tCj_O617",
+    "round": 9,
+    "marker": 3,
+    "text": "\nMarker 1: Wall (ceiling trim) with paint finish, under roof. Marker 3: Opening\u2019s lower frame (door frame bottom) with painted/wooden appearance, under roof. Marker 5: Glass table top (clear glass, smooth, under roof). Marker 7: Door handle (metal, circular, on glass door, under roof). Marker 8: Ceiling surface (ceiling trim/panel) with paint finish, under roof. OPENING: Doorway between indoor spaces. Spaces: Started in a room with white cabinets, entered dining area (second indoor space) through the opening.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_021_PX4nDJXEHrG_O621",
+    "round": 11,
+    "marker": 6,
+    "text": "\n\nMarkers:  \n1. Ceiling (indoor), gypsum_board, smooth, light - colored, under roof.  \n2. Floor (indoor), wood, dark, under roof.  \n3. Door (outdoor/semi - outdoor, via OPENING), wood + glass, smooth finish, glass panels, open to sky.  \n4. Ceiling (indoor), gypsum_board/smooth, light - colored, under roof; Wall (indoor), gypsum_board/smooth, light - colored, under roof.  \n5. Roof overhang edge, outdoor/semi - outdoor, open to sky.  \n6. Door (interior), wood, smooth finish, white trim, interior wall.  \n7. Floor (outdoor/semi - outdoor), stone tiles, under roof overhang.  \n8. Wall (exterior), paint_matte, gray.  \n\nOPENING: Connects indoor to outdoor/semi - outdoor.  \n\nSpaces passed: Indoor (Markers 1, 2, 4) \u2192 OPENING \u2192 outdoor/semi - outdoor (floor: stone tiles; walls: dark, paint_matte; window: glass_clear_float; under roof overhang, open to sky) \u2192 indoor (now includes Markers 6, 8).",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_046_sT4fr6TAbpF_O292",
+    "round": 4,
+    "marker": 4,
+    "text": "\n\nImage 1: Marker 1 = tempered glass on brown wooden door; Marker 2 = glazed ceramic tile (floor); Marker 4 = white gypsum board (wall); Marker 5 = engineered wood (screen frame); OPENING = large glass folding door (outdoor\u2192indoor); Space = indoor corridor (tiled floor, wooden doors, screen).  \nImage 2: Marker 1 = tempered glass insert on dark wood door; Marker 4 = white gypsum board (wall); OPENING = large glass folding door (indoor\u2192outdoor); Space = hallway (light tile floor) with open bathroom, closed door (Marker 1).  \nImage 3: Outdoor scene (white walls, column, black - framed glass door, concrete slab path, trimmed hedges, tropical trees). No numbered markers.  \nImage 4: OPENING = glass folding door (right, connects indoor to outdoor); Indoor floor = light stone tile; Outdoor = stone slab path, manicured hedges, palms, landscaped garden.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_021_PX4nDJXEHrG_O621",
+    "round": 4,
+    "marker": 4,
+    "text": "\n\nMarkers: 1 (ceiling, gypsum_board, smooth light - colored, indoor, under roof); 2 (floor, wood (dark), indoor, under roof); 3 (door, wood + glass, outdoor/semi - outdoor side via OPENING); 4 (ceiling then indoor wall, gypsum_board/smooth finish, light - colored, indoor, under roof). OPENING: connects indoor to outdoor/semi - outdoor. Spaces passed: Indoor (Markers 1,2,4) \u2192 OPENING \u2192 outdoor/semi - outdoor (Marker 3).",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_048_vyrNrziPKCB_O1054",
+    "round": 7,
+    "marker": 1,
+    "text": "\n\nMarkers:  \n1 (floor, interior; material=ceramic_tile_unglazed, appearance=natural stone - like tiles, near OPENING);  \n2 (wall, interior; color=light beige);  \n5 (floor, interior; material=ceramic_tile_glazed, appearance=light beige tiles);  \n6 (ceiling, interior, under roof; material=plaster_cement, finish=matte, appearance=solid light beige);  \n7 (column, natural stone, rough speckled; spaces passed=interior space with columns \u2192 pass through OPENING).  \n\nOPENING: single opening to outdoor/semi - outdoor space; spaces passed=interior dining area \u2192 interior space \u2192 interior space with columns \u2192 pass through OPENING \u2192 space in Image 4 \u2192 (Image 5: OPENING leads to outdoor area with pool, landscaping, mountains). Spaces passed sequence: interior dining area \u2192 interior space \u2192 interior space with columns \u2192 pass through OPENING \u2192 space in Image 4 \u2192 (Image 5: OPENING to outdoor).",
+    "hand": {
+     "marker": "present",
+     "type": "ceramic_tile",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_013_82sE5b5pLXE_O510",
+    "round": 9,
+    "marker": 6,
+    "text": "\n\nMarkers:  \n1 (floor, polished - sealed concrete, polished/smooth, under roof); 2 (window, glass curtain wall, clear/smooth); 3 (ceiling, plaster - cement, smooth/white, under roof); 5 (ceiling, plaster - cement, smooth/white, under roof); 6 (wall, plaster, smooth, under roof); 8 (door frame, wood [hardwood oak], polished/brown, vertical/hard, indoor; part of glass door connecting indoor to outdoor).  \nOPENING: Glass - paneled indoor - outdoor connections (linking indoor spaces to outdoor pool/plants, etc.).  \nSpaces: Indoor living/dining (curved white plaster walls, stone - tiled floor, fireplace, wooden furniture) \u2194 outdoor pool/potted cacti; second indoor living/dining (curved stacked white plaster walls, ceiling 3, floor 1, round table, tall lamps) \u2194 outdoor plants/steps; indoor living room (piano, angular chairs, ottomans, bookshelves, curved plaster walls, large windows) includes markers 2,3,6; indoor living room (angular furniture, patterned rug, curved plaster walls, large windows) includes Marker 8 (wooden door frame, connects to outdoor, exterior wall with light - colored blocks and potted plants visible).",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_023_SN83YJsR3w2_O1134",
+    "round": 1,
+    "marker": 5,
+    "text": "\n\nImage 1: Marker 1 (wooden panel, hardwood_oak, polished, dark - stained, decorative trim, indoors); Marker 5 (wooden frame, hardwood_oak, polished, ornate, indoors). OPENING: Interior doorway linking to the next space. The walk shifted from the initial room through the OPENING into the adjacent area.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_039_pRbA3pwrgk9_O406",
+    "round": 11,
+    "marker": 4,
+    "text": "\n\nMarkers:  \n1: Door frame (glass door), aluminum, smooth, under roof.  \n2: Interior wall (living room left), plaster, matte, under roof.  \n3: Ceiling, under roof.  \n4: Door handle (glass door), metal (stainless/aluminum), polished, under roof.  \n5: Interior wall (white), plaster, matte, under roof.  \n6: Ceiling (semi - outdoor balcony), plaster, matte, under roof.  \n7: Exterior wall (shingle siding), stone, matte, under roof.  \n8: Door (glass panel), glass, clear, under roof.  \n\nOPENING: Glass doors (curtain draped/closed; glass/open), connects indoor living room to semi - outdoor balcony.  \n\nSpaces passed: Indoor living room \u2192 through OPENING to semi - outdoor balcony.  \n\nImage 11: Modern interior (spiral staircase, living/kitchen area) with no visible numbered markers.",
+    "hand": {
+     "marker": "present",
+     "type": "metal",
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_038_p5wJjkQkbXX_O597",
+    "round": 1,
+    "marker": 7,
+    "text": "\n\nMarker 7: Red marker on a smooth white interior wall (material: plaster_cement, finish: matte), located indoors. Spaces traversed: Indoor residential space (dining room with wooden table, chandelier, adjacent kitchen area). OPENING: Not observed in this image.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_030_VzqfbhrpDEA_O1301",
+    "round": 7,
+    "marker": 2,
+    "text": "\n\nOPENING: Stained dark brown solid wood doors (indoor\u2013outdoor/semi - outdoor transition).  \nMarkers:  \n- 2: Light beige wall (plaster/gypsum board), indoor, near staircase and open doorway.  \n- 4: Light beige wall (plaster/gypsum board), indoor room.  \n- 5: Light - colored wall (plaster/stucco), adjacent to window frame, indoor (staircase/railing visible).  \n- 7: Clear float glass (white - framed cabinetry), indoor.  \nSpaces passed: Indoor hallway \u2192 area with cabinet and doors (toward OPENING) \u2192 area with staircase and console table (indoor) \u2192 area with staircase railing and open doorway (connecting to another indoor space).",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_018_EDJbREhghzL_O5",
+    "round": 6,
+    "marker": 6,
+    "text": "\n\nSpaces traversed: Indoor (wooden panel walls) \u2192 Covered patio \u2192 Indoor (wooden floor, marker 6: wood, matte finish, smooth, under roof) \u2192 Through OPENING (sliding glass doors) to balcony/patio \u2192 Indoor (glass windows: glass_clear_float, clear/translucent, wood frame, dark finish, smooth, under roof; upholstered chairs: fabric, patterned; metal chair outside: ceramic/stone, open to sky) \u2192 Indoor (Image 4: large glass windows, stained glass lamp) \u2192 Indoor (Image 5: wooden wall paneling (marker 5, wood, under roof); wooden window trim (marker 7, wood, under roof); glass windows, wood - framed; desk: wood; upholstered chair: striped fabric; lamps: stained glass + metal; framed artwork). Image 6: Marker 2 (ceiling, white plaster, smooth, under roof); Marker 5 (wooden bookshelf, wood, smooth, under roof); Marker 7 (wooden window trim, wood, smooth, under roof). OPENING: Sliding glass doors (two instances). Marker 6: Wood floor, matte, smooth, under roof.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_027_Vvot9Ly1tCj_O617",
+    "round": 6,
+    "marker": 3,
+    "text": "\n\nOPENING: Single doorway connects indoor space to outdoor area with a pool. Spaces traversed: Moved from one indoor space to another via the OPENING (accessing a space with an outdoor pool view); continued through indoor spaces including the dining area shown in Image 6.  \nMarkers:  \n1: Interior wall (near ceiling), material likely plaster/painted, finish matte, smooth appearance, under roof.  \n3: Door/door frame, wood material, smooth finish, light - toned appearance, under roof.  \n5: Glass dining table, material glass (clear float), finish clear, smooth appearance, under roof.  \n8: Ceiling, recessed light fixture, metallic - finished, under roof.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_008_2azQ1b91cZZ_O677",
+    "round": 8,
+    "marker": 1,
+    "text": "\n\nMarkers: 1 (window, glass_clear_float, wooden frame, indoors under roof); 4 (wall, plaster_cement, outdoors); 5 (ceiling beam, hardwood_oak, roof structure, indoors under roof); 7\u20138 (wall, plaster_cement, indoors under roof). OPENING: Single door/window with glass_clear_float & wooden frame, separating indoor & outdoor/semi - outdoor. Spaces: Indoor room \u2192 same room \u2192 through OPENING to outdoor/semi - outdoor. Materials in outdoor areas: metal (railing), clay roof tile, stone, vegetation, water, hillside.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_042_r1Q1Z4BcV1o_O469",
+    "round": 11,
+    "marker": 4,
+    "text": "**2**: Carpet (indoor). **3-4**: Engineered wood ceiling (under roof). **5**: Light wood wall paneling (indoor). **6**: Stone_flagstone/concrete porch floor (under roof). **8**: Engineered wood siding, smooth, red-orange (under roof). **1**: Interlocking concrete pavers (open, sky-exposed). **OPENING**: Glass door, wooden frame (to asphalt/greenery). **Spaces**: Entryway \u2192 larger room \u2192 covered porch \u2192 open parking. **Roof**: Exposed engineered wood beams (indoor), porch slats; decorative elements (Image 11). **Floor**: Carpet (indoor) \u2192 tile \u2192 stone_flagstone (porch) \u2192 interlocking pavers (open) \u2192 asphalt (parking). **Additional**: Orange walls, stone veneer base, black pendant light, string lights on ceiling beams, greenery visible outside, open parking/garden beyond OPENING. **Image 11 notes**: Red-orange wall panels, stone base, paved open area (1), wooden beams with wire decor.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_056_wc2JMjhGNzB_O53",
+    "round": 11,
+    "marker": 3,
+    "text": "Image 1-11: OPENING (dark blue metal, under roof). Marker 1: glossy white floor (marble/concrete, under roof). Marker 2: blue metal door frame (OPENING). Marker 3/4: cream smooth walls (plaster/paint, under roof). Marker 5: beige smooth wall (plaster/paint, under roof overhang). Marker 6: light stone floor (exterior, under roof). Marker 7: brown clay tile overhang (under roof). Spaces: Exterior entryway \u2192 OPENING \u2192 interior living area (arched windows, columns, under roof). Exterior courtyard (potted plants in rust/Blue pots, scattered petals, wall-mounted lanterns, under roof) \u2192 OPENING \u2192 interior. All surfaces under roof; no open sky.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_028_Vvot9Ly1tCj_O599",
+    "round": 8,
+    "marker": 2,
+    "text": "Image 1-2: Marker 2 (painted matte ceiling, under roof), Marker 3 (light oak hardwood floor, smooth, under roof), beige plaster wall. Image 3: Marker 2 (painted matte ceiling), grey curtains (textile) over frosted glass OPENING (indoor-outdoor), stone flagstone accent wall. Image 4: Marker 2/5 (painted matte ceilings), Marker 6 (painted concrete/metal outdoor column, smooth, open sky); OPENING: glass sliding doors to patio (concrete floor). Spaces: Living room \u2192 patio. Image 5: OPENING (glass sliding doors, frosted glass), patio stone floor, textile curtain. Markers 2/3/5 (indoor), 6 (outdoor). Image 6: Marker 6 (painted concrete/metal column), patio \u2192 outdoor water area (tiled pool, landscaped). Surfaces: Indoors (painted ceilings, hardwood, plaster); outdoors (painted columns, stone tiles, frosted glass OPENING). Image 8: OPENING (glass sliding doors) frames indoor (beige wall, spherical pendant lights, framed art) and outdoor (white smooth wall, potted plant with gravel). Markers 2/3/5 (indoor), 6 (outdoor). Spaces: Living room \u2192 patio \u2192 water area. Materials: glass, painted concrete, hardwood, plaster, stone flagstone.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_028_Vvot9Ly1tCj_O599",
+    "round": 11,
+    "marker": 7,
+    "text": "Image 1-2: Marker 2 (painted matte ceiling, under roof), Marker 3 (light oak hardwood floor, under roof), beige plaster wall. Image 3: Marker 2 (painted matte ceiling), grey curtains (textile) over frosted glass OPENING (indoor-outdoor), stone flagstone accent wall. Image 4: Marker 2/5 (painted matte ceilings), Marker 6 (painted concrete/metal outdoor column, smooth, open sky); OPENING: glass sliding doors to patio (concrete floor). Spaces: Living room \u2192 patio. Image 5: OPENING (glass sliding doors, frosted glass), patio stone floor, textile curtain. Markers 2/3/5 (indoor), 6 (outdoor). Image 6: Marker 6 (painted concrete/metal column), patio \u2192 outdoor water area (tiled pool, landscaped). Surfaces: Indoors (painted ceilings, hardwood, plaster); outdoors (painted columns, stone tiles, frosted glass OPENING). Image 8: OPENING (glass sliding doors) frames indoor (beige wall, spherical pendant lights, framed art) and outdoor (white smooth wall, potted plant with gravel). Markers 2/3/5 (indoor), 6 (outdoor). Spaces: Living room \u2192 patio. Image 11: Marker 1 (ceramic tile pool edge, smooth, open sky), Marker 4/8 (painted white windows, smooth, open sky), Marker 7 (painted white exterior wall, smooth, under roof); OPENING: sliding door entry (indoor-outdoor transition). Spaces: Patio",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_016_D7N2EKCX4Sj_O66",
+    "round": 8,
+    "marker": 5,
+    "text": "OPENING: Glass door (clear, engineered_hardwood_oak frame) to semi-outdoor patio.  \n1: White lace curtain (textile_fabric_upholstery) on interior glass.  \n5: Textured hardwood_oak wall (natural finish), indoors.  \n6: Blue patterned carpet (textile_carpet), indoor floor.  \n7: Exposed hardwood_oak beam (natural finish), indoors.  \n8: Wooden beam (softwood_pine, weathered finish), semi-outdoor under roof.  \n9: Concrete floor (concrete_cast_in_place), semi-outdoor patio.  \n10: Metal chairs/tables, wooden swing set (tropical_hardwood_ipe?), stone fire pit (stone_flagstone), semi-outdoor (under roof).  \nSpaces: Indoors (dining area, wooden beams, stone fireplace) \u2192 semi-outdoor patio (wooden walls, concrete, metal, stone) \u2192 open outdoor area (grass, trees). Surfaces: Indoors (textile, wood) \u2192 semi-outdoor (wood, metal, concrete, stone) \u2192 outdoor (vegetation).  \nImage 8: Semi-outdoor wooden beam (softwood_pine) adjacent to glass door (1) with birdhouse, lantern, and electrical boxes; under roof with metal ceiling structure (stainless_steel).",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_016_D7N2EKCX4Sj_O66",
+    "round": 5,
+    "marker": 1,
+    "text": "OPENING: Glass door (clear, engineered_hardwood_oak frame) to semi-outdoor patio (ceramic_tile_glazed flooring, under roof).  \n1: White lace curtain (textile_fabric_upholstery) on interior glass.  \n5: Textured hardwood_oak wall (natural finish), indoors.  \n6: Blue patterned carpet (textile_carpet), indoor floor.  \n7: Exposed hardwood_oak beam (natural finish), indoors, under roof.  \nImage 5: Indoors features dark ceiling with exposed beams, string lights, and a dining table. Patio has outdoor furniture (metal chairs, tables), a ladder, and planters; greenery visible beyond. Spaces: Indoors (dining area, wooden beams, stone fireplace) \u2192 semi-outdoor patio (tiled, sheltered). All surfaces under roof; no sky exposure.",
+    "hand": {
+     "marker": "present",
+     "type": "textile_soft",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_009_5ZKStnWn8Zo_O88",
+    "round": 10,
+    "marker": 7,
+    "text": "Image 10: Covered balcony (plaster ceiling, marker 6; exterior wall, marker 4). Markers: 1 (fabric, indoor cushion), 2 (metal, exterior wall-mounted light), 4 (plaster, exterior wall under roof), 6 (plaster, ceiling under roof). OPENING: dark wood door with glass (semi-outdoor, matches Image7). Spaces: bedroom \u2192 balcony \u2192 exterior. Materials: wood/MDF, glass, stone, gypsum, fabric, plaster, metal, dark wood, clay, stone, plaster. Previous markers: 3/5 (plaster, under roof), 7 (gypsum, indoor), 8 (stone, exterior floor). OPENING(s): Image1 (indoor), 3-7 (semi-outdoor transitions), 8 (exterior entry). Spaces: bathroom \u2192 bedroom \u2192 balcony \u2192 living area \u2192 bedroom \u2192 exterior \u2192 balcony.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_040_q9vSo1VnCiC_O234",
+    "round": 10,
+    "marker": 2,
+    "text": "OPENING: Large glass sliding door, stainless_steel frame, connects indoor living room to outdoor dining area. 1: Beige plaster (plaster_cement) wall under roof. 2: Exposed hardwood_oak beams. 3: Stainless_steel door frame. 4: Palm tree (vegetation) under wooden pergola roof; dense shrub (vegetation) near pool. 5: Polished gray stone/concrete floor. 6: Beige fabric curtain. 7: Hardwood_oak pergola beams. 8: Terracotta ceramic tiles, swimming pool (water_surface), stainless_steel handrail, hardwood_oak pergola column, beige stucco wall, terracotta pot (ceramic) with potted plant. 9: Beige concrete block, potted plant (vegetation), palm trees, ocean view. 10: Beige plaster wall under wooden roof, terracotta ceramic planter (potted plant), palm trees (vegetation) under open sky, terracotta tiles (floor), metal lantern, woven_bamboo_panel ceiling. Spaces: Indoors \u2192 OPENING \u2192 outdoor dining area (terracotta tiles, pool, pergola) \u2192 beachfront terrace (concrete, ceramic, vegetation, ocean) \u2192 covered patio (plaster, tiles, vegetation, bamboo ceiling). Materials: wood (beams, pergola, bamboo), plaster (walls), stone/concrete (floor, block), metal (door frame, handrail, lantern), ceramic tile (outdoor), fabric (curtain, towels), vegetation (palm, shrubs, potted plant), textile (towels), ceramic (planter,",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_027_Vvot9Ly1tCj_O617",
+    "round": 9,
+    "marker": 5,
+    "text": "**Updated Notes:**  \n- **1**: Upper wall (plaster/gypsum, smooth, beige, indoor).  \n- **3**: Door threshold (metal/stone, dark, linear, indoor-to-outdoor transition).  \n- **5**: Dining table (glass, clear, reflective, rectangular; metal frame, modern design; indoor).  \n- **6**: Chandelier (metal/glass, intricate, modern, pinkish spherical; ceiling light fixture).  \n- **7**: Glass door (clear, white metal frame, smooth, indoor-to-outdoor transition; aligns with OPENING).  \n- **8**: Ceiling (plaster/gypsum, smooth, light beige; pendant/chandelier lights).  \n- **OPENING**: Glass door (clear, white metal frame, opens outward; connects to outdoor pool area open to sky).  \n- **Spaces**: Indoors (hallway \u2192 dining area [glass table, beige chairs, textured accent wall, TV, gray curtains] \u2192 living area [glass coffee table, upholstered chairs, mirrored wall, chandelier, polished stone floor] \u2192 outdoor via OPENING [unobstructed sky, pool area]).  \n- **Notes**: Marker 7 (glass door) confirmed as OPENING; adjacent dining space visible through door. Floor mat with \"PGI HOMES\" branding at threshold. Living area features layered textiles and large windows.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": "reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_026_Vvot9Ly1tCj_O23",
+    "round": 4,
+    "marker": 3,
+    "text": "OPENING: Sliding glass door (glass_clear_float, white frame, indoor-outdoor transition).  \nMarker 3: Vertical wall beside window (plaster/gypsum_board, smooth matte, near window with vertical blinds).  \nMarker 5: Glass door surface (reflective, metal handle).  \nSpaces: Entryway \u2192 living area (large mirror with dark hardwood/engineered_wood frame, dark dresser, cream chair, potted plant, ceramic_tile_glazed floor); bedroom visible through initial door.  \nWalls: Light plaster/gypsum, smooth.  \nFloor: Ceramic_tile_glazed.  \nRoof: Recessed lighting, modern chandelier (metal frame).  \nMirror: Dark hardwood/engineered_wood frame, reflects cream walls.  \nLamp: Cylindrical painted metal shade (matte).  \nWindow: Vertical fabric blinds, white frames, potted plant nearby.  \nOPENING in Image 4 confirms outdoor transition; decor (dresser, chair, plant) consistent.  \nMarker 3 adjacent to window, no sky exposure.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_034_e9zR4mvMWw7_O142",
+    "round": 4,
+    "marker": 7,
+    "text": "- **1**: Beige painted wall (smooth, corner, interior).  \n- **3**: White ceiling (smooth, recessed lights, under roof).  \n- **7**: Light hardwood floor (polished, under roof).  \n- **OPENING**: Glass sliding door (clear glass, metal frame), leads to balcony with pool, open sky.  \n- **Spaces**: Dining area, kitchen with island (white countertop), bar stools (wooden seats, metal legs), living area with TV.  \n- **Materials**: Beige walls, hardwood floor, glass, metal, wood (stools), painted concrete counter, smooth plaster.  \n- **Roof coverage**: Ceiling and floor under roof; OPENING open to sky.  \n- **Marker 1**: Confirmed on interior wall, adjacent to kitchen and living space.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": "reflective"
+    }
+   }
+  ],
+  "99": [
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_025_VFuaQ6m2Qom_O391",
+    "round": 9,
+    "marker": 8,
+    "text": "\n\n- Marker 1: Indoor ceiling (white, decorative molding) \u2013 under roof.\n- Marker 3: Vertical wall/column surface (light-colored, smooth, possibly stone or plaster finish) \u2013 central pillar between glass doors.\n- Marker 5: Vertical wall/column surface (yellowish-cream, smooth finish) \u2013 adjacent to glass door.\n- Marker 7: Left door frame (white) \u2013 part of opening structure.\n- Marker 4: Right door frame (white) \u2013 part of glass door structure.\n- Marker 8: Indoor wall (light-colored, smooth finish) \u2013 near opening.\n- OPENING: Large glass French doors/arch leading to an outdoor covered patio.\n- Space: Indoor living room (with white furniture, fireplace, chandelier) opens to a covered patio with stone paving, outdoor seating, and a swimming pool.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_024_Uxmj2M2itWa_O12",
+    "round": 8,
+    "marker": 6,
+    "text": "\n\n- OPENING: Large glass sliding door/window leading to outdoor patio/kitchen with concrete walls and greenery.\n- Marker 1: On dark metal frame of large glass window, near top, under roof.\n- Marker 2: On indoor polished, reflective floor.\n- Marker 3: On exterior concrete wall (outdoor kitchen), light grey cast-in-place concrete with tie holes, under roof overhang.\n- Marker 6: On interior wall, smooth grey concrete-like/plaster finish, under roof.\n- Marker 7: On frosted/opaque glass interior partition, smooth finish.\n- Spaces: Interior living/bedroom area with large windows, dark cabinet, TV. Outdoor patio/kitchen with stainless steel cabinets, black countertop, grill, and concrete half-walls. View includes cactus and trees.",
+    "hand": {
+     "marker": "present",
+     "type": "concrete_cement",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_015_D7N2EKCX4Sj_O628",
+    "round": 4,
+    "marker": 5,
+    "text": "\n\nMarker 1: Wall surface, light paint finish, indoor (right side of room, near framed artwork).  \nMarker 3: Ceiling surface, white/plaster finish, indoor (under roof, with recessed lighting).  \nMarker 7: Glass panel of the OPENING (wooden-framed glass door), clear glass, leads to outdoor balcony/deck.  \nOPENING: Wooden-framed glass door connecting the indoor room (with curtains, wall sconces, and recessed ceiling lights) to an outdoor deck area with visible greenery.  \nThe indoor space features light-painted walls, a plastered ceiling, and fabric curtains framing the glass door opening to the exterior.",
+    "hand": {
+     "marker": "absent",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_040_q9vSo1VnCiC_O234",
+    "round": 7,
+    "marker": 2,
+    "text": "\n\nMarker 1: Wall surface (plaster/paint), indoor.\nMarker 2: Ceiling surface (wooden beams), indoor, under roof.\nMarker 5: Floor surface (dark tile/stone), indoor.\nMarker 6: Curtain (white fabric), indoor, near the opening.\nMarker 7: Ceiling surface (wooden slats/beams), outdoor patio, under pergola roof.\nMarker 3: Roof edge/beam (wood/metal), outdoor patio structure.\nMarker 4: Wall/planter surface (white plaster/paint), outdoor, near pool.\nOPENING: Large glass sliding door frame leading to the outdoor patio.\nSpace: Indoor living room with wooden ceiling beams and white curtains, transitioning through the glass sliding door to a covered outdoor patio with terracotta tiles, wooden support posts, and a pergola roof. Outdoor view includes pool and sea.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_014_ARNzJeq3xxb_O310",
+    "round": 4,
+    "marker": 7,
+    "text": "\n\nMarker 1 is on the polished hardwood floor indoors. Marker 4 is on the white painted ceiling with a recessed light, indoors. Marker 7 is on a glass window on the right wall, indoors. Marker 8 is on a light-colored painted wall (plaster) to the left, indoors. The OPENING is a large glass door leading to an outdoor deck area with wooden flooring. The walk is through an enclosed interior hallway/living space.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "minicpmv47_35b_a3b_fp8",
+    "episode": "scene_016_D7N2EKCX4Sj_O66",
+    "round": 8,
+    "marker": 8,
+    "text": "\n\n- OPENING: Wooden-framed glass door (softwood_pine) leading to covered patio.\n- Marker 1: On white lace curtain (fabric), on the glass door.\n- Marker 5: On yellow-painted interior wall (plaster/gypsum with paint).\n- Marker 6: On blue patterned carpet (textile), floor of dining hall.\n- Marker 7: On a wooden beam/post (softwood_pine).\n- Marker 8: On a rough-sawn wooden post/beam (softwood_pine), adjacent to the glass door frame on the exterior/covered patio side.\n- Walkthrough: Interior dining hall -> Covered patio (light blue/white tiled floor, dark metal ceiling, string lights) -> Outdoor concrete area with bench.\n- Image 8 view: Exterior wooden siding wall (softwood_pine) with lantern and birdhouse, next to the glass door. View out to patio bench.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_043_rPc6DW4iMge_O220",
+    "round": 10,
+    "marker": 2,
+    "text": "\nMarker 1: ceiling light fixture (metal/plastic), indoor under roof. Marker 2: wall (gypsum board), matte finish, indoor. Marker 4: wall (gypsum board), matte finish, indoor. Marker 6: curtain (fabric upholstery), indoor. Marker 3: ceiling (gypsum board), matte finish, indoor. Marker 7: wall (gypsum board), matte finish, indoor. OPENING: large glass sliding door (balcony/living room). Spaces: Hallway \u2192 Living room \u2192 Balcony (current).",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_044_rPc6DW4iMge_O242",
+    "round": 7,
+    "marker": 3,
+    "text": "\nOpening: Glass door (patterned frosted glass) to outdoor space (balcony), under roof.  \nMarker 1: Window (frosted glass with brown shade, under roof).  \nMarker 3: Interior wall (painted matte gypsum/plaster, under roof).  \nMarker 4: Interior wall (painted matte, under roof).  \nMarker 5: Dark hardwood floor (polished, under roof).  \nMarker 6: Ceiling (painted matte gypsum/plaster, under roof).  \nSpaces: Living room \u2192 Bedroom.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_034_e9zR4mvMWw7_O142",
+    "round": 1,
+    "marker": 3,
+    "text": "\n<|begin_of_box|>Marker 3: Ceiling surface, gypsum board, white, smooth, under roof. Marker 5: Wall painting (artwork), paint on canvas, decorative, indoor. Marker 7: Floor, timber decking, smooth, under roof. OPENING: Sliding glass door (glass, clear, framed) between dining room and outdoor space. Currently in dining room, approaching the opening.<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_009_5ZKStnWn8Zo_O88",
+    "round": 2,
+    "marker": 3,
+    "text": "\nYou are now in the bedroom, having passed through the doorway (OPENING) from the bathroom. Spaces: bathroom, bedroom. Marker 1: carpet (fabric_upholstery) on floor, under roof (bedroom). Marker 2: open door with glass (glass_frosted, metal geometric trim, under roof) (bathroom). Marker 3: ceiling (gypsum_board) in bedroom, under roof. Marker 7: ceiling (gypsum_board) in bathroom, under roof.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_056_wc2JMjhGNzB_O53",
+    "round": 8,
+    "marker": 2,
+    "text": "\nMarker 1: Floor (right lower), polished sealed concrete, shiny, indoor under roof. Marker 2: Door frame/iron grille (right), metal, decorative, indoor under roof. Marker 3: Wall (left lower), painted plaster, matte, indoor under roof. Marker 4: Wall sconce (left wall), metal fixture, mounted on wall, indoor. Marker 8: Ceiling (upper left), painted plaster, indoor under roof. OPENING: Arched entry door with decorative iron grille, connects foyer to exterior. Spaces: Foyer with high ceiling, chandelier; now in large living area with columns, arched openings, polished floors.",
+    "hand": {
+     "marker": "present",
+     "type": "metal",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "glm46v_flash",
+    "episode": "scene_041_qoiz87JEwZ2_O68",
+    "round": 1,
+    "marker": 5,
+    "text": "\n<|begin_of_box|>Marker 5: Black metal rack bar (painted, indoor, under roof). Marker 6: Wooden door frame (natural finish, indoor, under roof). No openings passed yet.<|end_of_box|>",
+    "hand": {
+     "marker": "present",
+     "type": "metal",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_048_vyrNrziPKCB_O1054",
+    "round": 10,
+    "marker": 8,
+    "text": "\n\nMarkers: 1 (floor, interior; ceramic_tile_unglazed, natural stone - like tiles, near OPENING); 2 (wall, interior; light beige); 5 (floor, interior; ceramic_tile_glazed, light beige tiles); 6 (ceiling, interior, under roof; plaster_cement, matte, solid light beige); 7 (column, natural stone, rough speckled); 8 (wall, interior; light beige). OPENING: single opening to outdoor/semi - outdoor space; spaces passed = interior dining area \u2192 interior space \u2192 interior space with columns \u2192 pass through OPENING \u2192 Image 4 \u2192 Image 5 (OPENING leads to outdoor area with pool, landscaping, mountains) \u2192 Image 8 (interior wall near opening) \u2192 Image 9 (marker 8 on interior wall, light beige) \u2192 Image 10 (outdoor porch with tiled floor, ceiling fans, doors/windows; marker 8 on interior - facing wall, light beige).",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_054_vyrNrziPKCB_O927",
+    "round": 11,
+    "marker": 4,
+    "text": "\n\nOPENING: Sliding glass doors (black frame) connect indoor home office to outdoor patio. Spaces traversed: Indoor hallway \u2192 tiled indoor area \u2192 home office \u2192 patio \u2192 hallway (bookshelf, thermostat, wall - mounted light).  \n\nMarkers:  \n2: Floor, light - hued tiled stone (smooth, under roof).  \n3: Floor, light - hued tiled stone (smooth, under roof).  \n4: Door, dark wood (panelled, closed, under roof).  \n5: Ceiling, beige painted drywall (smooth, under roof).  \n6: Wall, off - white painted plaster (smooth, under roof).",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_048_vyrNrziPKCB_O1054",
+    "round": 8,
+    "marker": 2,
+    "text": "\n\nMarkers:  \n1 (floor, interior; ceramic_tile_unglazed, natural stone - like tiles, near OPENING);  \n2 (wall, interior; light beige);  \n5 (floor, interior; ceramic_tile_glazed, light beige tiles);  \n6 (ceiling, interior, under roof; plaster_cement, matte, solid light beige);  \n7 (column, natural stone, rough speckled; spaces passed = interior dining area \u2192 interior space \u2192 interior space with columns \u2192 pass through OPENING);  \n8 (wall, interior; light beige).  \n\nOPENING: single opening to outdoor/semi - outdoor space; spaces passed = interior dining area \u2192 interior space \u2192 interior space with columns \u2192 pass through OPENING \u2192 space in Image 4 \u2192 (Image 5: OPENING leads to outdoor area with pool, landscaping, mountains) \u2192 Image 8 (interior wall near opening).",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_024_Uxmj2M2itWa_O12",
+    "round": 5,
+    "marker": 7,
+    "text": "\n\nMarkers:  \n1: Dark horizontal structural element (above windows, part of interior ceiling overhang) \u2013 Likely metal (e.g., aluminum), solid, smooth finish, industrial appearance.  \n2: Indoor ceramic - glazed tiled floor (reflective, smooth) \u2013 Image 1.  \n6: Light - colored plaster - like wall, smooth \u2013 Image 3.  \n7: Light - colored plaster - like wall, smooth \u2013 Image 1 & 2.  \nOPENING: Doorframe connecting interior to semi - outdoor (trees, sky visible) \u2013 transition from interior to semi - outdoor.  \nSpaces passed: From interior to semi - outdoor through the OPENING.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_050_vyrNrziPKCB_O1335",
+    "round": 4,
+    "marker": 5,
+    "text": "\n\nSpaces traversed: gym \u2192 OPENING (ornate iron scrollwork + glass door) \u2192 living area.  \nMarkers:  \n- 2: Ceiling (gypsum board, light - colored, under roof).  \n- 5: Fitness equipment surface (black - coated).  \n- 6: Carpeted floor.  \nOPENING: Single door with ornate iron scrollwork and glass panel, connects indoor gym to exterior patio. Exterior view through OPENING includes light - colored walls, mounted TV, light switches, gym equipment near door, stone - paved patio, secondary glass door, wall sconce, and electrical outlets/switches.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "ovis25_9b",
+    "episode": "scene_025_VFuaQ6m2Qom_O391",
+    "round": 1,
+    "marker": 8,
+    "text": "\n\nImage 1: Marker 1 (ceiling, indoor); Marker 8 (wall near window, indoor). OPENING: French glass doors connect indoor living room (sofas, piano, chandelier) to outdoor patio (seating, plants, covered). Spaces traversed: Indoor living room \u2192 Outdoor patio via OPENING.",
+    "hand": {
+     "marker": "present",
+     "type": null,
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_052_vyrNrziPKCB_O20",
+    "round": 7,
+    "marker": 6,
+    "text": "OPENING: Glass door (black frame) to covered balcony (ornate metal railing, roof overhead); partially open to sky.  \n2: Rectangular mirror (glass, black frame, matte) on beige plaster wall (indoor).  \n6: Narrow window (glass, black frame) on exterior beige plaster wall (adjacent to door, open to sky).  \n7: Beige wall-mounted light fixture (metal, matte) on indoor plaster wall.  \n8: Door handle/lock (metal, black) on glass door frame.  \nBalcony: Herringbone-patterned stone tile floor, ornate metal railing, outdoor view (hills, sky).  \nAdjacent room: Mustard-yellow walls, floor lamp (metal, matte), two small windows.  \nIndoor walls: Beige plaster (corridor) \u2192 mustard-yellow (adjacent room).  \nFloor: Speckled carpet (corridor); stone tiles (balcony).  \nSpaces: Indoor corridor \u2192 staircase \u2192 covered balcony \u2192 adjacent room.  \nMaterials: Glass (door/window/mirror), metal (frames/railing/handle/sconces/lamp), plaster (walls), stone tiles (balcony), carpet (indoor).  \nOPENING connects corridor to covered balcony (roof-enclosed, sky-exposed); balcony transitions to adjacent room with yellow walls and natural light from windows.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_038_p5wJjkQkbXX_O597",
+    "round": 5,
+    "marker": 7,
+    "text": "Image 1: Marker 7 (glass_clear_float, chandelier). Dining/kitchen (marble countertops, wooden cabinets).  \nImage 2-4: Marker 7 (plaster_cement, matte, under roof). OPENING: hardwood_maple door (dining \u2192 hallway). Spaces: dining/kitchen \u2192 hallway \u2192 outdoor (via glass).  \nImage 5: Marker 7 (plaster_cement, matte, under roof). Living/kitchen area: marble countertops (stone_marble), dark wood cabinets (hardwood_oak), light wood floor (wood). Recessed ceiling, glass door to outdoor (not OPENING). Wall clock, wicker seating visible outside. Spaces: dining/kitchen \u2192 hallway \u2192 outdoor \u2192 living/kitchen. All white walls (plaster_cement, matte, under roof). OPENING remains hardwood_maple door.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_022_PX4nDJXEHrG_O995",
+    "round": 9,
+    "marker": 7,
+    "text": "OPENING: glass sliding door, metal frame, clear glass, indoor-outdoor.  \nMarkers:  \n1: Ceiling edge (white, under roof).  \n3: Dark gray vertical wall.  \n4: Ceiling edge (painted matte gray, under roof).  \n5: Dark brown wooden wall (hardwood_oak, horizontal panels).  \n6: White ceiling (recessed lights, under roof; ceiling fan present).  \n7: Round mirror on wooden wall (hardwood_oak).  \n\nSpaces: living area \u2192 balcony \u2192 bedroom.  \n\nDetails:  \n- **Living area**: hardwood_oak wall, gray sofa, polished concrete floor.  \n- **Balcony**: metal railing, white floor, wicker chair, ocean view.  \n- **Bedroom**: dark gray wall (marker 3), white ceiling (marker 1), white floor, dark green rug, tufted bed, nightstands, lamps, gray sofa, artwork.  \n- **Flooring**: polished concrete (living), white (balcony, bedroom), marble (hallway).  \n- **New in Image 9**: bedroom with dark gray wall, white ceiling, white floor, dark green rug, modern furnishings.",
+    "hand": {
+     "marker": "present",
+     "type": "glass",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_008_2azQ1b91cZZ_O677",
+    "round": 10,
+    "marker": 3,
+    "text": "**Markers**:  \n1: window frame (engineered_wood), glass (glass_clear_float), smooth, under roof.  \n2: ceiling beam (hardwood_oak, polished), under roof.  \n3: door frame (engineered_wood), glass_clear_float door, metal handle, semi-outdoor.  \n4: wall (plaster_cement), smooth, beige, under roof.  \n5: ceiling beam (hardwood_oak, polished), under roof.  \n6: floor (ceramic_tile_glazed, terracotta, patterned), semi-outdoor, under roof.  \n7: rug (textile, patterned), under roof.  \n8: wall base (paint_semigloss), smooth, under roof.  \n\n**OPENING**: glass_clear_float door with wooden frame, metal handle (Image4), leading to balcony (semi-outdoor).  \n\n**Spaces**:  \n- Entry hall: hardwood_oak beams, hardwood floor, plaster/painted_concrete fireplace mantel.  \n- Main living area: hardwood_oak beams, beige walls, hardwood floor, metal chandelier.  \n- Living area: sun motif fireplace, wooden beams, chandelier, TV, patterned rug.  \n- Balcony: wooden beams, wrought iron railing, ceramic tiles, pool/garden view, semi-outdoor.",
+    "hand": {
+     "marker": "present",
+     "type": "wood_bamboo",
+     "reflectance": null
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_045_rPc6DW4iMge_O85",
+    "round": 4,
+    "marker": 8,
+    "text": "OPENING: Glass sliding door (glass_clear_float, white frame) to balcony (concrete, outdoor seating, coastal view).  \n\nMarker 4: Glass door (glass_clear_float), white frame, indoor, under roof.  \nMarker 8: Adjacent wall (plaster/painted_concrete, matte, light beige), near window, indoor, under roof.  \n\nSpaces: Indoors (living room: cream sofa, blue-cushioned chairs) \u2192 balcony (open sky, white railings, outdoor furniture).  \nCeiling: Painted plaster, crown molding, under roof.  \nWalls: Smooth, light beige (plaster/painted_concrete), indoor.  \nWindow: White frame, wooden blind (bamboo_finish?), divided panes, greenery visible outside.  \nNo new markers.",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   },
+   {
+    "model": "internvl35_14b",
+    "episode": "scene_033_cV4RVeZvu5T_O2",
+    "round": 7,
+    "marker": 2,
+    "text": "Image 1: **Marker 2** (ceiling: white smooth plaster/painted, matte, under roof); **Marker 3** (window frame/sill: wood, painted white, clear glass, under roof); Spaces: Room (terracotta floor, wooden wardrobe, floral sofa). Image 2: **Marker 8** (floor: terracotta tiles, smooth, under roof); Spaces: Bedroom (wooden wardrobe, bed with orange cover). Image 3: **Marker 1** (wall: smooth white painted, matte, under roof); **Marker 8** (same floor); Spaces: Hallway (wooden door, white walls). Image 4: **OPENING** (blue door: wood, painted, square panels, under roof; outdoor: rough stone wall, light floor); **Marker 1** (adjacent wall: smooth white painted, under roof). Image 5: **OPENING** (confirmed: blue door, outdoor area with large beige rock formation, open sky). Image 6: **OPENING** (doorframe: dark material, possibly metal/painted wood; outdoor: large beige rock formation, textured natural stone, open sky). Image 7: **Marker 7** (wall: textured natural stone, rough, outdoor, under sky); Spaces: Outdoor area (rock formation, trees). Markers: 1 (wall: smooth white painted, under roof), 2 (ceiling: white plaster, under roof), 3 (window frame: wood/painted), 8 (floor: terracotta tiles), 7 (stone wall: textured, outdoor). OPENING: blue door (wood/painted), transitions to outdoor with",
+    "hand": {
+     "marker": "present",
+     "type": "plaster_gypsum",
+     "reflectance": "non_reflective"
+    }
+   }
+  ]
+ },
+ "agreement": {
+  "sample_2_version_A_blind": {
+   "marker": 0.9791666666666666,
+   "type": 0.8958333333333334,
+   "reflectance": 0.9375,
+   "n": 48,
+   "note": "tallied by hand before the version-B fixes"
+  },
+  "sample_3_version_B_blind": {
+   "marker": 0.9565,
+   "type": 0.913,
+   "reflectance": 1.0,
+   "n": 46
+  },
+  "current_version_sample_2": {
+   "marker": 1.0,
+   "type": 0.9583,
+   "reflectance": 0.9792,
+   "n": 48
+  },
+  "current_version_sample_3": {
+   "marker": 1.0,
+   "type": 0.9783,
+   "reflectance": 1.0,
+   "n": 46
+  },
+  "sample_4_current_version_blind": {
+   "marker": 1.0,
+   "type": 1.0,
+   "reflectance": 0.9583,
+   "n": 24,
+   "disagreements": [
+    [
+     20,
+     "reflectance",
+     null,
+     "reflective"
+    ]
+   ]
+  }
+ }
+}

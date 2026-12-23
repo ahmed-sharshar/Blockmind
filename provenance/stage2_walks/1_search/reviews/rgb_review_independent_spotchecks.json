@@ -1,0 +1,33 @@
+{
+  "reviewer": "overlap_candidate_inventory agent; independent RGB and exact first-hit mask review, not human consensus",
+  "source_root_notes_unchanged": true,
+  "findings": [
+    {
+      "scan_id": "1LXtFkjw3qL",
+      "candidate_ids": ["1LXtFkjw3qL:object:104:outdoor", "1LXtFkjw3qL:object:204:outdoor", "1LXtFkjw3qL:object:107:outdoor"],
+      "sequence_sha256": ["8027f4e287", "8027f4e287", "65469466d3"],
+      "assessment": "supports_one_crossed_aperture_not_three_boundaries",
+      "preferred_representative": "1LXtFkjw3qL:object:107:outdoor",
+      "evidence": "O104 and O204 occupy overlapping glass/frame geometry beside the same facade aperture as O107. Their selected threshold positions y=-14.03 and -13.55 are adjacent within that one opening. Full-resolution outside views show the common opening and side glazing/leaf banks. This does not certify that every constituent native instance is a separate movable leaf.",
+      "separate_boundary": "1LXtFkjw3qL:object:103:outdoor",
+      "separate_sequence_sha256": "d954df9a92",
+      "separation_evidence": "O103 crosses a different opening farther along the facade, threshold y=-9.00, with a visibly distinct frame/column division. It must not be absorbed into the O104/O107/O204 assembly.",
+      "full_resolution_sources": ["3ffabcbad5894c6e8f03f54453a1e2e9_i1_2.jpg", "7a663a2787474bc2b09a4e8b21325141_i1_2.jpg", "c687ee4d80bc453d905d501b347675b8_i1_5.jpg"]
+    },
+    {
+      "candidate_id": "2azQ1b91cZZ:object:101:outdoor",
+      "sequence_sha256": "3ca9ad8cb7",
+      "assessment": "reject_selected_witness_wrong_adjacent_door",
+      "actually_crossed_candidate": "2azQ1b91cZZ:object:91:outdoor",
+      "evidence": "The exact mask locates O101 on the adjacent closed glazed door to the left. The selected route goes through the opened O91 door into the roofed exterior corridor. Full-resolution pre frame 5 clearly distinguishes both handles/leaves and door planes. A real nearby door and its visibility do not establish that this route traverses that door.",
+      "full_resolution_sources": ["a9d9d5e3d5e44d5080b643057d25fc27_i1_1.jpg"]
+    },
+    {
+      "candidate_id": "5ZKStnWn8Zo:object:180:outdoor",
+      "sequence_sha256": "6893276fdc",
+      "assessment": "supports_acceptance_with_partial_leaf_visibility_caveat",
+      "evidence": "The target is the dark timber exterior leaf folded back in the small intervening nook, seen behind the nearer white bedroom door in pre frames 1 and 2 and as a narrow member in pre frame 3. Post frame 8 places its hinge-side edge at the same balcony opening. Native object center/radii put the folded leaf beside the outdoor threshold, not at the nearer white bedroom doorway. Sightings are partial/edge-heavy, so material/pane-target certification remains weak even though physical doorway correspondence is supported.",
+      "full_resolution_sources": ["cce418d6c2b147d7b59237238bd75445_i1_0.jpg", "4f6e78682f5141a59cf44664550ac696_i1_1.jpg", "789a00a8cf824b0aa4f4b07befac748c_i1_0.jpg", "2f6eaeca947840b2af84327bc9c791ed_i1_5.jpg"]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+ "about": "Run in 5 parts side by side, each over a share of the test walks; the fields every part shares are given once, the others per part under parts. predictions.jsonl and responses.jsonl.gz hold every part.",
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "claude-sonnet-5-5",
+ "model_version": "claude-sonnet-5-5",
+ "provider": "anthropic",
+ "temperature": {
+  "greedy": null,
+  "default": null
+ },
+ "sampling": {
+  "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+  "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+ },
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort high",
+ "reasoning_cap": 22000,
+ "effort": "high",
+ "answer_budgets": {
+  "questions": [
+   200
+  ]
+ },
+ "image_resolution": "sent as rendered (1280x1024 PNG / JPEG, base64); Anthropic resizes larger images server-side; the input tokens per request are in usage",
+ "dataset_sha256": "2c39412b9e72133c2dfaeb95648f91642cb9b9a50477c3980dbe4188c219cfea",
+ "code_sha256": {
+  "final_questions.py": "48c652158a64f9d211e8f5c34ddc65b6f1d7413c753e6c5eb3cd805de034a420",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "final_backends.py": "1943a26b503469a1ed913722115ee86175b6f079dc70f2135c9c68679d94220b"
+ },
+ "variant": "rule:stated",
+ "scope": "test",
+ "not_in_arm": {},
+ "answer_format": "json_schema (provider structured outputs)",
+ "backend_identity": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": "high",
+  "answer_format": "json_schema (provider structured outputs)"
+ },
+ "context": {
+  "free_text": false,
+  "has_thinking": true,
+  "can_disable": false
+ },
+ "free_choice_parse": null,
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": "high",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort high",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 22000 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 2.0,
+   "output": 10.0,
+   "cache_write": 2.5,
+   "cache_read": 0.1
+  },
+  "batch_discount": 0.5,
+  "model_max_output": null,
+  "image_resolution": "sent as rendered (1280x1024 PNG / JPEG, base64); Anthropic resizes larger images server-side; the input tokens per request are in usage",
+  "cache": "cache_control (ttl 1h) on the system text and the last block of the shared prefix (cache_prefix_blocks); none when cache_prefix_blocks is None",
+  "batch": "Anthropic Message Batches (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "{'type': 'adaptive', 'display': 'summarized'} + output_config.effort",
+  "streaming": "requests with max_tokens > 16000 stream"
+ },
+ "data": "data/benchmark/questions",
+ "parts": [
+  {
+   "date_started": "2026-12-23 11:56:04",
+   "prompt_sha256": "9f05fbb4fc46d89cb61cfed18f4a3db29ae0f3b0433812b611541940318833ff",
+   "items": 156,
+   "requests": 468
+  },
+  {
+   "date_started": "2026-12-23 12:03:40",
+   "prompt_sha256": "c5d7a9696d152f856e6504c8555ac8c596ebcdad24f0ef40cf7cdfd300f0d642",
+   "items": 138,
+   "requests": 414
+  },
+  {
+   "date_started": "2026-12-23 12:10:29",
+   "prompt_sha256": "082885e4078531116ddab0a7d10709806fdf4bdca60cf247e5ecb75c4aa2fcac",
+   "items": 128,
+   "requests": 384
+  },
+  {
+   "date_started": "2026-12-23 12:18:52",
+   "prompt_sha256": "2804ed8e92d83e96a30ae49ec263fd0d00c33e2899f539620f53e76ee82004d4",
+   "items": 122,
+   "requests": 366
+  },
+  {
+   "date_started": "2026-12-23 12:25:39",
+   "prompt_sha256": "7cfbde0374d43f44e530cfa52ea6cc662923483f5cdee04d085fe0c43428811c",
+   "items": 124,
+   "requests": 372
+  }
+ ]
+}

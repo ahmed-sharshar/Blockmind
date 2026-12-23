@@ -1,0 +1,10 @@
+# Model servers, environment 2 (Python 3.12, CUDA 13): Qwen3.6-35B-A3B, Qwen3.6-27B, MiniCPM-V-4.7-35B-A3B and
+# GLM-4.6V-Flash (REGISTRY entries with env="vlm2" in scripts/l1_open_models.py). Point BM_VLM2_ENV at its prefix.
+vllm==0.32.0
+torch==2.13.0
+transformers==5.19.0
+xgrammar==0.2.8
+numpy==2.3.5
+pillow==13.0.0
+httpx==0.28.1
+jsonschema==4.26.0

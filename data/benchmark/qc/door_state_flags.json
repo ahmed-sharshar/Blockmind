@@ -1,0 +1,882 @@
+{
+  "scene_001_1LXtFkjw3qL_O103": {
+    "her_state": "closed",
+    "her_identity_correct": "no",
+    "states": {
+      "1": "closed",
+      "2": "closed"
+    },
+    "changes": false,
+    "last_frame": 2,
+    "last_state": "closed",
+    "last_determinate_frame": 2,
+    "last_determinate_state": "closed",
+    "determinate_states_agree_with_her": true,
+    "note": "boxed glass panel in front of the patio chairs, pane present in both"
+  },
+  "scene_002_1LXtFkjw3qL_O107": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "5": "open",
+      "12": "open"
+    },
+    "changes": false,
+    "last_frame": 12,
+    "last_state": "open",
+    "last_determinate_frame": 12,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "sliding glass door slid aside; image 12 shows the open gap beside the fixed pane"
+  },
+  "scene_003_1LXtFkjw3qL_O265": {
+    "her_state": "ajar",
+    "her_identity_correct": "yes",
+    "states": {
+      "4": "uncertain",
+      "5": "ajar"
+    },
+    "changes": false,
+    "last_frame": 5,
+    "last_state": "ajar",
+    "last_determinate_frame": 5,
+    "last_determinate_state": "ajar",
+    "determinate_states_agree_with_her": true,
+    "note": "image 4 shows only the door edge at the frame border; image 5 light along the leaf's free edge"
+  },
+  "scene_004_1LXtFkjw3qL_O162": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "open",
+      "4": "open",
+      "7": "open"
+    },
+    "changes": false,
+    "last_frame": 7,
+    "last_state": "open",
+    "last_determinate_frame": 7,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "glass door leaf swung open, terrace visible through the gap; image 7 leaf seen edge-on with hinges"
+  },
+  "scene_005_1pXnuDYAj8r_O746": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "uncertain",
+      "2": "uncertain"
+    },
+    "changes": false,
+    "last_frame": 2,
+    "last_state": "uncertain",
+    "last_determinate_frame": null,
+    "last_determinate_state": null,
+    "determinate_states_agree_with_her": null,
+    "note": "opaque wooden leaf seen face-on (image 1) and in close-up (image 2); no gap or jamb visible to decide open vs closed"
+  },
+  "scene_006_2azQ1b91cZZ_O91": {
+    "her_state": "closed",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "closed",
+      "2": "closed",
+      "6": "closed"
+    },
+    "changes": false,
+    "last_frame": 6,
+    "last_state": "closed",
+    "last_determinate_frame": 6,
+    "last_determinate_state": "closed",
+    "determinate_states_agree_with_her": true,
+    "note": "French glass doors shut in all three"
+  },
+  "scene_007_2azQ1b91cZZ_O165": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "5": "uncertain",
+      "6": "uncertain"
+    },
+    "changes": false,
+    "last_frame": 6,
+    "last_state": "uncertain",
+    "last_determinate_frame": null,
+    "last_determinate_state": null,
+    "determinate_states_agree_with_her": null,
+    "note": "glazed wooden leaf seen face-on beside its hinged jamb (image 5) and hinge close-up (image 6); open vs closed not decidable"
+  },
+  "scene_008_2azQ1b91cZZ_O677": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "4": "open",
+      "5": "open"
+    },
+    "changes": false,
+    "last_frame": 5,
+    "last_state": "open",
+    "last_determinate_frame": 5,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 4 French door leaf swung into the room; image 5 doorway with the railing seen through the open gap"
+  },
+  "scene_009_5ZKStnWn8Zo_O88": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "open",
+      "4": "open",
+      "6": "open"
+    },
+    "changes": false,
+    "last_frame": 6,
+    "last_state": "open",
+    "last_determinate_frame": 6,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "the glazed leaf stands swung into the room beside the open doorway; image 6 leaf swung, hinge side visible"
+  },
+  "scene_010_5ZKStnWn8Zo_O548": {
+    "her_state": "closed",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "closed",
+      "2": "closed",
+      "9": "open"
+    },
+    "changes": true,
+    "last_frame": 9,
+    "last_state": "open",
+    "last_determinate_frame": 9,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": false,
+    "note": "glazed French door shut in images 1-2 (pane and handle in the box); image 9 (exterior) both leaves swung wide open -> CHANGES"
+  },
+  "scene_011_5ZKStnWn8Zo_O910": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open",
+      "3": "open"
+    },
+    "changes": false,
+    "last_frame": 3,
+    "last_state": "open",
+    "last_determinate_frame": 3,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "interior leaf swung into the room, garage visible beside it"
+  },
+  "scene_012_5ZKStnWn8Zo_O180": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "3": "open",
+      "8": "open"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "open",
+    "last_determinate_frame": 8,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "frosted French leaf swung aside, dark gap / balcony visible; image 8 open doorway"
+  },
+  "scene_013_82sE5b5pLXE_O510": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open",
+      "8": "open"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "open",
+    "last_determinate_frame": 8,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "sliding glazed panel pushed aside; the boxed gap shows the pot/pool with no pane; image 8 open gap beside the slid panel"
+  },
+  "scene_014_ARNzJeq3xxb_O310": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "2": "open",
+      "3": "open",
+      "7": "open"
+    },
+    "changes": false,
+    "last_frame": 7,
+    "last_state": "open",
+    "last_determinate_frame": 7,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "dark leaf swung back, bright doorway beside it; image 7 leaf swung open on its hinges"
+  },
+  "scene_015_D7N2EKCX4Sj_O628": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "uncertain",
+      "3": "uncertain",
+      "8": "uncertain"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "uncertain",
+    "last_determinate_frame": null,
+    "last_determinate_state": null,
+    "determinate_states_agree_with_her": null,
+    "note": "sliding glass patio door; the right section looks crisper (perhaps slid open) but no pane edge or gap is clear; image 8 frame edge-on from outside"
+  },
+  "scene_016_D7N2EKCX4Sj_O66": {
+    "her_state": "closed",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "closed",
+      "2": "closed"
+    },
+    "changes": false,
+    "last_frame": 2,
+    "last_state": "closed",
+    "last_determinate_frame": 2,
+    "last_determinate_state": "closed",
+    "determinate_states_agree_with_her": true,
+    "note": "narrow glass door with push bar, pane continuous with the frame in both"
+  },
+  "scene_017_D7N2EKCX4Sj_O9": {
+    "her_state": "closed",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "uncertain",
+      "4": "uncertain",
+      "6": "closed"
+    },
+    "changes": false,
+    "last_frame": 6,
+    "last_state": "closed",
+    "last_determinate_frame": 6,
+    "last_determinate_state": "closed",
+    "determinate_states_agree_with_her": true,
+    "note": "box is a thin strip on the leaf edge in images 3-4 (glass leaf at a steep angle, open vs shut not decidable); image 6 exterior: closer arm folded along the shut glass leaf"
+  },
+  "scene_018_EDJbREhghzL_O5": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "uncertain",
+      "7": "open"
+    },
+    "changes": false,
+    "last_frame": 7,
+    "last_state": "open",
+    "last_determinate_frame": 7,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 1 unobstructed view out through the doorway, leaf at the box edge; image 2 boxed pane could be the outward-swung leaf; image 7 white glazed leaf swung outward"
+  },
+  "scene_019_HxpKQynjfin_O103": {
+    "her_state": "closed",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "closed",
+      "2": "closed",
+      "7": "closed"
+    },
+    "changes": false,
+    "last_frame": 7,
+    "last_state": "closed",
+    "last_determinate_frame": 7,
+    "last_determinate_state": "closed",
+    "determinate_states_agree_with_her": true,
+    "note": "balcony sliding glass door shut (both panes in line, frame continuous); image 7 from the balcony, frame and lock in line"
+  },
+  "scene_020_PX4nDJXEHrG_O121": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "2": "open",
+      "3": "open",
+      "5": "open"
+    },
+    "changes": false,
+    "last_frame": 5,
+    "last_state": "open",
+    "last_determinate_frame": 5,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "white panel leaf swung back against the wall (hinges visible), passage open"
+  },
+  "scene_021_PX4nDJXEHrG_O621": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "2": "open",
+      "3": "open",
+      "5": "open"
+    },
+    "changes": false,
+    "last_frame": 5,
+    "last_state": "open",
+    "last_determinate_frame": 5,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "glazed wooden leaf swung inward, courtyard seen through the open doorway"
+  },
+  "scene_022_PX4nDJXEHrG_O995": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open"
+    },
+    "changes": false,
+    "last_frame": 2,
+    "last_state": "open",
+    "last_determinate_frame": 2,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "folding glass wall panels stacked at the side, terrace fully open"
+  },
+  "scene_023_SN83YJsR3w2_O1134": {
+    "her_state": "closed",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "closed",
+      "2": "closed",
+      "7": "open"
+    },
+    "changes": true,
+    "last_frame": 7,
+    "last_state": "open",
+    "last_determinate_frame": 7,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": false,
+    "note": "from inside the dark panelled leaf sits flush in its frame; image 7 (exterior) the ornate leaf stands swung open with the hall visible beside it -> CHANGES"
+  },
+  "scene_024_Uxmj2M2itWa_O12": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open",
+      "3": "open"
+    },
+    "changes": false,
+    "last_frame": 3,
+    "last_state": "open",
+    "last_determinate_frame": 3,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "large frosted pivot leaf turned perpendicular to the wall, passage beside it open"
+  },
+  "scene_025_VFuaQ6m2Qom_O391": {
+    "her_state": "ajar",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "ajar",
+      "2": "ajar",
+      "6": "not_visible"
+    },
+    "changes": false,
+    "last_frame": 2,
+    "last_state": "ajar",
+    "last_determinate_frame": 2,
+    "last_determinate_state": "ajar",
+    "determinate_states_agree_with_her": true,
+    "note": "French pair: the right leaf swung partly into the room (about 45-60 deg), left leaf shut; image 6 exterior arch, no leaf in view"
+  },
+  "scene_026_Vvot9Ly1tCj_O23": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "uncertain",
+      "4": "uncertain",
+      "5": "open"
+    },
+    "changes": false,
+    "last_frame": 5,
+    "last_state": "open",
+    "last_determinate_frame": 5,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "boxed sliding glass panel seen at an angle (gap not decidable); image 5 exterior: sliding panels stacked aside, opening wide open"
+  },
+  "scene_027_Vvot9Ly1tCj_O617": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open",
+      "8": "open"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "open",
+    "last_determinate_frame": 8,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "narrow glazed leaf swung back (seen edge-on), pool visible through the doorway; image 8 both leaves swung open"
+  },
+  "scene_028_Vvot9Ly1tCj_O599": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "4": "uncertain",
+      "5": "uncertain",
+      "9": "open"
+    },
+    "changes": false,
+    "last_frame": 9,
+    "last_state": "open",
+    "last_determinate_frame": 9,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "sliding glass door, interlocking stiles in mid-box (slid or shut not decidable from inside); image 9 exterior: panel slid aside, room seen through the gap"
+  },
+  "scene_029_Vvot9Ly1tCj_O608": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "uncertain",
+      "3": "uncertain",
+      "10": "open"
+    },
+    "changes": false,
+    "last_frame": 10,
+    "last_state": "open",
+    "last_determinate_frame": 10,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "images 1/3 box is a thin strip on a glass leaf at a steep angle; image 10 glazed leaf clearly swung open"
+  },
+  "scene_030_VzqfbhrpDEA_O1301": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "not_visible"
+    },
+    "changes": false,
+    "last_frame": 1,
+    "last_state": "open",
+    "last_determinate_frame": 1,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 1 dark glazed leaf swung against the cabinet, bright doorway open; image 2 the box marks a different, shut wooden door (they marked this frame out_of_frame / box incorrect)"
+  },
+  "scene_031_ac26ZMwG7aT_O449": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "open",
+      "4": "open"
+    },
+    "changes": false,
+    "last_frame": 4,
+    "last_state": "open",
+    "last_determinate_frame": 4,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "glazed leaf swung in (seen edge-on), doormat and ground visible through the gap"
+  },
+  "scene_032_b8cTxDM8gDG_O302": {
+    "her_state": "open",
+    "her_identity_correct": "no",
+    "states": {
+      "1": "uncertain",
+      "5": "uncertain",
+      "6": "uncertain"
+    },
+    "changes": false,
+    "last_frame": 6,
+    "last_state": "uncertain",
+    "last_determinate_frame": null,
+    "last_determinate_state": null,
+    "determinate_states_agree_with_her": null,
+    "note": "large glass wall/sliding panels; whether the boxed panel is slid open cannot be seen (they marked this boundary object as not the right object)"
+  },
+  "scene_033_cV4RVeZvu5T_O2": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "4": "open",
+      "5": "open"
+    },
+    "changes": false,
+    "last_frame": 5,
+    "last_state": "open",
+    "last_determinate_frame": 5,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "blue panelled leaf swung into the hall, exterior rock visible through the doorway"
+  },
+  "scene_034_e9zR4mvMWw7_O142": {
+    "her_state": "ajar",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "uncertain",
+      "2": "uncertain",
+      "8": "not_visible"
+    },
+    "changes": false,
+    "last_frame": 2,
+    "last_state": "uncertain",
+    "last_determinate_frame": null,
+    "last_determinate_state": null,
+    "determinate_states_agree_with_her": null,
+    "note": "sliding glass door: the view right of the handle stile looks unglazed (possibly slid partly open) but no clear gap edge; image 8 shows only the frame head, no leaf"
+  },
+  "scene_035_kEZ7cmS4wCh_O56": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "uncertain",
+      "4": "uncertain",
+      "8": "open"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "open",
+    "last_determinate_frame": 8,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "images 3/4 box on a dark stile with clear view on both sides; image 8 exterior: sliding panel with handle pushed aside, kitchen seen directly"
+  },
+  "scene_036_p5wJjkQkbXX_O113": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "open",
+      "4": "open",
+      "5": "open"
+    },
+    "changes": false,
+    "last_frame": 5,
+    "last_state": "open",
+    "last_determinate_frame": 5,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "wooden leaf swung into the corridor, room beyond visible"
+  },
+  "scene_037_p5wJjkQkbXX_O570": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open",
+      "11": "open"
+    },
+    "changes": false,
+    "last_frame": 11,
+    "last_state": "open",
+    "last_determinate_frame": 11,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "bifold glass panels folded and stacked at the side, terrace open"
+  },
+  "scene_038_p5wJjkQkbXX_O597": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "2": "open",
+      "3": "open",
+      "10": "open"
+    },
+    "changes": false,
+    "last_frame": 10,
+    "last_state": "open",
+    "last_determinate_frame": 10,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "wooden pivot leaf turned open (edge-on in image 2, swung in images 3 and 10)"
+  },
+  "scene_039_pRbA3pwrgk9_O406": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "uncertain",
+      "4": "open",
+      "12": "uncertain"
+    },
+    "changes": false,
+    "last_frame": 12,
+    "last_state": "uncertain",
+    "last_determinate_frame": 4,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 4 glazed leaf folded back against the wall, balcony open; images 3/12 only the leaf edge / frame strip visible"
+  },
+  "scene_040_q9vSo1VnCiC_O234": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open",
+      "6": "open"
+    },
+    "changes": false,
+    "last_frame": 6,
+    "last_state": "open",
+    "last_determinate_frame": 6,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "wide sliding panels pushed aside, terrace seen through an unglazed gap; image 6 panels stacked at the side"
+  },
+  "scene_041_qoiz87JEwZ2_O68": {
+    "her_state": "closed",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "closed",
+      "4": "closed"
+    },
+    "changes": false,
+    "last_frame": 4,
+    "last_state": "closed",
+    "last_determinate_frame": 4,
+    "last_determinate_state": "closed",
+    "determinate_states_agree_with_her": true,
+    "note": "front door with oval glass shut in its frame"
+  },
+  "scene_042_r1Q1Z4BcV1o_O469": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "4": "open",
+      "5": "open",
+      "7": "open"
+    },
+    "changes": false,
+    "last_frame": 7,
+    "last_state": "open",
+    "last_determinate_frame": 7,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "glazed French leaves swung back, porch visible; image 7 a leaf standing open"
+  },
+  "scene_043_rPc6DW4iMge_O220": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "5": "open",
+      "6": "open",
+      "8": "open"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "open",
+    "last_determinate_frame": 8,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "glazed French leaf swung back on its hinges (edge-on in image 6), balcony open"
+  },
+  "scene_044_rPc6DW4iMge_O242": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "uncertain",
+      "4": "open"
+    },
+    "changes": false,
+    "last_frame": 4,
+    "last_state": "open",
+    "last_determinate_frame": 4,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 3 only a thin strip of the leaf at the frame edge; image 4 glazed leaf swung open, room seen through the doorway"
+  },
+  "scene_045_rPc6DW4iMge_O85": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "uncertain",
+      "2": "not_visible",
+      "3": "open"
+    },
+    "changes": false,
+    "last_frame": 3,
+    "last_state": "open",
+    "last_determinate_frame": 3,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 1 sliding glass panel (slid or shut not decidable); image 2 box over plain wall, the door is out of frame (their check: out_of_frame); image 3 wide unobstructed doorway"
+  },
+  "scene_046_sT4fr6TAbpF_O292": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "2": "open",
+      "4": "open",
+      "8": "open"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "open",
+    "last_determinate_frame": 8,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "glazed leaf swung perpendicular on its hinges, garden path seen through the doorway"
+  },
+  "scene_047_sT4fr6TAbpF_O322": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "uncertain",
+      "3": "open"
+    },
+    "changes": false,
+    "last_frame": 3,
+    "last_state": "open",
+    "last_determinate_frame": 3,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 1 box/callout on the dark frame and leaf edge only; image 3 glazed leaf swung open on visible hinges"
+  },
+  "scene_048_vyrNrziPKCB_O1054": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "3": "uncertain",
+      "5": "open",
+      "8": "open"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "open",
+    "last_determinate_frame": 8,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 3 only the leaf edge at the frame border; image 5 pool seen through the open doorway beside the leaf; image 8 doorway open from outside"
+  },
+  "scene_049_vyrNrziPKCB_O1342": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "5": "open",
+      "6": "open"
+    },
+    "changes": false,
+    "last_frame": 6,
+    "last_state": "open",
+    "last_determinate_frame": 6,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "wrought-iron glass leaf swung open, courtyard visible through the doorway"
+  },
+  "scene_050_vyrNrziPKCB_O1335": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "4": "open",
+      "6": "open",
+      "7": "open"
+    },
+    "changes": false,
+    "last_frame": 7,
+    "last_state": "open",
+    "last_determinate_frame": 7,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "wrought-iron glass leaf swung open (image 7 the leaf in the foreground beside the open doorway)"
+  },
+  "scene_051_vyrNrziPKCB_O1357": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "2": "open",
+      "3": "open",
+      "6": "open"
+    },
+    "changes": false,
+    "last_frame": 6,
+    "last_state": "open",
+    "last_determinate_frame": 6,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "leaf swung back against the wall (edge-on), garage seen through the open doorway"
+  },
+  "scene_052_vyrNrziPKCB_O20": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open",
+      "8": "uncertain"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "uncertain",
+    "last_determinate_frame": 2,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "glazed leaf swung outward onto the balcony; image 8 exterior close-up, the callout sits on a glazed panel whose state is not decidable"
+  },
+  "scene_053_vyrNrziPKCB_O87": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "3": "open",
+      "8": "open"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "open",
+    "last_determinate_frame": 8,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "iron-and-glass leaves swung back, balcony / room seen through the doorway"
+  },
+  "scene_054_vyrNrziPKCB_O927": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "uncertain",
+      "2": "open"
+    },
+    "changes": false,
+    "last_frame": 2,
+    "last_state": "open",
+    "last_determinate_frame": 2,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "image 1 thin strip of the leaf; image 2 glazed leaf standing open, room seen through the doorway"
+  },
+  "scene_055_vyrNrziPKCB_O965": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "4": "open",
+      "5": "open",
+      "8": "uncertain"
+    },
+    "changes": false,
+    "last_frame": 8,
+    "last_state": "uncertain",
+    "last_determinate_frame": 5,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "glazed leaf swung into the room, patio/pool visible beside it; image 8 exterior: dark leaf at the frame edge, angle not decidable"
+  },
+  "scene_056_wc2JMjhGNzB_O53": {
+    "her_state": "open",
+    "her_identity_correct": "yes",
+    "states": {
+      "1": "open",
+      "2": "open"
+    },
+    "changes": false,
+    "last_frame": 2,
+    "last_state": "open",
+    "last_determinate_frame": 2,
+    "last_determinate_state": "open",
+    "determinate_states_agree_with_her": true,
+    "note": "wrought-iron glazed leaf swung into the hall, bright gap at the hinge side"
+  }
+}

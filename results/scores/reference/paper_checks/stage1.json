@@ -1,0 +1,1508 @@
+{
+ "split": "test",
+ "laminate_points": 27,
+ "material_points": 1748,
+ "thermal_points": {
+  "stone or stone composite:high": 100,
+  "metal:high": 44,
+  "wood:medium": 20,
+  "ceramic:high": 7,
+  "brick:medium": 3,
+  "stone or stone composite:medium": 1,
+  "ceramic:medium": 1
+ },
+ "configs": {
+  "claude-fable-5-2": {
+   "material": {
+    "value": 0.5692505679139075,
+    "ci": [
+     0.4468206926044032,
+     0.7624603039988491
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.6166881152400665,
+    "ci": [
+     0.48371004584278626,
+     0.8129086474353423
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 23,
+    "stone or stone composite": 4
+   },
+   "thermal_two_bands": {
+    "value": 0.8805298013245033,
+    "ci": [
+     0.6705083798940875,
+     0.9241582939611824
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.93
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.6136363636363636
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "claude-sonnet-5-5": {
+   "material": {
+    "value": 0.544447443361869,
+    "ci": [
+     0.429690295585612,
+     0.7364513691402408
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5898180636420248,
+    "ci": [
+     0.4649767831382455,
+     0.7846433278961332
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 22,
+    "stone or stone composite": 4,
+    "ceramic": 1
+   },
+   "thermal_two_bands": {
+    "value": 0.8772185430463577,
+    "ci": [
+     0.6752681642272791,
+     0.9233914563633205
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.92
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.6136363636363636
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "gemini-4-hydrogen": {
+   "material": {
+    "value": 0.5672650751166193,
+    "ci": [
+     0.44148665892905214,
+     0.7584595735086925
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.6145371647096708,
+    "ci": [
+     0.47785541329966724,
+     0.8085435822576823
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 23,
+    "stone or stone composite": 3,
+    "ceramic": 1
+   },
+   "thermal_two_bands": {
+    "value": 0.8203973509933775,
+    "ci": [
+     0.6548492711901257,
+     0.910895318040744
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.95
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.7045454545454546
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 0.8
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "gemini-4-neon": {
+   "material": {
+    "value": 0.5727462928222595,
+    "ci": [
+     0.45120752149029275,
+     0.763912071215266
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.6204751505574478,
+    "ci": [
+     0.488352988584066,
+     0.8144120874107453
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 23,
+    "stone or stone composite": 4
+   },
+   "thermal_two_bands": {
+    "value": 0.8937748344370862,
+    "ci": [
+     0.6993755037984883,
+     0.9377573158894047
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.94
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.6818181818181818
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "glm46v_flash": {
+   "material": {
+    "value": 0.4819658117956619,
+    "ci": [
+     0.36285413461762706,
+     0.6799994061372399
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5221296294453004,
+    "ci": [
+     0.39308717308161245,
+     0.7233291870780417
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 19,
+    "stone or stone composite": 3,
+    "plaster or drywall": 2
+   },
+   "thermal_two_bands": {
+    "value": 0.7442384105960265,
+    "ci": [
+     0.5208236822238801,
+     0.8248258415360725
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.86
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.38636363636363635
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 0.9
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 0.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 1.0
+    }
+   }
+  },
+  "glm46v_flash_think": {
+   "material": {
+    "value": 0.5047308871761281,
+    "ci": [
+     0.38860963493253575,
+     0.7103987557249416
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5467917944408055,
+    "ci": [
+     0.42096073476954554,
+     0.7564038456065432
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 17,
+    "stone or stone composite": 5,
+    "concrete": 3
+   },
+   "thermal_two_bands": {
+    "value": 0.7774834437086093,
+    "ci": [
+     0.5720416405017021,
+     0.863492613078336
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.85
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.5454545454545454
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 0.85
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.7142857142857143
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "gpt-6.2-astra": {
+   "material": {
+    "value": 0.5822230201907885,
+    "ci": [
+     0.4615252989368832,
+     0.7722656737600958
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.6307416052066875,
+    "ci": [
+     0.4995274466835857,
+     0.8235421054598814
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 23,
+    "stone or stone composite": 3,
+    "concrete": 1
+   },
+   "thermal_two_bands": {
+    "value": 0.9202649006622516,
+    "ci": [
+     0.7365619597417481,
+     0.9591005201875233
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.95
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.8409090909090909
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "gpt-6.2-sol": {
+   "material": {
+    "value": 0.5949244519719752,
+    "ci": [
+     0.45884408337516847,
+     0.7778793850357605
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.6445014896363064,
+    "ci": [
+     0.49662483663301127,
+     0.829650325027331
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 24,
+    "stone or stone composite": 3
+   },
+   "thermal_two_bands": {
+    "value": 0.9103311258278146,
+    "ci": [
+     0.7162621722913317,
+     0.9492599193884067
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.93
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.8181818181818182
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "gpt-6.3-astra": {
+   "material": {
+    "value": 0.5735755422571267,
+    "ci": [
+     0.453332849945314,
+     0.7660988796423628
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.6213735041118873,
+    "ci": [
+     0.49062965748874854,
+     0.8168411599895533
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 23,
+    "stone or stone composite": 3,
+    "cannot_tell": 1
+   },
+   "thermal_two_bands": {
+    "value": 0.9136423841059602,
+    "ci": [
+     0.713306641799826,
+     0.9502322216322309
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.93
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.8636363636363636
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.8571428571428571
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "internvl35_14b": {
+   "material": {
+    "value": 0.40274881688720193,
+    "ci": [
+     0.3116272369454992,
+     0.6191748096204739
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.4363112182944688,
+    "ci": [
+     0.3377414713949308,
+     0.6572525807239825
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 21,
+    "plastic": 2,
+    "plaster or drywall": 2
+   },
+   "thermal_two_bands": {
+    "value": 0.5099337748344371,
+    "ci": [
+     0.41214833059575695,
+     0.5515470275083685
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.03
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.0
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 1.0
+    }
+   }
+  },
+  "internvl35_14b_think": {
+   "material": {
+    "value": 0.43208215416228185,
+    "ci": [
+     0.33320046073583304,
+     0.6476730122585966
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.46808900034247203,
+    "ci": [
+     0.3610336338999438,
+     0.6881319537755743
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 21,
+    "stone or stone composite": 3,
+    "plaster or drywall": 2
+   },
+   "thermal_two_bands": {
+    "value": 0.5794701986754967,
+    "ci": [
+     0.4606668128041396,
+     0.6335938646382274
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.22
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.045454545454545456
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 1.0
+    }
+   }
+  },
+  "kimivl_a3b_instruct_freetext": {
+   "material": {
+    "value": 0.29150588249621495,
+    "ci": [
+     0.22507066421025393,
+     0.5036204170780683
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.3157980393708995,
+    "ci": [
+     0.24389656626685194,
+     0.5322847126472731
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 16,
+    "stone or stone composite": 6,
+    "plaster or drywall": 3
+   },
+   "thermal_two_bands": {
+    "value": 0.5,
+    "ci": [
+     0.40689570147889437,
+     0.5259760635144429
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.0
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.0
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 1.0
+    }
+   }
+  },
+  "kimivl_a3b_thinking2506_freetext": {
+   "material": {
+    "value": 0.3475292343083108,
+    "ci": [
+     0.2609534556810615,
+     0.560081931613604
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.37649000383400333,
+    "ci": [
+     0.28273456411500725,
+     0.5935053788966898
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 17,
+    "plaster or drywall": 4,
+    "stone or stone composite": 2
+   },
+   "thermal_two_bands": {
+    "value": 0.5256953642384106,
+    "ci": [
+     0.3979503977824987,
+     0.6676756403047819
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.3
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.25
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 0.75
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.42857142857142855
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "llavaov15_8b": {
+   "material": {
+    "value": 0.23093311718622592,
+    "ci": [
+     0.1601501471051456,
+     0.4390460433665629
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.25017754361841144,
+    "ci": [
+     0.17352822150851346,
+     0.46232868723531517
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 12,
+    "plaster or drywall": 9,
+    "stone or stone composite": 4
+   },
+   "thermal_two_bands": {
+    "value": 0.7778807947019868,
+    "ci": [
+     0.5684003812885531,
+     0.8385799701951332
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.76
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.38636363636363635
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 0.9
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.42857142857142855
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 1.0
+    }
+   }
+  },
+  "minicpmv47_35b_a3b_fp8": {
+   "material": {
+    "value": 0.5053541220097677,
+    "ci": [
+     0.38067406803992887,
+     0.708272619782267
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5474669655105817,
+    "ci": [
+     0.41231045173501324,
+     0.7539987474160131
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 18,
+    "stone or stone composite": 4,
+    "plaster or drywall": 2
+   },
+   "thermal_two_bands": {
+    "value": 0.8239735099337748,
+    "ci": [
+     0.6030191620902566,
+     0.8843588609822666
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.86
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.7272727272727273
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.5714285714285714
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 0.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "minicpmv47_35b_a3b_fp8_think": {
+   "material": {
+    "value": 0.5220749274084502,
+    "ci": [
+     0.40049490700179946,
+     0.7211410847591951
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5655811713591544,
+    "ci": [
+     0.43367023938778354,
+     0.7680972933972264
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 18,
+    "ceramic": 3,
+    "stone or stone composite": 2
+   },
+   "thermal_two_bands": {
+    "value": 0.8508609271523179,
+    "ci": [
+     0.6575201553616885,
+     0.8912118381482534
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.72
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.7727272727272727
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.8571428571428571
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "molmo2_8b": {
+   "material": {
+    "value": 0.38742935135313467,
+    "ci": [
+     0.289204392629934,
+     0.5867082826209876
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.41971513063256255,
+    "ci": [
+     0.31333849001445346,
+     0.6223491738840925
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "plaster or drywall": 9,
+    "wood": 8,
+    "stone or stone composite": 3
+   },
+   "thermal_two_bands": {
+    "value": 0.5901986754966888,
+    "ci": [
+     0.4620799640227542,
+     0.7096225729818336
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.94
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.9318181818181818
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 0.3
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 0.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "ovis25_9b": {
+   "material": {
+    "value": 0.39607232227219347,
+    "ci": [
+     0.29739007148327745,
+     0.607381342622329
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.4290783491282095,
+    "ci": [
+     0.3223755076850642,
+     0.6443669926391067
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 19,
+    "plaster or drywall": 5,
+    "stone or stone composite": 3
+   },
+   "thermal_two_bands": {
+    "value": 0.7049006622516556,
+    "ci": [
+     0.5110956119979612,
+     0.785876631609305
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.66
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.3181818181818182
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 0.9
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "ovis25_9b_think": {
+   "material": {
+    "value": 0.49205511229244536,
+    "ci": [
+     0.3786242033248356,
+     0.6973718229398348
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5330597049834825,
+    "ci": [
+     0.41006188402817756,
+     0.7420352964007648
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 17,
+    "stone or stone composite": 6,
+    "plaster or drywall": 3
+   },
+   "thermal_two_bands": {
+    "value": 0.7878145695364238,
+    "ci": [
+     0.60154477217996,
+     0.8503842186445666
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.75
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.5227272727272727
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.14285714285714285
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "qwen36_27b_fp8": {
+   "material": {
+    "value": 0.5284108126228599,
+    "ci": [
+     0.4049166328164097,
+     0.7290583310331739
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5724450470080983,
+    "ci": [
+     0.4384820165063866,
+     0.7765676889966554
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 23,
+    "stone or stone composite": 3,
+    "concrete": 1
+   },
+   "thermal_two_bands": {
+    "value": 0.5496688741721855,
+    "ci": [
+     0.4317374898041236,
+     0.5832225839836565
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.14
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.022727272727272728
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 0.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 1.0
+    }
+   }
+  },
+  "qwen36_27b_fp8_think": {
+   "material": {
+    "value": 0.5237661758828404,
+    "ci": [
+     0.4112190993775461,
+     0.7300244972761051
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5674133572064104,
+    "ci": [
+     0.44519776858303056,
+     0.7777024671577886
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 23,
+    "stone or stone composite": 2,
+    "plastic": 1
+   },
+   "thermal_two_bands": {
+    "value": 0.8704635761589403,
+    "ci": [
+     0.6450676680571671,
+     0.9131289979990337
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.93
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.6818181818181818
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 0.6666666666666666
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 0.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "qwen36_35b_a3b_fp8": {
+   "material": {
+    "value": 0.5246288143548735,
+    "ci": [
+     0.4067141523351256,
+     0.7267031596595536
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5683478822177798,
+    "ci": [
+     0.4404918536339178,
+     0.7738704683937009
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 19,
+    "stone or stone composite": 5,
+    "plaster or drywall": 2
+   },
+   "thermal_two_bands": {
+    "value": 0.8903311258278146,
+    "ci": [
+     0.7076050085076121,
+     0.9406201291341204
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.94
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.7954545454545454
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 0.3333333333333333
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  },
+  "qwen36_35b_a3b_fp8_think": {
+   "material": {
+    "value": 0.5315336686720958,
+    "ci": [
+     0.42036817637791823,
+     0.7312991182918168
+    ],
+    "n": 1748,
+    "clusters": 84
+   },
+   "material_without_laminate": {
+    "value": 0.5758281410614372,
+    "ci": [
+     0.4552862834186922,
+     0.7791099727381455
+    ],
+    "n": 1721,
+    "clusters": 84
+   },
+   "laminate_recall": 0.0,
+   "laminate_called": {
+    "wood": 24,
+    "stone or stone composite": 2,
+    "concrete": 1
+   },
+   "thermal_two_bands": {
+    "value": 0.9336423841059602,
+    "ci": [
+     0.7591232205184618,
+     0.9615534118647184
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "thermal_by_material": {
+    "stone or stone composite:high": {
+     "points": 100,
+     "acc": 0.95
+    },
+    "metal:high": {
+     "points": 44,
+     "acc": 0.7954545454545454
+    },
+    "wood:medium": {
+     "points": 20,
+     "acc": 1.0
+    },
+    "ceramic:high": {
+     "points": 7,
+     "acc": 1.0
+    },
+    "brick:medium": {
+     "points": 3,
+     "acc": 1.0
+    },
+    "stone or stone composite:medium": {
+     "points": 1,
+     "acc": 1.0
+    },
+    "ceramic:medium": {
+     "points": 1,
+     "acc": 0.0
+    }
+   }
+  }
+ }
+}

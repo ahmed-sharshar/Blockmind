@@ -1,0 +1,241 @@
+{
+ "created": "2026-12-12",
+ "export": "annotations/annotator_1_stage2.json",
+ "export_sha256": "55c52afff90754afabc38f2879a115e9325fd0e8aa4bd5dd65cd7e1985fb156f",
+ "dataset_build_id": "086c77833a83310fa34a6d286c4c3d9c5f51bf12231d22f0f0143c9aac717bce",
+ "embedding_model": "google/siglip-so400m-patch14-384",
+ "repeat_similarity": 0.93,
+ "look_similarity": 0.8,
+ "n_phase1": 16,
+ "answer_values": {
+  "passing_walks": 52,
+  "selected": 49,
+  "missing": {
+   "indoor point obstruction = overhead_and_side": [
+    "scene_010_5ZKStnWn8Zo_O548 (blocked: repeat of a selected walk)"
+   ],
+   "indoor point reached by rain, door sealed = yes": [
+    "scene_010_5ZKStnWn8Zo_O548 (blocked: repeat of a selected walk)",
+    "scene_017_D7N2EKCX4Sj_O9 (blocked: repeat of a selected walk)"
+   ],
+   "indoor point shelter = none": [
+    "scene_052_vyrNrziPKCB_O20 (blocked: repeat of a selected walk)"
+   ]
+  }
+ },
+ "second_walk_similarity": 0.9,
+ "cap_per_building": 2,
+ "target_per_value": 2,
+ "marker_target": 3,
+ "n_walks_all": 56,
+ "n_candidates": 49,
+ "n_walks": 19,
+ "n_buildings": 18,
+ "n_values": 27,
+ "all_values_covered_after": 10,
+ "values_covered_after_each_walk": [
+  9,
+  15,
+  20,
+  22,
+  24,
+  24,
+  24,
+  25,
+  26,
+  27,
+  27,
+  27,
+  27,
+  27,
+  27,
+  27,
+  27,
+  27,
+  27
+ ],
+ "unmet": {
+  "values": {
+   "enclosure=other": 1
+  },
+  "marker_materials": {
+   "plaster_gypsum": 2
+  }
+ },
+ "values_only_in_walks_failing_gates": {
+  "context": [
+   "not_determinable"
+  ],
+  "enclosure": [
+   "garage"
+  ],
+  "shelter": [
+   "partial"
+  ]
+ },
+ "minutes_first_annotator": {
+  "scene_002_1LXtFkjw3qL_O107": 20.1,
+  "scene_053_vyrNrziPKCB_O87": 10.2,
+  "scene_003_1LXtFkjw3qL_O265": 35.2,
+  "scene_019_HxpKQynjfin_O103": 16.2,
+  "scene_037_p5wJjkQkbXX_O570": 19.4,
+  "scene_023_SN83YJsR3w2_O1134": 16.2,
+  "scene_028_Vvot9Ly1tCj_O599": 11.7,
+  "scene_006_2azQ1b91cZZ_O91": 21.3,
+  "scene_015_D7N2EKCX4Sj_O628": 8.4,
+  "scene_033_cV4RVeZvu5T_O2": 12.8,
+  "scene_034_e9zR4mvMWw7_O142": 12.2,
+  "scene_009_5ZKStnWn8Zo_O88": 13.5,
+  "scene_018_EDJbREhghzL_O5": 17.9,
+  "scene_056_wc2JMjhGNzB_O53": 9.6,
+  "scene_024_Uxmj2M2itWa_O12": 10.4,
+  "scene_031_ac26ZMwG7aT_O449": 9.7,
+  "scene_041_qoiz87JEwZ2_O68": 10.8,
+  "scene_040_q9vSo1VnCiC_O234": 10.7,
+  "scene_043_rPc6DW4iMge_O220": 11.5
+ },
+ "order": [
+  "scene_002_1LXtFkjw3qL_O107",
+  "scene_053_vyrNrziPKCB_O87",
+  "scene_003_1LXtFkjw3qL_O265",
+  "scene_019_HxpKQynjfin_O103",
+  "scene_037_p5wJjkQkbXX_O570",
+  "scene_023_SN83YJsR3w2_O1134",
+  "scene_028_Vvot9Ly1tCj_O599",
+  "scene_006_2azQ1b91cZZ_O91",
+  "scene_015_D7N2EKCX4Sj_O628",
+  "scene_033_cV4RVeZvu5T_O2",
+  "scene_034_e9zR4mvMWw7_O142",
+  "scene_009_5ZKStnWn8Zo_O88",
+  "scene_018_EDJbREhghzL_O5",
+  "scene_056_wc2JMjhGNzB_O53",
+  "scene_024_Uxmj2M2itWa_O12",
+  "scene_031_ac26ZMwG7aT_O449",
+  "scene_041_qoiz87JEwZ2_O68",
+  "scene_040_q9vSo1VnCiC_O234",
+  "scene_043_rPc6DW4iMge_O220"
+ ],
+ "reasons": {
+  "scene_002_1LXtFkjw3qL_O107": [
+   "context=semi_outdoor",
+   "enclosure=enclosed_porch",
+   "shelter=slats_lattice",
+   "pane=clear",
+   "glazing=present",
+   "door_state=open",
+   "door_material=metal",
+   "width=single_door",
+   "blockage=none",
+   "marker material stone",
+   "marker material paint_coating",
+   "marker material metal",
+   "marker material typed_other",
+   "marker material concrete_cement",
+   "marker material brick_fired_clay",
+   "marker material wood_bamboo"
+  ],
+  "scene_053_vyrNrziPKCB_O87": [
+   "context=outdoor",
+   "enclosure=open_air",
+   "shelter=none",
+   "pane=obscured",
+   "glazing=present (2nd example)",
+   "door_state=open (2nd example)",
+   "door_material=glass",
+   "width=double_door",
+   "blockage=none (2nd example)",
+   "marker material textile_soft",
+   "marker material paint_coating (more)",
+   "marker material glass",
+   "marker material concrete_cement (more)"
+  ],
+  "scene_003_1LXtFkjw3qL_O265": [
+   "context=semi_outdoor (2nd example)",
+   "enclosure=enclosed_porch (2nd example)",
+   "shelter=overhead",
+   "pane=opaque",
+   "glazing=absent",
+   "door_state=ajar",
+   "door_material=wood",
+   "width=single_door (2nd example)",
+   "marker material typed_other (more)",
+   "marker material concrete_cement (more)",
+   "marker material brick_fired_clay (more)",
+   "marker material wood_bamboo (more)"
+  ],
+  "scene_019_HxpKQynjfin_O103": [
+   "context=outdoor (2nd example)",
+   "shelter=slats_lattice (2nd example)",
+   "pane=clear (2nd example)",
+   "door_state=closed",
+   "door_material=glass (2nd example)",
+   "width=double_door (2nd example)",
+   "blockage=furniture",
+   "marker material textile_soft (more)",
+   "marker material metal (more)",
+   "marker material wood_bamboo (more)",
+   "marker material plaster_gypsum"
+  ],
+  "scene_037_p5wJjkQkbXX_O570": [
+   "enclosure=roofed_open_sides",
+   "shelter=overhead (2nd example)",
+   "pane=obscured (2nd example)",
+   "width=wide_glass_wall",
+   "marker material glass (more)",
+   "marker material stone (more)"
+  ],
+  "scene_023_SN83YJsR3w2_O1134": [
+   "pane=opaque (2nd example)",
+   "glazing=absent (2nd example)",
+   "door_state=closed (2nd example)",
+   "door_material=wood (2nd example)",
+   "marker material typed_other (more)",
+   "marker material brick_fired_clay (more)"
+  ],
+  "scene_028_Vvot9Ly1tCj_O599": [
+   "enclosure=open_air (2nd example)",
+   "shelter=none (2nd example)",
+   "width=wide_glass_wall (2nd example)",
+   "marker material stone (more)"
+  ],
+  "scene_006_2azQ1b91cZZ_O91": [
+   "enclosure=other",
+   "marker material textile_soft (more)"
+  ],
+  "scene_015_D7N2EKCX4Sj_O628": [
+   "blockage=curtains"
+  ],
+  "scene_033_cV4RVeZvu5T_O2": [
+   "door_material=mirror"
+  ],
+  "scene_034_e9zR4mvMWw7_O142": [
+   "door_state=ajar (2nd example)",
+   "marker material ceramic_tile"
+  ],
+  "scene_009_5ZKStnWn8Zo_O88": [
+   "enclosure=roofed_open_sides (2nd example)"
+  ],
+  "scene_018_EDJbREhghzL_O5": [
+   "marker material ground_vegetation_water"
+  ],
+  "scene_056_wc2JMjhGNzB_O53": [
+   "door_material=metal (2nd example)"
+  ],
+  "scene_024_Uxmj2M2itWa_O12": [
+   "marker material ceramic_tile (more)"
+  ],
+  "scene_031_ac26ZMwG7aT_O449": [
+   "marker material ceramic_tile (more)"
+  ],
+  "scene_041_qoiz87JEwZ2_O68": [
+   "first answer exterior point finish = composite",
+   "exterior unlike every selected walk (highest similarity 0.72)"
+  ],
+  "scene_040_q9vSo1VnCiC_O234": [
+   "exterior unlike every selected walk (highest similarity 0.68)"
+  ],
+  "scene_043_rPc6DW4iMge_O220": [
+   "first answer passes the opening, door sealed = air,sunlight,visible_light"
+  ]
+ }
+}

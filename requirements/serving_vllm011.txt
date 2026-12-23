@@ -1,0 +1,12 @@
+# Model servers, environment 1 (Python 3.11, CUDA 12.8): Ovis2.5-9B, InternVL3.5-14B, Kimi-VL-A3B (Instruct and
+# Thinking-2506), and the transformers server (scripts/hf_vlm_server.py) for Molmo2-8B and LLaVA-OneVision-1.5-8B.
+# Point BM_VLM_ENV at this environment's prefix (its bin/python runs the servers).
+vllm==0.11.0
+torch==2.8.0
+transformers==4.57.1
+xgrammar==0.1.25
+flash-attn==2.8.3
+numpy==2.2.6
+pillow==12.3.0
+httpx==0.28.1
+jsonschema==4.26.0

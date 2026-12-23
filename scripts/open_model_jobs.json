@@ -1,0 +1,1506 @@
+[
+ {
+  "job_id": "s1_glm46v_flash_main",
+  "gpus_needed": 1,
+  "estimate_h": 0.62,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_glm46v_flash_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.27,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_glm46v_flash_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.38,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_glm46v_flash_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.31,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_glm46v_flash_think_main",
+  "gpus_needed": 1,
+  "estimate_h": 1.44,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash_think --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_glm46v_flash_think_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.54,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash_think --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_glm46v_flash_think_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.83,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash_think --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_glm46v_flash_think_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.65,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash_think --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_internvl35_14b_main",
+  "gpus_needed": 1,
+  "estimate_h": 1.54,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_internvl35_14b_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.57,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_internvl35_14b_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.88,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_internvl35_14b_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.69,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_internvl35_14b_think_main",
+  "gpus_needed": 1,
+  "estimate_h": 3.86,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b_think --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_internvl35_14b_think_stability",
+  "gpus_needed": 1,
+  "estimate_h": 1.33,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b_think --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_internvl35_14b_think_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 2.15,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b_think --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_internvl35_14b_think_other",
+  "gpus_needed": 1,
+  "estimate_h": 1.63,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b_think --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_kimivl_a3b_instruct_main",
+  "gpus_needed": 1,
+  "estimate_h": 0.3,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_instruct --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_kimivl_a3b_instruct_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.16,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_instruct --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_kimivl_a3b_instruct_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.21,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_instruct --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_kimivl_a3b_instruct_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.18,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_instruct --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_kimivl_a3b_thinking2506_main",
+  "gpus_needed": 1,
+  "estimate_h": 2.62,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_kimivl_a3b_thinking2506_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.92,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_kimivl_a3b_thinking2506_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 1.47,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_kimivl_a3b_thinking2506_other",
+  "gpus_needed": 1,
+  "estimate_h": 1.13,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_llavaov15_8b_main",
+  "gpus_needed": 1,
+  "estimate_h": 1.32,
+  "command": "$PY -u scripts/final_s1.py run --model llavaov15_8b --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_llavaov15_8b_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.5,
+  "command": "$PY -u scripts/final_s1.py run --model llavaov15_8b --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_llavaov15_8b_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.77,
+  "command": "$PY -u scripts/final_s1.py run --model llavaov15_8b --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_llavaov15_8b_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.6,
+  "command": "$PY -u scripts/final_s1.py run --model llavaov15_8b --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_minicpmv47_35b_a3b_fp8_main",
+  "gpus_needed": 1,
+  "estimate_h": 0.21,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_minicpmv47_35b_a3b_fp8_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.14,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_minicpmv47_35b_a3b_fp8_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.16,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_minicpmv47_35b_a3b_fp8_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.15,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_minicpmv47_35b_a3b_fp8_think_main",
+  "gpus_needed": 1,
+  "estimate_h": 1.12,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_minicpmv47_35b_a3b_fp8_think_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.43,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_minicpmv47_35b_a3b_fp8_think_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.65,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_minicpmv47_35b_a3b_fp8_think_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.51,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_molmo2_8b_main",
+  "gpus_needed": 1,
+  "estimate_h": 1.21,
+  "command": "$PY -u scripts/final_s1.py run --model molmo2_8b --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_molmo2_8b_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.46,
+  "command": "$PY -u scripts/final_s1.py run --model molmo2_8b --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_molmo2_8b_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.71,
+  "command": "$PY -u scripts/final_s1.py run --model molmo2_8b --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_molmo2_8b_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.55,
+  "command": "$PY -u scripts/final_s1.py run --model molmo2_8b --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_ovis25_9b_main",
+  "gpus_needed": 1,
+  "estimate_h": 0.45,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_ovis25_9b_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.21,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_ovis25_9b_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.29,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_ovis25_9b_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.24,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_ovis25_9b_think_main",
+  "gpus_needed": 1,
+  "estimate_h": 1.55,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b_think --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_ovis25_9b_think_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.57,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b_think --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_ovis25_9b_think_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.89,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b_think --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_ovis25_9b_think_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.69,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b_think --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_qwen36_27b_fp8_main",
+  "gpus_needed": 1,
+  "estimate_h": 1.19,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_qwen36_27b_fp8_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.46,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_qwen36_27b_fp8_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.7,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_qwen36_27b_fp8_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.55,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_qwen36_27b_fp8_think_main",
+  "gpus_needed": 1,
+  "estimate_h": 12.13,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8_think --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_qwen36_27b_fp8_think_stability",
+  "gpus_needed": 1,
+  "estimate_h": 4.04,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_qwen36_27b_fp8_think_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 6.66,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_qwen36_27b_fp8_think_other",
+  "gpus_needed": 1,
+  "estimate_h": 5.01,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_qwen36_35b_a3b_fp8_main",
+  "gpus_needed": 1,
+  "estimate_h": 0.29,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_qwen36_35b_a3b_fp8_stability",
+  "gpus_needed": 1,
+  "estimate_h": 0.16,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_qwen36_35b_a3b_fp8_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 0.2,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_qwen36_35b_a3b_fp8_other",
+  "gpus_needed": 1,
+  "estimate_h": 0.18,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s1_qwen36_35b_a3b_fp8_think_main",
+  "gpus_needed": 1,
+  "estimate_h": 4.47,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --variants main --out-root results/stage1"
+ },
+ {
+  "job_id": "s1_qwen36_35b_a3b_fp8_think_stability",
+  "gpus_needed": 1,
+  "estimate_h": 1.53,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants stability:1,stability:2,stability:3 --out-root results/stage1_robustness/stability"
+ },
+ {
+  "job_id": "s1_qwen36_35b_a3b_fp8_think_paraphrase",
+  "gpus_needed": 1,
+  "estimate_h": 2.48,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage1_robustness/paraphrase"
+ },
+ {
+  "job_id": "s1_qwen36_35b_a3b_fp8_think_other",
+  "gpus_needed": 1,
+  "estimate_h": 1.88,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --subset robustness --variants format:free,format:choice,marker:alt,rotation:1,rotation:2 --out-root results/stage1_robustness/other"
+ },
+ {
+  "job_id": "s2_glm46v_flash_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.72,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants final,final_blind,final_free --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "q_glm46v_flash_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.07,
+  "command": "$PY -u scripts/final_questions.py run --model glm46v_flash --gpus {gpus} --port {port} --scope test --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants main,text_only --res results/questions_test/p0"
+ },
+ {
+  "job_id": "s2_glm46v_flash_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.71,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants final,final_blind,final_free --out-root results/stage2_test/p1"
+ },
+ {
+  "job_id": "q_glm46v_flash_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 0.92,
+  "command": "$PY -u scripts/final_questions.py run --model glm46v_flash --gpus {gpus} --port {port} --scope test --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants main,text_only --res results/questions_test/p1"
+ },
+ {
+  "job_id": "s2_glm46v_flash_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.81,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants final,final_blind,final_free --out-root results/stage2_test/p2"
+ },
+ {
+  "job_id": "q_glm46v_flash_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 0.9,
+  "command": "$PY -u scripts/final_questions.py run --model glm46v_flash --gpus {gpus} --port {port} --scope test --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants main,text_only --res results/questions_test/p2"
+ },
+ {
+  "job_id": "s2_glm46v_flash_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.8,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants final,final_blind,final_free --out-root results/stage2_test/p3"
+ },
+ {
+  "job_id": "q_glm46v_flash_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 0.96,
+  "command": "$PY -u scripts/final_questions.py run --model glm46v_flash --gpus {gpus} --port {port} --scope test --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants main,text_only --res results/questions_test/p3"
+ },
+ {
+  "job_id": "s2_glm46v_flash_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.71,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants final,final_blind,final_free --out-root results/stage2_test/p4"
+ },
+ {
+  "job_id": "q_glm46v_flash_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 0.86,
+  "command": "$PY -u scripts/final_questions.py run --model glm46v_flash --gpus {gpus} --port {port} --scope test --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants main,text_only --res results/questions_test/p4"
+ },
+ {
+  "job_id": "s2rob_glm46v_flash_stab1",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_glm46v_flash_p0"
+  ],
+  "estimate_h": 2.42,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --split robustness --variants stability:1,stability_blind:1 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_glm46v_flash_stab2",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_glm46v_flash_p0"
+  ],
+  "estimate_h": 2.42,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --split robustness --variants stability:2,stability_blind:2 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_glm46v_flash_stab3",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_glm46v_flash_p0"
+  ],
+  "estimate_h": 2.42,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --split robustness --variants stability:3,stability_blind:3 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_glm46v_flash_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_glm46v_flash_p0"
+  ],
+  "estimate_h": 3.38,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --split robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_glm46v_flash_pmem",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_glm46v_flash_p0"
+  ],
+  "estimate_h": 2.8,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --split robustness --variants paraphrase_memory:1,paraphrase_memory:2,paraphrase_memory:3,paraphrase_memory:4,paraphrase_memory:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_glm46v_flash_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_glm46v_flash_p0"
+  ],
+  "estimate_h": 3.06,
+  "command": "$PY -u scripts/final_s2.py run --model glm46v_flash --gpus {gpus} --port {port} --split robustness --variants rotation:1,rotation:2,rotation:3,marker:alt,memory:current_photo_only,memory:notes_only,memory:invariance,facts_in_text --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "qrob_glm46v_flash_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 3.01,
+  "command": "$PY -u scripts/final_questions.py run --model glm46v_flash --gpus {gpus} --port {port} --scope robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --res results/questions_test/rob_para"
+ },
+ {
+  "job_id": "qrob_glm46v_flash_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 1.93,
+  "command": "$PY -u scripts/final_questions.py run --model glm46v_flash --gpus {gpus} --port {port} --scope robustness --variants rotation:1,rotation:2,rotation:3,rotation:4,marker:alt,format:off:free,format:off:json,format:off:choice,format:on:free,format:on:choice --res results/questions_test/rob_other"
+ },
+ {
+  "job_id": "s2_minicpmv47_35b_a3b_fp8_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.57,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants final,final_blind,final_free --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "q_minicpmv47_35b_a3b_fp8_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.17,
+  "command": "$PY -u scripts/final_questions.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants main,text_only --res results/questions_test/p0"
+ },
+ {
+  "job_id": "s2_minicpmv47_35b_a3b_fp8_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 3.77,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants final,final_blind,final_free --out-root results/stage2_test/p1"
+ },
+ {
+  "job_id": "q_minicpmv47_35b_a3b_fp8_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.01,
+  "command": "$PY -u scripts/final_questions.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants main,text_only --res results/questions_test/p1"
+ },
+ {
+  "job_id": "s2_minicpmv47_35b_a3b_fp8_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 3.84,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants final,final_blind,final_free --out-root results/stage2_test/p2"
+ },
+ {
+  "job_id": "q_minicpmv47_35b_a3b_fp8_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 0.99,
+  "command": "$PY -u scripts/final_questions.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants main,text_only --res results/questions_test/p2"
+ },
+ {
+  "job_id": "s2_minicpmv47_35b_a3b_fp8_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 3.83,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants final,final_blind,final_free --out-root results/stage2_test/p3"
+ },
+ {
+  "job_id": "q_minicpmv47_35b_a3b_fp8_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.06,
+  "command": "$PY -u scripts/final_questions.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants main,text_only --res results/questions_test/p3"
+ },
+ {
+  "job_id": "s2_minicpmv47_35b_a3b_fp8_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 3.77,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants final,final_blind,final_free --out-root results/stage2_test/p4"
+ },
+ {
+  "job_id": "q_minicpmv47_35b_a3b_fp8_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 0.94,
+  "command": "$PY -u scripts/final_questions.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants main,text_only --res results/questions_test/p4"
+ },
+ {
+  "job_id": "s2rob_minicpmv47_35b_a3b_fp8_stab1",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_minicpmv47_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 1.95,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:1,stability_blind:1 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_minicpmv47_35b_a3b_fp8_stab2",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_minicpmv47_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 1.95,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:2,stability_blind:2 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_minicpmv47_35b_a3b_fp8_stab3",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_minicpmv47_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 1.95,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:3,stability_blind:3 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_minicpmv47_35b_a3b_fp8_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_minicpmv47_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 2.71,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_minicpmv47_35b_a3b_fp8_pmem",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_minicpmv47_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 2.25,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants paraphrase_memory:1,paraphrase_memory:2,paraphrase_memory:3,paraphrase_memory:4,paraphrase_memory:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_minicpmv47_35b_a3b_fp8_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_minicpmv47_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 2.45,
+  "command": "$PY -u scripts/final_s2.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants rotation:1,rotation:2,rotation:3,marker:alt,memory:current_photo_only,memory:notes_only,memory:invariance,facts_in_text --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "qrob_minicpmv47_35b_a3b_fp8_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 3.35,
+  "command": "$PY -u scripts/final_questions.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --scope robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --res results/questions_test/rob_para"
+ },
+ {
+  "job_id": "qrob_minicpmv47_35b_a3b_fp8_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 2.14,
+  "command": "$PY -u scripts/final_questions.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --scope robustness --variants rotation:1,rotation:2,rotation:3,rotation:4,marker:alt,format:off:free,format:off:json,format:off:choice,format:on:free,format:on:choice --res results/questions_test/rob_other"
+ },
+ {
+  "job_id": "s2_ovis25_9b_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 7.13,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants final,final_blind,final_free --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "q_ovis25_9b_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.77,
+  "command": "$PY -u scripts/final_questions.py run --model ovis25_9b --gpus {gpus} --port {port} --scope test --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants main,text_only --res results/questions_test/p0"
+ },
+ {
+  "job_id": "s2_ovis25_9b_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.87,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants final,final_blind,final_free --out-root results/stage2_test/p1"
+ },
+ {
+  "job_id": "q_ovis25_9b_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.5,
+  "command": "$PY -u scripts/final_questions.py run --model ovis25_9b --gpus {gpus} --port {port} --scope test --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants main,text_only --res results/questions_test/p1"
+ },
+ {
+  "job_id": "s2_ovis25_9b_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.99,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants final,final_blind,final_free --out-root results/stage2_test/p2"
+ },
+ {
+  "job_id": "q_ovis25_9b_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.48,
+  "command": "$PY -u scripts/final_questions.py run --model ovis25_9b --gpus {gpus} --port {port} --scope test --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants main,text_only --res results/questions_test/p2"
+ },
+ {
+  "job_id": "s2_ovis25_9b_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.97,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants final,final_blind,final_free --out-root results/stage2_test/p3"
+ },
+ {
+  "job_id": "q_ovis25_9b_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.59,
+  "command": "$PY -u scripts/final_questions.py run --model ovis25_9b --gpus {gpus} --port {port} --scope test --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants main,text_only --res results/questions_test/p3"
+ },
+ {
+  "job_id": "s2_ovis25_9b_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.87,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants final,final_blind,final_free --out-root results/stage2_test/p4"
+ },
+ {
+  "job_id": "q_ovis25_9b_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.4,
+  "command": "$PY -u scripts/final_questions.py run --model ovis25_9b --gpus {gpus} --port {port} --scope test --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants main,text_only --res results/questions_test/p4"
+ },
+ {
+  "job_id": "s2rob_ovis25_9b_stab1",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_ovis25_9b_p0"
+  ],
+  "estimate_h": 2.99,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --split robustness --variants stability:1,stability_blind:1 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_ovis25_9b_stab2",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_ovis25_9b_p0"
+  ],
+  "estimate_h": 2.99,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --split robustness --variants stability:2,stability_blind:2 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_ovis25_9b_stab3",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_ovis25_9b_p0"
+  ],
+  "estimate_h": 2.99,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --split robustness --variants stability:3,stability_blind:3 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_ovis25_9b_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_ovis25_9b_p0"
+  ],
+  "estimate_h": 4.2,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --split robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_ovis25_9b_pmem",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_ovis25_9b_p0"
+  ],
+  "estimate_h": 3.47,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --split robustness --variants paraphrase_memory:1,paraphrase_memory:2,paraphrase_memory:3,paraphrase_memory:4,paraphrase_memory:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_ovis25_9b_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_ovis25_9b_p0"
+  ],
+  "estimate_h": 3.79,
+  "command": "$PY -u scripts/final_s2.py run --model ovis25_9b --gpus {gpus} --port {port} --split robustness --variants rotation:1,rotation:2,rotation:3,marker:alt,memory:current_photo_only,memory:notes_only,memory:invariance,facts_in_text --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "qrob_ovis25_9b_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 5.21,
+  "command": "$PY -u scripts/final_questions.py run --model ovis25_9b --gpus {gpus} --port {port} --scope robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --res results/questions_test/rob_para"
+ },
+ {
+  "job_id": "qrob_ovis25_9b_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 3.29,
+  "command": "$PY -u scripts/final_questions.py run --model ovis25_9b --gpus {gpus} --port {port} --scope robustness --variants rotation:1,rotation:2,rotation:3,rotation:4,marker:alt,format:off:free,format:off:json,format:off:choice,format:on:free,format:on:choice --res results/questions_test/rob_other"
+ },
+ {
+  "job_id": "s2_internvl35_14b_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 15.32,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants final,final_blind,final_free --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "q_internvl35_14b_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 3.67,
+  "command": "$PY -u scripts/final_questions.py run --model internvl35_14b --gpus {gpus} --port {port} --scope test --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants main,text_only --res results/questions_test/p0"
+ },
+ {
+  "job_id": "s2_internvl35_14b_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 12.57,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants final,final_blind,final_free --out-root results/stage2_test/p1"
+ },
+ {
+  "job_id": "q_internvl35_14b_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 3.09,
+  "command": "$PY -u scripts/final_questions.py run --model internvl35_14b --gpus {gpus} --port {port} --scope test --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants main,text_only --res results/questions_test/p1"
+ },
+ {
+  "job_id": "s2_internvl35_14b_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 12.83,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants final,final_blind,final_free --out-root results/stage2_test/p2"
+ },
+ {
+  "job_id": "q_internvl35_14b_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 3.05,
+  "command": "$PY -u scripts/final_questions.py run --model internvl35_14b --gpus {gpus} --port {port} --scope test --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants main,text_only --res results/questions_test/p2"
+ },
+ {
+  "job_id": "s2_internvl35_14b_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 12.8,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants final,final_blind,final_free --out-root results/stage2_test/p3"
+ },
+ {
+  "job_id": "q_internvl35_14b_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 3.28,
+  "command": "$PY -u scripts/final_questions.py run --model internvl35_14b --gpus {gpus} --port {port} --scope test --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants main,text_only --res results/questions_test/p3"
+ },
+ {
+  "job_id": "s2_internvl35_14b_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 12.57,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants final,final_blind,final_free --out-root results/stage2_test/p4"
+ },
+ {
+  "job_id": "q_internvl35_14b_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 2.86,
+  "command": "$PY -u scripts/final_questions.py run --model internvl35_14b --gpus {gpus} --port {port} --scope test --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants main,text_only --res results/questions_test/p4"
+ },
+ {
+  "job_id": "s2rob_internvl35_14b_stab1",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_internvl35_14b_p0"
+  ],
+  "estimate_h": 6.32,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --split robustness --variants stability:1,stability_blind:1 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_internvl35_14b_stab2",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_internvl35_14b_p0"
+  ],
+  "estimate_h": 6.32,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --split robustness --variants stability:2,stability_blind:2 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_internvl35_14b_stab3",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_internvl35_14b_p0"
+  ],
+  "estimate_h": 6.32,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --split robustness --variants stability:3,stability_blind:3 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_internvl35_14b_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_internvl35_14b_p0"
+  ],
+  "estimate_h": 8.95,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --split robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_internvl35_14b_pmem",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_internvl35_14b_p0"
+  ],
+  "estimate_h": 7.36,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --split robustness --variants paraphrase_memory:1,paraphrase_memory:2,paraphrase_memory:3,paraphrase_memory:4,paraphrase_memory:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_internvl35_14b_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_internvl35_14b_p0"
+  ],
+  "estimate_h": 8.06,
+  "command": "$PY -u scripts/final_s2.py run --model internvl35_14b --gpus {gpus} --port {port} --split robustness --variants rotation:1,rotation:2,rotation:3,marker:alt,memory:current_photo_only,memory:notes_only,memory:invariance,facts_in_text --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "qrob_internvl35_14b_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 11.14,
+  "command": "$PY -u scripts/final_questions.py run --model internvl35_14b --gpus {gpus} --port {port} --scope robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --res results/questions_test/rob_para"
+ },
+ {
+  "job_id": "qrob_internvl35_14b_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 6.99,
+  "command": "$PY -u scripts/final_questions.py run --model internvl35_14b --gpus {gpus} --port {port} --scope robustness --variants rotation:1,rotation:2,rotation:3,rotation:4,marker:alt,format:off:free,format:off:json,format:off:choice,format:on:free,format:on:choice --res results/questions_test/rob_other"
+ },
+ {
+  "job_id": "s2_kimivl_a3b_thinking2506_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 6.15,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants final,final_blind,final_free --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "q_kimivl_a3b_thinking2506_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.54,
+  "command": "$PY -u scripts/final_questions.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --scope test --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants main,text_only --res results/questions_test/p0"
+ },
+ {
+  "job_id": "s2_kimivl_a3b_thinking2506_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.06,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants final,final_blind,final_free --out-root results/stage2_test/p1"
+ },
+ {
+  "job_id": "q_kimivl_a3b_thinking2506_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.31,
+  "command": "$PY -u scripts/final_questions.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --scope test --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants main,text_only --res results/questions_test/p1"
+ },
+ {
+  "job_id": "s2_kimivl_a3b_thinking2506_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.17,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants final,final_blind,final_free --out-root results/stage2_test/p2"
+ },
+ {
+  "job_id": "q_kimivl_a3b_thinking2506_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.29,
+  "command": "$PY -u scripts/final_questions.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --scope test --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants main,text_only --res results/questions_test/p2"
+ },
+ {
+  "job_id": "s2_kimivl_a3b_thinking2506_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.16,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants final,final_blind,final_free --out-root results/stage2_test/p3"
+ },
+ {
+  "job_id": "q_kimivl_a3b_thinking2506_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.39,
+  "command": "$PY -u scripts/final_questions.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --scope test --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants main,text_only --res results/questions_test/p3"
+ },
+ {
+  "job_id": "s2_kimivl_a3b_thinking2506_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.06,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants final,final_blind,final_free --out-root results/stage2_test/p4"
+ },
+ {
+  "job_id": "q_kimivl_a3b_thinking2506_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 1.22,
+  "command": "$PY -u scripts/final_questions.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --scope test --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants main,text_only --res results/questions_test/p4"
+ },
+ {
+  "job_id": "s2rob_kimivl_a3b_thinking2506_stab1",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_kimivl_a3b_thinking2506_p0"
+  ],
+  "estimate_h": 2.59,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split robustness --variants stability:1,stability_blind:1 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_kimivl_a3b_thinking2506_stab2",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_kimivl_a3b_thinking2506_p0"
+  ],
+  "estimate_h": 2.59,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split robustness --variants stability:2,stability_blind:2 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_kimivl_a3b_thinking2506_stab3",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_kimivl_a3b_thinking2506_p0"
+  ],
+  "estimate_h": 2.59,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split robustness --variants stability:3,stability_blind:3 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_kimivl_a3b_thinking2506_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_kimivl_a3b_thinking2506_p0"
+  ],
+  "estimate_h": 3.63,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_kimivl_a3b_thinking2506_pmem",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_kimivl_a3b_thinking2506_p0"
+  ],
+  "estimate_h": 3.01,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split robustness --variants paraphrase_memory:1,paraphrase_memory:2,paraphrase_memory:3,paraphrase_memory:4,paraphrase_memory:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_kimivl_a3b_thinking2506_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_kimivl_a3b_thinking2506_p0"
+  ],
+  "estimate_h": 3.28,
+  "command": "$PY -u scripts/final_s2.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split robustness --variants rotation:1,rotation:2,rotation:3,marker:alt,memory:current_photo_only,memory:notes_only,memory:invariance,facts_in_text --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "qrob_kimivl_a3b_thinking2506_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 4.49,
+  "command": "$PY -u scripts/final_questions.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --scope robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --res results/questions_test/rob_para"
+ },
+ {
+  "job_id": "qrob_kimivl_a3b_thinking2506_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 2.85,
+  "command": "$PY -u scripts/final_questions.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --scope robustness --variants rotation:1,rotation:2,rotation:3,rotation:4,marker:alt,format:off:free,format:off:json,format:off:choice,format:on:free,format:on:choice --res results/questions_test/rob_other"
+ },
+ {
+  "job_id": "s2_qwen36_35b_a3b_fp8_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 21.31,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants final,final_blind,final_free --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "q_qwen36_35b_a3b_fp8_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 5.38,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants main,text_only --res results/questions_test/p0"
+ },
+ {
+  "job_id": "s2_qwen36_35b_a3b_fp8_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 17.47,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants final,final_blind,final_free --out-root results/stage2_test/p1"
+ },
+ {
+  "job_id": "q_qwen36_35b_a3b_fp8_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.52,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants main,text_only --res results/questions_test/p1"
+ },
+ {
+  "job_id": "s2_qwen36_35b_a3b_fp8_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 17.84,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants final,final_blind,final_free --out-root results/stage2_test/p2"
+ },
+ {
+  "job_id": "q_qwen36_35b_a3b_fp8_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.46,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants main,text_only --res results/questions_test/p2"
+ },
+ {
+  "job_id": "s2_qwen36_35b_a3b_fp8_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 17.79,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants final,final_blind,final_free --out-root results/stage2_test/p3"
+ },
+ {
+  "job_id": "q_qwen36_35b_a3b_fp8_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.8,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants main,text_only --res results/questions_test/p3"
+ },
+ {
+  "job_id": "s2_qwen36_35b_a3b_fp8_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 17.47,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants final,final_blind,final_free --out-root results/stage2_test/p4"
+ },
+ {
+  "job_id": "q_qwen36_35b_a3b_fp8_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 4.18,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants main,text_only --res results/questions_test/p4"
+ },
+ {
+  "job_id": "s2rob_qwen36_35b_a3b_fp8_stab1",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 8.76,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:1,stability_blind:1 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_35b_a3b_fp8_stab2",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 8.76,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:2,stability_blind:2 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_35b_a3b_fp8_stab3",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 8.76,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:3,stability_blind:3 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_35b_a3b_fp8_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 12.43,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_35b_a3b_fp8_pmem",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 10.21,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants paraphrase_memory:1,paraphrase_memory:2,paraphrase_memory:3,paraphrase_memory:4,paraphrase_memory:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_35b_a3b_fp8_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_35b_a3b_fp8_p0"
+  ],
+  "estimate_h": 11.18,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split robustness --variants rotation:1,rotation:2,rotation:3,marker:alt,memory:current_photo_only,memory:notes_only,memory:invariance,facts_in_text --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "qrob_qwen36_35b_a3b_fp8_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 16.49,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --scope robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --res results/questions_test/rob_para"
+ },
+ {
+  "job_id": "qrob_qwen36_35b_a3b_fp8_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 10.31,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --scope robustness --variants rotation:1,rotation:2,rotation:3,rotation:4,marker:alt,format:off:free,format:off:json,format:off:choice,format:on:free,format:on:choice --res results/questions_test/rob_other"
+ },
+ {
+  "job_id": "s2_qwen36_27b_fp8_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 54.56,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants final,final_blind,final_free --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "q_qwen36_27b_fp8_p0",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 12.73,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_002_1LXtFkjw3qL_O107,scene_006_2azQ1b91cZZ_O91,scene_009_5ZKStnWn8Zo_O88,scene_012_5ZKStnWn8Zo_O180,scene_026_Vvot9Ly1tCj_O23,scene_028_Vvot9Ly1tCj_O599,scene_031_ac26ZMwG7aT_O449,scene_035_kEZ7cmS4wCh_O56,scene_042_r1Q1Z4BcV1o_O469,scene_056_wc2JMjhGNzB_O53 --variants main,text_only --res results/questions_test/p0"
+ },
+ {
+  "job_id": "s2_qwen36_27b_fp8_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 44.69,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants final,final_blind,final_free --out-root results/stage2_test/p1"
+ },
+ {
+  "job_id": "q_qwen36_27b_fp8_p1",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 10.66,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_010_5ZKStnWn8Zo_O548,scene_049_vyrNrziPKCB_O1342,scene_027_Vvot9Ly1tCj_O617,scene_011_5ZKStnWn8Zo_O910,scene_052_vyrNrziPKCB_O20,scene_007_2azQ1b91cZZ_O165,scene_046_sT4fr6TAbpF_O292,scene_030_VzqfbhrpDEA_O1301,scene_043_rPc6DW4iMge_O220,scene_020_PX4nDJXEHrG_O121 --variants main,text_only --res results/questions_test/p1"
+ },
+ {
+  "job_id": "s2_qwen36_27b_fp8_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 45.63,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants final,final_blind,final_free --out-root results/stage2_test/p2"
+ },
+ {
+  "job_id": "q_qwen36_27b_fp8_p2",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 10.51,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_008_2azQ1b91cZZ_O677,scene_041_qoiz87JEwZ2_O68,scene_018_EDJbREhghzL_O5,scene_054_vyrNrziPKCB_O927,scene_045_rPc6DW4iMge_O85,scene_053_vyrNrziPKCB_O87,scene_048_vyrNrziPKCB_O1054,scene_044_rPc6DW4iMge_O242,scene_047_sT4fr6TAbpF_O322,scene_036_p5wJjkQkbXX_O113 --variants main,text_only --res results/questions_test/p2"
+ },
+ {
+  "job_id": "s2_qwen36_27b_fp8_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 45.51,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants final,final_blind,final_free --out-root results/stage2_test/p3"
+ },
+ {
+  "job_id": "q_qwen36_27b_fp8_p3",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 11.33,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_017_D7N2EKCX4Sj_O9,scene_055_vyrNrziPKCB_O965,scene_032_b8cTxDM8gDG_O302,scene_015_D7N2EKCX4Sj_O628,scene_038_p5wJjkQkbXX_O597,scene_003_1LXtFkjw3qL_O265,scene_050_vyrNrziPKCB_O1335,scene_037_p5wJjkQkbXX_O570,scene_024_Uxmj2M2itWa_O12,scene_029_Vvot9Ly1tCj_O608 --variants main,text_only --res results/questions_test/p3"
+ },
+ {
+  "job_id": "s2_qwen36_27b_fp8_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 44.69,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants final,final_blind,final_free --out-root results/stage2_test/p4"
+ },
+ {
+  "job_id": "q_qwen36_27b_fp8_p4",
+  "priority": 1,
+  "gpus_needed": 1,
+  "estimate_h": 9.84,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --scope test --episodes scene_016_D7N2EKCX4Sj_O66,scene_004_1LXtFkjw3qL_O162,scene_021_PX4nDJXEHrG_O621,scene_013_82sE5b5pLXE_O510,scene_022_PX4nDJXEHrG_O995,scene_005_1pXnuDYAj8r_O746,scene_001_1LXtFkjw3qL_O103,scene_025_VFuaQ6m2Qom_O391,scene_033_cV4RVeZvu5T_O2,scene_051_vyrNrziPKCB_O1357 --variants main,text_only --res results/questions_test/p4"
+ },
+ {
+  "job_id": "s2rob_qwen36_27b_fp8_stab1",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_27b_fp8_p0"
+  ],
+  "estimate_h": 22.3,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:1,stability_blind:1 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_27b_fp8_stab2",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_27b_fp8_p0"
+  ],
+  "estimate_h": 22.3,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:2,stability_blind:2 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_27b_fp8_stab3",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_27b_fp8_p0"
+  ],
+  "estimate_h": 22.3,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split robustness --variants stability:3,stability_blind:3 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_27b_fp8_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_27b_fp8_p0"
+  ],
+  "estimate_h": 31.72,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_27b_fp8_pmem",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_27b_fp8_p0"
+  ],
+  "estimate_h": 26.03,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split robustness --variants paraphrase_memory:1,paraphrase_memory:2,paraphrase_memory:3,paraphrase_memory:4,paraphrase_memory:5 --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "s2rob_qwen36_27b_fp8_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "after": [
+   "s2_qwen36_27b_fp8_p0"
+  ],
+  "estimate_h": 28.51,
+  "command": "$PY -u scripts/final_s2.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split robustness --variants rotation:1,rotation:2,rotation:3,marker:alt,memory:current_photo_only,memory:notes_only,memory:invariance,facts_in_text --out-root results/stage2_test/p0"
+ },
+ {
+  "job_id": "qrob_qwen36_27b_fp8_para",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 39.45,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --scope robustness --variants paraphrase:1,paraphrase:2,paraphrase:3,paraphrase:4,paraphrase:5 --res results/questions_test/rob_para"
+ },
+ {
+  "job_id": "qrob_qwen36_27b_fp8_other",
+  "priority": 2,
+  "gpus_needed": 1,
+  "estimate_h": 24.59,
+  "command": "$PY -u scripts/final_questions.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --scope robustness --variants rotation:1,rotation:2,rotation:3,rotation:4,marker:alt,format:off:free,format:off:json,format:off:choice,format:on:free,format:on:choice --res results/questions_test/rob_other"
+ },
+ {
+  "job_id": "s1x_glm46v_flash_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.15,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_glm46v_flash_think_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.22,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model glm46v_flash_think --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_internvl35_14b_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.22,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_internvl35_14b_think_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.43,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model internvl35_14b_think --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_kimivl_a3b_instruct_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.12,
+  "priority": -1,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_instruct --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_kimivl_a3b_thinking2506_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.32,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model kimivl_a3b_thinking2506 --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_llavaov15_8b_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.21,
+  "priority": -1,
+  "command": "$PY -u scripts/final_s1.py run --model llavaov15_8b --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_minicpmv47_35b_a3b_fp8_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.11,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_minicpmv47_35b_a3b_fp8_think_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.19,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model minicpmv47_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_molmo2_8b_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.2,
+  "priority": -1,
+  "command": "$PY -u scripts/final_s1.py run --model molmo2_8b --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_ovis25_9b_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.13,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_ovis25_9b_think_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.23,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model ovis25_9b_think --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_qwen36_27b_fp8_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.19,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8 --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_qwen36_27b_fp8_think_arms",
+  "gpus_needed": 1,
+  "estimate_h": 1.15,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_27b_fp8_think --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_qwen36_35b_a3b_fp8_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.12,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8 --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ },
+ {
+  "job_id": "s1x_qwen36_35b_a3b_fp8_think_arms",
+  "gpus_needed": 1,
+  "estimate_h": 0.48,
+  "priority": 0,
+  "command": "$PY -u scripts/final_s1.py run --model qwen36_35b_a3b_fp8_think --gpus {gpus} --port {port} --split test --variants object:named,material:1,material:2,material:3 --out-root results/stage1_robustness/exploratory"
+ }
+]

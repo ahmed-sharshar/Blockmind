@@ -1,0 +1,202 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "claude-sonnet-5-5",
+ "model_version": "claude-sonnet-5-5",
+ "provider": "anthropic",
+ "date_started": "2026-12-15T22:18:21.435358+00:00",
+ "temperature": null,
+ "sampling": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort xhigh",
+ "reasoning_cap": 16384,
+ "effort": "xhigh",
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "sent as rendered (1280x1024 PNG / JPEG, base64); Anthropic resizes larger images server-side; the input tokens per request are in usage",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "e0b5aa0bf1ca5a4a668f63bdb62a0f16bce893a7d8ade0bbcd249ad180b0c94c",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "09f7b61292ee67e75bee4d57ecced71b252dc244a523f072711d0e500fb707c8",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "main",
+  "label": "main",
+  "sampling": "greedy",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {},
+  "format_texts": {},
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "parse": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {}
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "stage": "s1",
+  "reasoning_cap": 16384,
+  "effort": "xhigh",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort xhigh",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 16384 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 2.0,
+   "output": 10.0,
+   "cache_write": 2.5,
+   "cache_read": 0.1
+  },
+  "batch_discount": 0.5,
+  "model_max_output": null,
+  "image_resolution": "sent as rendered (1280x1024 PNG / JPEG, base64); Anthropic resizes larger images server-side; the input tokens per request are in usage",
+  "cache": "cache_control (ttl 1h) on the system text and the last block of the shared prefix (cache_prefix_blocks); none when cache_prefix_blocks is None",
+  "batch": "Anthropic Message Batches (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "{'type': 'adaptive', 'display': 'summarized'} + output_config.effort",
+  "streaming": "requests with max_tokens > 16000 stream",
+  "identity": {
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "stage": "s1",
+   "reasoning_cap": 16384,
+   "effort": "xhigh",
+   "answer_format": "json_schema (provider structured outputs)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-15T22:18:21.435021+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 300,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 600,
+   "batch": true,
+   "max_cost": 113.4,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-15T22:22:21.327602+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 600,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 1200,
+   "batch": true,
+   "max_cost": 228.98,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-15T22:25:18.299249+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 900,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 1800,
+   "batch": true,
+   "max_cost": 344.54,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-15T22:29:14.695227+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 1200,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 2400,
+   "batch": true,
+   "max_cost": 460.1,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-15T22:32:11.095860+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 1500,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 3108,
+   "batch": true,
+   "max_cost": 575.67,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-15T22:35:18.757846+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 4016,
+   "batch": true,
+   "max_cost": 688.02,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

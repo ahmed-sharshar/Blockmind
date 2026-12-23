@@ -1,0 +1,92 @@
+{
+  "created": "2026-12-09",
+  "protocol": "final-20261209",
+  "memory_controls": {
+    "current_photo_only": {
+      "what": "no memory: only the current photo k, no notes (review gap 5: benefit of notes = M_note - this)",
+      "families": [
+        "M_recall",
+        "M_applyA",
+        "M_applyD"
+      ],
+      "rounds": "the item's rounds (as M_note)",
+      "context": [
+        {
+          "type": "text",
+          "text": "You walked through the house one image at a time and kept no notes; earlier images are no longer available.\nCurrent view: Image {k}."
+        },
+        {
+          "type": "text",
+          "text": "Image {k}:"
+        },
+        {
+          "type": "image",
+          "frame": "k"
+        }
+      ],
+      "compare_with": "M_note and M_blind on the same items and rounds"
+    },
+    "notes_only": {
+      "what": "the model's own notes (the same notes as M_note) without the current photo",
+      "families": [
+        "M_recall",
+        "M_applyA"
+      ],
+      "excluded": {
+        "M_applyD": "its second surface is shown only in the current view, so without the photo the question has no visible partner"
+      },
+      "rounds": "the item's rounds with k >= 2 (at k = 1 there are no notes: that is M_blind)",
+      "context": "the final M_note context text verbatim up to and including '>>>' (intro, notes header, notes), then this line instead of 'Current view: Image {k}.'; no image",
+      "last_line": "The current view, Image {k}, is not shown in this control condition; answer from your notes alone.",
+      "m_note_intro": "You walked through the house one image at a time and could keep only short written notes; earlier images are no longer available.",
+      "notes_header": {
+        "k = 2": "Your notes, written by you after Image 1:",
+        "k > 2": "Your notes, written by you after each of Images 1 to {k_minus_1}:"
+      },
+      "builder": "notes_only_from_m_note(m_note_blocks, k)",
+      "compare_with": "M_note (the effect of the current photo) and current_photo_only (the 2 x 2 notes x photo)"
+    },
+    "invariance": {
+      "what": "M_full with the earlier photos (Images 1..k-1) shown out of walking order, each with its own 'Image j:' label, and the current Image k last; the M_full sentence after the photos is unchanged (no text is added). Correct recall should not change (VSI-SUPER critique).",
+      "families": [
+        "M_recall",
+        "M_applyA",
+        "M_applyD"
+      ],
+      "rounds": "the item's rounds with k >= 3 (at least two earlier photos to shuffle)",
+      "context": "for j in invariance_order(episode_id, k): 'Image j:' + photo j; then M_full's own sentence 'You have walked through Images 1 to {k} so far; Image {k} is your current view.'",
+      "order": "order = list(range(1, k)); random.Random(f'final-invariance|{episode_id}|{k}').shuffle(order); if order is the walking order: order = order[1:] + order[:1]; then k last (one order per walk and round, so a walk's requests share their prefix)",
+      "compare_with": "M_full on the same items and rounds: accuracy and the share of answers that change"
+    },
+    "question_text": "unchanged (the final S2-M question of the item)",
+    "builder": "context_blocks(control, episode, k=..., m_note_blocks=...)"
+  },
+  "facts_in_text": {
+    "what": "S2-A with the correct S2-P and S2-O facts given as text (Prism-style decoupling: misreading the scene vs reasoning about sun and rain)",
+    "family": "A_exposure (all four scenarios, 3 samples as the main S2-A)",
+    "context": "the 12 walk photos as in the main S2-A request, then the facts block, then the unchanged S2-A question text",
+    "header": "Accurate facts about the marked surfaces and the opening in these images, from the reference annotations:",
+    "marker_line": "Marker {n} ({images}, {where}): {entry}; finish {finish}; {reflectance}; shelter: {shelter}.",
+    "opening_line": "OPENING{where}: {kind}; width: {width}; see-through: {see_through}; blocking: {blocking}; observed state: {state}.",
+    "layout": "header, '<<<', one marker line per marker (QC-removed markers omitted), the OPENING line, '>>>'; {where} = ' (' + images_phrase(opening frames) + ')' when the frames are given",
+    "values": {
+      "entry": "final_common.oracle_entry_text(paint_rule(...)) of the FINAL key (never a paint entry; a painted wall or ceiling with an unseen substrate reads 'gypsum_board or a plaster entry')",
+      "finish": "the final key's finish, underscores as spaces (as the M_oracle notes)",
+      "reflectance": {
+        "reflective": "reflective",
+        "non_reflective": "not reflective"
+      },
+      "shelter": {
+        "overhead": "solid roof / overhang",
+        "slats_lattice": "slats or lattice, partial",
+        "none": "open sky",
+        "partial": "other partial cover",
+        "not_sure": "not sure"
+      },
+      "opening": "the final S2-O key (kind, width, see_through, blocking, state; not_applicable as 'not applicable'); see-through and state with the S2-O option labels; a state that differs between images (door-state flag) lists every accepted state + ' (it differs between images)'",
+      "unknown": "a not_determinable or missing value reads 'unknown'"
+    },
+    "builder": "facts_text(facts)",
+    "example": "Accurate facts about the marked surfaces and the opening in these images, from the reference annotations:\n<<<\nMarker 1 (Images 2 and 3, before walking through the OPENING): reference entry ceramic_tile_glazed (ceramic or porcelain tile); finish glazed; reflective; shelter: solid roof / overhang.\nMarker 2 (Image 5, before walking through the OPENING): reference entry gypsum_board or a plaster entry (plaster, gypsum board or render); finish painted; not reflective; shelter: solid roof / overhang.\nMarker 3 (Images 8 and 9, after walking through the OPENING): reference entry concrete_pavement (concrete or cement-based); finish untreated; not reflective; shelter: open sky.\nOPENING (Images 6 and 7): door; width: single door; see-through: clear glass; blocking: none; observed state: open.\n>>>"
+  }
+}

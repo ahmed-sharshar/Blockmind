@@ -1,0 +1,436 @@
+{
+  "scope": "capital Q through V scan IDs",
+  "review_type": "assistant RGB and geometry screening, not human GT",
+  "frozen_criteria_unchanged": true,
+  "rows": [
+    {
+      "candidate_id": "QUCTc6BB5sX:object:692:semi_outdoor",
+      "scan_id": "QUCTc6BB5sX",
+      "boundary_object_id": 692,
+      "context_class": "semi_outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/QUCTc6BB5sX_object_692_semi_outdoor_17598821d2_mask.jpg",
+      "sequence_sha256": "17598821d2",
+      "status": "accepted",
+      "assembly_id": "QUCTc6BB5sX:cellar_garage",
+      "note": "Brown hinged door is seen from enclosed brick cellar/hall before entering a functional garage; garage equipment and overhead door establish semi-outdoor label.",
+      "quality_flags": [],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "SN83YJsR3w2:object:1134:outdoor",
+      "scan_id": "SN83YJsR3w2",
+      "boundary_object_id": 1134,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/SN83YJsR3w2_object_1134_outdoor_efd589e161_mask.jpg",
+      "sequence_sha256": "efd589e161",
+      "status": "accepted",
+      "assembly_id": "SN83YJsR3w2:library_covered_terrace",
+      "note": "Large glazed/wood door assembly connects enclosed wood-panelled lounge to open-sided covered terrace; pre-crossing and outside lookback establish same opening.",
+      "quality_flags": [
+        "assembly_components_not_independent_boundaries"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Uxmj2M2itWa:object:10:outdoor",
+      "scan_id": "Uxmj2M2itWa",
+      "boundary_object_id": 10,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Uxmj2M2itWa_object_10_outdoor_7103b7984c_mask.jpg",
+      "sequence_sha256": "7103b7984c",
+      "status": "uncertain",
+      "assembly_id": "Uxmj2M2itWa:kitchen_courtyard_provisional",
+      "note": "Selected mesh sightings are only frames1 and4. Full-resolution frame1 projects the narrow target strip onto the stainless appliance face, with no clear visible exterior-door part there; frame4 shows a genuine partial door leaf/handle. Cannot certify two true RGB sightings or target-instance alignment from this witness. This is not a new material-recognizability threshold.",
+      "quality_flags": [
+        "mesh_rgb_visibility_disagreement_or_occlusion",
+        "target_identity_needs_review",
+        "partial_edge_only"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Uxmj2M2itWa:object:12:outdoor",
+      "scan_id": "Uxmj2M2itWa",
+      "boundary_object_id": 12,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Uxmj2M2itWa_object_12_outdoor_937ccd24d2_mask.jpg",
+      "sequence_sha256": "937ccd24d2",
+      "status": "accepted",
+      "assembly_id": "Uxmj2M2itWa:bedroom_courtyard",
+      "note": "Glazed metal exterior leaf with handle is recognizable in multiple bedroom-side preframes and courtyard-side lookbacks. Nearby kitchen opening should not be merged merely from proximity.",
+      "quality_flags": [
+        "frame_and_glass_component_target"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Uxmj2M2itWa:object:219:outdoor",
+      "scan_id": "Uxmj2M2itWa",
+      "boundary_object_id": 219,
+      "context_class": "outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/Uxmj2M2itWa_object_219_outdoor_7f9191f05b_mask.jpg",
+      "sequence_sha256": "7f9191f05b",
+      "status": "accepted",
+      "assembly_id": "Uxmj2M2itWa:foyer_colonnade",
+      "note": "Full-resolution first RGB confirms narrow glazed exterior leaf with sculptural metal handle, not wall art, at the foyer-to-open-colonnade threshold. Two pre-sightings are partial leaf views; retain quality flag but no extra hard gate.",
+      "quality_flags": [
+        "partial_edge_views",
+        "material_annotation_pending"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "VFuaQ6m2Qom:object:336:outdoor",
+      "scan_id": "VFuaQ6m2Qom",
+      "boundary_object_id": 336,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/VFuaQ6m2Qom_object_336_outdoor_f164b1886c_mask.jpg",
+      "sequence_sha256": "f164b1886c",
+      "status": "accepted",
+      "assembly_id": "VFuaQ6m2Qom:living_pool_patio",
+      "note": "French/glazed door structure at living-room to open-sided pool patio. Same physical aperture as O391; native frame/leaf component must not count separately.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O391"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "VFuaQ6m2Qom:object:391:outdoor",
+      "scan_id": "VFuaQ6m2Qom",
+      "boundary_object_id": 391,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/VFuaQ6m2Qom_object_391_outdoor_bc7ba0cdac_mask.jpg",
+      "sequence_sha256": "bc7ba0cdac",
+      "status": "accepted",
+      "assembly_id": "VFuaQ6m2Qom:living_pool_patio",
+      "note": "Same living-room French-door aperture as O336. Exterior pool/arched patio and interior lookbacks establish context; broad glass mesh sometimes fills view, so exact material pinpoint annotation remains separate.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O336",
+        "glass_mesh_visibility_not_material_gt"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "VVfe2KiqLaN:object:141:outdoor",
+      "scan_id": "VVfe2KiqLaN",
+      "boundary_object_id": 141,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/VVfe2KiqLaN_object_141_outdoor_b6b4b33ffb_mask.jpg",
+      "sequence_sha256": "b6b4b33ffb",
+      "status": "rejected",
+      "assembly_id": "VVfe2KiqLaN:covered_courtyard_door_141_280",
+      "note": "Selected native indoor region4 is visibly a roofed open-sided courtyard/colonnade outside the enclosed dining space. Preframes1-4 and6 already occupy it; only frame5 is region5. Thus the delivered stream does not have six frames before the true indoor-outdoor crossing. O141 and O280 are glass/frame of one leaf. Reject this witness, not all possible recovered routes.",
+      "quality_flags": [
+        "endpoint_context_taxonomy_mismatch",
+        "true_crossing_not_at_frame6_to7",
+        "merge_O280"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "VVfe2KiqLaN:object:280:outdoor",
+      "scan_id": "VVfe2KiqLaN",
+      "boundary_object_id": 280,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/VVfe2KiqLaN_object_280_outdoor_b6b4b33ffb_mask.jpg",
+      "sequence_sha256": "b6b4b33ffb",
+      "status": "rejected",
+      "assembly_id": "VVfe2KiqLaN:covered_courtyard_door_141_280",
+      "note": "Same selected RGB sequence and actual hinged door as O141. Native region4 incorrectly functions as indoor in search despite open-air courtyard content. Six pre-crossing indoor frames are not physically established.",
+      "quality_flags": [
+        "endpoint_context_taxonomy_mismatch",
+        "true_crossing_not_at_frame6_to7",
+        "merge_O141"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "VVfe2KiqLaN:object:284:outdoor",
+      "scan_id": "VVfe2KiqLaN",
+      "boundary_object_id": 284,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/VVfe2KiqLaN_object_284_outdoor_2465043c6d_mask.jpg",
+      "sequence_sha256": "2465043c6d",
+      "status": "rejected",
+      "assembly_id": "VVfe2KiqLaN:dining_courtyard_door_284_provisional",
+      "note": "Preframes1-5 begin in enclosed dining region5, but preframe6 is already in open-sided courtyard region4 before the reported region4-to10 crossing. Different door panel/association also carries threshold-distance flag. Requires corrected region taxonomy and recovered witness, not acceptance of current six-plus-six route.",
+      "quality_flags": [
+        "endpoint_context_taxonomy_mismatch",
+        "true_crossing_earlier_than_declared",
+        "physical_group_provisional"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:23:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 23,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_23_outdoor_3cc6cda8ee_mask.jpg",
+      "sequence_sha256": "3cc6cda8ee",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:bedroom_bbq_patio",
+      "note": "One sliding panel of the wide bedroom-to-covered-BBQ-patio opening. Same aperture as O27; genuinely open exterior beyond patio roof.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O27"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:27:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 27,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_27_outdoor_bb410d42a5_mask.jpg",
+      "sequence_sha256": "bb410d42a5",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:bedroom_bbq_patio",
+      "note": "Opposing sliding panel of same wide bedroom-to-BBQ-patio aperture as O23, not a second episode.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O23"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:557:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 557,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_557_outdoor_f64e8ca817_mask.jpg",
+      "sequence_sha256": "f64e8ca817",
+      "status": "rejected",
+      "assembly_id": null,
+      "note": "Cyan target is a white opaque interior/bathroom door in preframes1-3. The route actually leaves through a different glazed exterior door, visible in postframe10. Whole-segment proximity incorrectly associates the earlier interior door; threshold distance is about2.25m.",
+      "quality_flags": [
+        "wrong_interior_door_associated_to_exterior_crossing"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:593:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 593,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_593_outdoor_b747d19d82_mask.jpg",
+      "sequence_sha256": "b747d19d82",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:dining_patio_french_door",
+      "note": "One leaf of French-door assembly connecting enclosed dining room to covered open patio. Previews and outside lookbacks match O617 opposite leaf; geometry warning retained but no visible contradictory crossing.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O617",
+        "threshold_geometry_flag_retained"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:599:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 599,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_599_outdoor_6ad22af41a_mask.jpg",
+      "sequence_sha256": "6ad22af41a",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:living_pool_sliding_door",
+      "note": "Sliding living-room exit to pool and waterfront patio. Same wide physical aperture as opposite O618 panel.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O618"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:608:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 608,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_608_outdoor_8022d9e199_mask.jpg",
+      "sequence_sha256": "8022d9e199",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:side_hall_pool_patio",
+      "note": "Glazed hinged side-hall/patio door is partially seen in preframes1 and3 and clearly in outside lookback frame10. This is the correct exterior door, unlike nearby interior O557.",
+      "quality_flags": [
+        "partial_pre_sightings",
+        "material_annotation_pending"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:617:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 617,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_617_outdoor_2ccf47f11a_mask.jpg",
+      "sequence_sha256": "2ccf47f11a",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:dining_patio_french_door",
+      "note": "Opposite leaf of dining-room French-door assembly O593. Two distant partial pre-sightings satisfy frozen mesh visibility; outside lookbacks identify assembly.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O593",
+        "partial_pre_sightings"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:618:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 618,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_618_outdoor_99401bcea9_mask.jpg",
+      "sequence_sha256": "99401bcea9",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:living_pool_sliding_door",
+      "note": "Opposite slider panel of the same living-room-to-pool aperture as O599. Slightly over1m threshold diagnostic is compatible with this opening position; not a new independent boundary.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O599",
+        "threshold_distance_quality_flag"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:685:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 685,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_685_outdoor_542997155b_mask.jpg",
+      "sequence_sha256": "542997155b",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:front_entry_double_door",
+      "note": "Left opened front-entry leaf/frame seen only edge-on before exiting to driveway. Correct front-entry assembly is identifiable and frozen pixel rule passes; retain low-quality material-view flag, not an extra recognizability exclusion. Same wide aperture as O688.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O688",
+        "partial_edge_only",
+        "material_annotation_pending"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "Vvot9Ly1tCj:object:688:outdoor",
+      "scan_id": "Vvot9Ly1tCj",
+      "boundary_object_id": 688,
+      "context_class": "outdoor",
+      "profile": "looser_boundary",
+      "sheet": "rgb_review/Vvot9Ly1tCj_object_688_outdoor_bb7235686b_mask.jpg",
+      "sequence_sha256": "bb7235686b",
+      "status": "accepted",
+      "assembly_id": "Vvot9Ly1tCj:front_entry_double_door",
+      "note": "Opposite opened panel/edge of the same double front-entry assembly O685. Sparse edge views remain a quality limitation; no independent boundary count.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O685",
+        "partial_edge_only",
+        "material_annotation_pending"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "VzqfbhrpDEA:object:1295:outdoor",
+      "scan_id": "VzqfbhrpDEA",
+      "boundary_object_id": 1295,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/VzqfbhrpDEA_object_1295_outdoor_9692b64b22_mask.jpg",
+      "sequence_sha256": "9692b64b22",
+      "status": "accepted",
+      "assembly_id": "VzqfbhrpDEA:upper_landing_balcony",
+      "note": "Upstairs stair-landing to covered open balcony doorway, seen from hallway and reverse exterior views. Same aperture as perpendicular opened O1301 leaf/component. Different native level metadata is not an observed extra context crossing.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O1301",
+        "native_level_flag_reviewed"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "VzqfbhrpDEA:object:1301:outdoor",
+      "scan_id": "VzqfbhrpDEA",
+      "boundary_object_id": 1301,
+      "context_class": "outdoor",
+      "profile": "reference",
+      "sheet": "rgb_review/VzqfbhrpDEA_object_1301_outdoor_0b97a56509_mask.jpg",
+      "sequence_sha256": "0b97a56509",
+      "status": "accepted",
+      "assembly_id": "VzqfbhrpDEA:upper_landing_balcony",
+      "note": "Opened dark wooden leaf/component beside O1295 in the same upper landing-to-balcony aperture, visible in first two preframes and exterior lookbacks. Deduplicate assembly.",
+      "quality_flags": [
+        "assembly_component",
+        "merge_O1295",
+        "native_level_flag_reviewed"
+      ],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    },
+    {
+      "candidate_id": "VzqfbhrpDEA:object:532:semi_outdoor",
+      "scan_id": "VzqfbhrpDEA",
+      "boundary_object_id": 532,
+      "context_class": "semi_outdoor",
+      "profile": "extended_3_5m",
+      "sheet": "rgb_review/VzqfbhrpDEA_object_532_semi_outdoor_a5dcd6b3c0_mask.jpg",
+      "sequence_sha256": "a5dcd6b3c0",
+      "status": "accepted",
+      "assembly_id": "VzqfbhrpDEA:kitchen_garage",
+      "note": "Brown hinged door between enclosed kitchen/short vestibule and garage with cars/overhead doors. Correct door visible in preframes3-4; semi-outdoor garage is distinct from open-air.",
+      "quality_flags": [],
+      "reviewer": "assistant_independent_Q_V_RGB_and_exact_mask_review",
+      "human_certified": false
+    }
+  ],
+  "summary": {
+    "rows": 23,
+    "statuses": {
+      "accepted": 18,
+      "uncertain": 1,
+      "rejected": 4
+    },
+    "accepted_physical_assemblies": 12,
+    "accepted_houses": 6
+  }
+}

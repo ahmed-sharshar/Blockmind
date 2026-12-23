@@ -1,0 +1,4177 @@
+{
+ "about": "How annotations/annotator_1_stage2.json was completed: the recheck the annotator answered (every changed cell, old and new value), the finish relabels from their written answers, and the validator result of the complete file.",
+ "output_sha256": "55c52afff90754afabc38f2879a115e9325fd0e8aa4bd5dd65cd7e1985fb156f",
+ "relabels_applied": [
+  {
+   "episode_id": "scene_003_1LXtFkjw3qL_O265",
+   "marker_id": "E4",
+   "field": "finish",
+   "from": "polished",
+   "to": "coated_sealed",
+   "reason": "annotator_1 2026-10-25: varnished or lacquered wood is coated_sealed, not polished (wall, timber_decking)",
+   "path": "answers.surfaces.E4.finish"
+  },
+  {
+   "episode_id": "scene_006_2azQ1b91cZZ_O91",
+   "marker_id": "I2",
+   "field": "finish",
+   "from": "polished",
+   "to": "coated_sealed",
+   "reason": "annotator_1 2026-10-25: varnished or lacquered wood is coated_sealed, not polished (cabinet, softwood_spruce)",
+   "path": "answers.surfaces.I2.finish"
+  },
+  {
+   "episode_id": "scene_008_2azQ1b91cZZ_O677",
+   "marker_id": "I3",
+   "field": "finish",
+   "from": "polished",
+   "to": "coated_sealed",
+   "reason": "annotator_1 2026-10-25: varnished or lacquered wood is coated_sealed, not polished (ceiling, engineered_wood)",
+   "path": "answers.surfaces.I3.finish"
+  }
+ ],
+ "recheck": {
+  "recheck_id": "l2recheck-908e288189f63cf15b4d8d14",
+  "answered_until": "2026-11-15T18:09:51.393Z",
+  "answers": 412,
+  "changed": 139,
+  "changes": [
+   {
+    "id": "scene_001_1LXtFkjw3qL_O103:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_001_1LXtFkjw3qL_O103",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:28:28.567Z"
+   },
+   {
+    "id": "scene_001_1LXtFkjw3qL_O103:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_001_1LXtFkjw3qL_O103",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:28:29.366Z"
+   },
+   {
+    "id": "scene_001_1LXtFkjw3qL_O103:exposure:E3:d2:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.rain",
+    "episode_id": "scene_001_1LXtFkjw3qL_O103",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:28:42.417Z"
+   },
+   {
+    "id": "scene_001_1LXtFkjw3qL_O103:exposure:E4:d2:open:rain",
+    "path": "answers.surfaces.E4.reachable.d2.open.rain",
+    "episode_id": "scene_001_1LXtFkjw3qL_O103",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:28:59.538Z"
+   },
+   {
+    "id": "scene_001_1LXtFkjw3qL_O103:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_001_1LXtFkjw3qL_O103",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:29:01.988Z"
+   },
+   {
+    "id": "scene_001_1LXtFkjw3qL_O103:passage:d1:open",
+    "path": "checks.opening_passage.d1.open",
+    "episode_id": "scene_001_1LXtFkjw3qL_O103",
+    "from": [
+     "air",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:29:08.685Z"
+   },
+   {
+    "id": "scene_001_1LXtFkjw3qL_O103:passage:d1:sealed",
+    "path": "checks.opening_passage.d1.sealed",
+    "episode_id": "scene_001_1LXtFkjw3qL_O103",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:29:16.416Z"
+   },
+   {
+    "id": "scene_001_1LXtFkjw3qL_O103:visibility:I3:f10",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_001_1LXtFkjw3qL_O103",
+    "frame": "f10",
+    "from": [
+     "f08",
+     "f09",
+     "f11"
+    ],
+    "to": [
+     "f08",
+     "f09",
+     "f11"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:29:38.790Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:10.563Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:11.212Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:exposure:I3:d1:open:sun",
+    "path": "answers.surfaces.I3.reachable.d1.open.sun",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:16.298Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:exposure:I3:d1:open:rain",
+    "path": "answers.surfaces.I3.reachable.d1.open.rain",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:17.078Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:passage:d1:open",
+    "path": "checks.opening_passage.d1.open",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "from": [
+     "air",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:19.843Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:passage:d1:sealed",
+    "path": "checks.opening_passage.d1.sealed",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:20.972Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:visibility:I1:f09",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "frame": "f09",
+    "from": [
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f09",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "answer": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:29.601Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:visibility:I2:f09",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "frame": "f09",
+    "from": [
+     "f08",
+     "f10",
+     "f12"
+    ],
+    "to": [
+     "f08",
+     "f09",
+     "f10",
+     "f12"
+    ],
+    "answer": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:37.091Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:visibility:I3:f07",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "frame": "f07",
+    "from": [
+     "f07",
+     "f08",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f08",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:30:57.352Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:visibility:I3:f08",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "frame": "f08",
+    "from": [
+     "f08",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:31:02.686Z"
+   },
+   {
+    "id": "scene_002_1LXtFkjw3qL_O107:visibility:I4:f09",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "frame": "f09",
+    "from": [
+     "f08",
+     "f10",
+     "f12"
+    ],
+    "to": [
+     "f08",
+     "f09",
+     "f10",
+     "f12"
+    ],
+    "answer": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:31:06.779Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:E3",
+    "path": "answers.surfaces.E3.hierarchy_id",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": "timber_decking",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:32:05.366Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:E3",
+    "path": "answers.surfaces.E3.material",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": "timber decking",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:32:05.366Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:E3",
+    "path": "answers.surfaces.E3.substrate_known",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:32:05.366Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:E3",
+    "path": "answers.surfaces.E3.substrate_hierarchy_id",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:32:05.366Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:E3",
+    "path": "answers.surfaces.E3.substrate_material",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:32:05.366Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:I1",
+    "path": "answers.surfaces.I1.hierarchy_id",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": "plaster_cement",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:53:01.296Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:I1",
+    "path": "answers.surfaces.I1.material",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": "plaster cement",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:53:01.296Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:I1",
+    "path": "answers.surfaces.I1.substrate_known",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:01.296Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:I1",
+    "path": "answers.surfaces.I1.substrate_hierarchy_id",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:01.296Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:material:I1",
+    "path": "answers.surfaces.I1.substrate_material",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:01.296Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:32:29.295Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:32:32.367Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:passage:d1:sealed",
+    "path": "checks.opening_passage.d1.sealed",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": [
+     "sunlight",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:38.192Z"
+   },
+   {
+    "id": "scene_003_1LXtFkjw3qL_O265:passage:d2:sealed",
+    "path": "checks.opening_passage.d2.sealed",
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "from": [
+     "sunlight",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:39.775Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:material:E2",
+    "path": "answers.surfaces.E2.hierarchy_id",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "from": "timber_decking",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:53:45.683Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:material:E2",
+    "path": "answers.surfaces.E2.material",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "from": "timber decking",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:53:45.683Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:material:E2",
+    "path": "answers.surfaces.E2.substrate_known",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:45.683Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:material:E2",
+    "path": "answers.surfaces.E2.substrate_hierarchy_id",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:45.683Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:material:E2",
+    "path": "answers.surfaces.E2.substrate_material",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:45.683Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:material:I3",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "kept": true,
+    "answered_at": "2026-11-15T17:33:01.291Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:33:14.095Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:33:14.827Z"
+   },
+   {
+    "id": "scene_004_1LXtFkjw3qL_O162:exposure:I1:d1:open:sun",
+    "path": "answers.surfaces.I1.reachable.d1.open.sun",
+    "episode_id": "scene_004_1LXtFkjw3qL_O162",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:33:22.658Z"
+   },
+   {
+    "id": "scene_005_1pXnuDYAj8r_O746:material:E2",
+    "episode_id": "scene_005_1pXnuDYAj8r_O746",
+    "kept": true,
+    "answered_at": "2026-11-15T17:34:42.851Z"
+   },
+   {
+    "id": "scene_005_1pXnuDYAj8r_O746:exposure:I1:d2:open:sun",
+    "path": "answers.surfaces.I1.reachable.d2.open.sun",
+    "episode_id": "scene_005_1pXnuDYAj8r_O746",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:35:02.596Z"
+   },
+   {
+    "id": "scene_005_1pXnuDYAj8r_O746:visibility:I3:f08",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_005_1pXnuDYAj8r_O746",
+    "frame": "f08",
+    "from": [
+     "f08",
+     "f09"
+    ],
+    "to": [
+     "f09"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:35:19.992Z"
+   },
+   {
+    "id": "scene_005_1pXnuDYAj8r_O746:visibility:I3:f09",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_005_1pXnuDYAj8r_O746",
+    "frame": "f09",
+    "from": [
+     "f09"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:35:23.606Z"
+   },
+   {
+    "id": "scene_006_2azQ1b91cZZ_O91:material:I3",
+    "episode_id": "scene_006_2azQ1b91cZZ_O91",
+    "kept": true,
+    "answered_at": "2026-11-15T17:35:29.246Z"
+   },
+   {
+    "id": "scene_006_2azQ1b91cZZ_O91:exposure:E3:d2:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.sun",
+    "episode_id": "scene_006_2azQ1b91cZZ_O91",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:35:32.897Z"
+   },
+   {
+    "id": "scene_006_2azQ1b91cZZ_O91:exposure:E3:d2:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.rain",
+    "episode_id": "scene_006_2azQ1b91cZZ_O91",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:35:33.688Z"
+   },
+   {
+    "id": "scene_006_2azQ1b91cZZ_O91:passage:d1:sealed",
+    "path": "checks.opening_passage.d1.sealed",
+    "episode_id": "scene_006_2azQ1b91cZZ_O91",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:35:41.473Z"
+   },
+   {
+    "id": "scene_006_2azQ1b91cZZ_O91:visibility:I1:f12",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_006_2azQ1b91cZZ_O91",
+    "frame": "f12",
+    "from": [
+     "f12"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:35:44.861Z"
+   },
+   {
+    "id": "scene_006_2azQ1b91cZZ_O91:visibility:I3:f09",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_006_2azQ1b91cZZ_O91",
+    "frame": "f09",
+    "from": [
+     "f12"
+    ],
+    "to": [
+     "f12"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:35:57.789Z"
+   },
+   {
+    "id": "scene_007_2azQ1b91cZZ_O165:passage:d1:open",
+    "path": "checks.opening_passage.d1.open",
+    "episode_id": "scene_007_2azQ1b91cZZ_O165",
+    "from": [
+     "air",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:36:07.209Z"
+   },
+   {
+    "id": "scene_007_2azQ1b91cZZ_O165:passage:d1:sealed",
+    "path": "checks.opening_passage.d1.sealed",
+    "episode_id": "scene_007_2azQ1b91cZZ_O165",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:36:09.654Z"
+   },
+   {
+    "id": "scene_007_2azQ1b91cZZ_O165:visibility:I4:f10",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_007_2azQ1b91cZZ_O165",
+    "frame": "f10",
+    "from": [
+     "f07",
+     "f09"
+    ],
+    "to": [
+     "f07",
+     "f09"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:36:14.038Z"
+   },
+   {
+    "id": "scene_008_2azQ1b91cZZ_O677:material:E2",
+    "episode_id": "scene_008_2azQ1b91cZZ_O677",
+    "kept": true,
+    "answered_at": "2026-11-15T17:36:17.291Z"
+   },
+   {
+    "id": "scene_008_2azQ1b91cZZ_O677:exposure:I2:d2:open:sun",
+    "path": "answers.surfaces.I2.reachable.d2.open.sun",
+    "episode_id": "scene_008_2azQ1b91cZZ_O677",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:36:21.749Z"
+   },
+   {
+    "id": "scene_008_2azQ1b91cZZ_O677:exposure:I2:d2:sealed:sun",
+    "path": "answers.surfaces.I2.reachable.d2.sealed.sun",
+    "episode_id": "scene_008_2azQ1b91cZZ_O677",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:36:23.077Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:38:11.183Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:38:11.995Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:38:13.581Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:38:14.225Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:exposure:I4:d2:open:rain",
+    "path": "answers.surfaces.I4.reachable.d2.open.rain",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:38:22.067Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:visibility:I1:f07",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "frame": "f07",
+    "from": [
+     "f07",
+     "f08"
+    ],
+    "to": [
+     "f08"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:38:27.457Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:visibility:I1:f08",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "frame": "f08",
+    "from": [
+     "f08"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:38:29.374Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:visibility:I3:f07",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "frame": "f07",
+    "from": [
+     "f07",
+     "f08"
+    ],
+    "to": [
+     "f08"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:38:47.780Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:visibility:I3:f08",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "frame": "f08",
+    "from": [
+     "f08"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:38:48.538Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:visibility:I4:f08",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "frame": "f08",
+    "from": [
+     "f07",
+     "f08",
+     "f09"
+    ],
+    "to": [
+     "f07",
+     "f09"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:38:54.270Z"
+   },
+   {
+    "id": "scene_009_5ZKStnWn8Zo_O88:visibility:I4:f09",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "frame": "f09",
+    "from": [
+     "f07",
+     "f09"
+    ],
+    "to": [
+     "f07"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:38:55.137Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:material:E3",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "kept": true,
+    "answered_at": "2026-11-15T17:39:00.199Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:material:E4",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "kept": true,
+    "answered_at": "2026-11-15T17:39:29.863Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:material:I2",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "kept": true,
+    "answered_at": "2026-11-15T17:39:32.560Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:40:25.493Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:40:26.129Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:40:33.988Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:41:00.738Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:41:01.350Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:41:03.688Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:41:02.933Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E4:d1:open:sun",
+    "path": "answers.surfaces.E4.reachable.d1.open.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:10.862Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E4:d1:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:11.476Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:I1:d1:open:sun",
+    "path": "answers.surfaces.I1.reachable.d1.open.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:41:17.434Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:I1:d1:sealed:sun",
+    "path": "answers.surfaces.I1.reachable.d1.sealed.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:21.454Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:I3:d1:open:sun",
+    "path": "answers.surfaces.I3.reachable.d1.open.sun",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:52:52.381Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:exposure:E2:d2:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.rain",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:41:34.493Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:visibility:I1:f07",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "frame": "f07",
+    "from": [
+     "f07",
+     "f08",
+     "f09",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f08",
+     "f09",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:37.381Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:visibility:I1:f08",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "frame": "f08",
+    "from": [
+     "f08",
+     "f09",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f09",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:38.904Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:visibility:I2:f08",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "frame": "f08",
+    "from": [
+     "f07",
+     "f08",
+     "f09",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f07",
+     "f09",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:49.206Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:visibility:I2:f09",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "frame": "f09",
+    "from": [
+     "f07",
+     "f09",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f07",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:50.649Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:visibility:I2:f10",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "frame": "f10",
+    "from": [
+     "f07",
+     "f10",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f07",
+     "f11",
+     "f12"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:51.691Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:visibility:I2:f11",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "frame": "f11",
+    "from": [
+     "f07",
+     "f11",
+     "f12"
+    ],
+    "to": [
+     "f07",
+     "f12"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:52.430Z"
+   },
+   {
+    "id": "scene_010_5ZKStnWn8Zo_O548:visibility:I2:f12",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+    "frame": "f12",
+    "from": [
+     "f07",
+     "f12"
+    ],
+    "to": [
+     "f07"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:41:54.288Z"
+   },
+   {
+    "id": "scene_011_5ZKStnWn8Zo_O910:visibility:I1:f11",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_011_5ZKStnWn8Zo_O910",
+    "frame": "f11",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:42:04.652Z"
+   },
+   {
+    "id": "scene_012_5ZKStnWn8Zo_O180:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_012_5ZKStnWn8Zo_O180",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:42:19.174Z"
+   },
+   {
+    "id": "scene_012_5ZKStnWn8Zo_O180:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_012_5ZKStnWn8Zo_O180",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:42:19.747Z"
+   },
+   {
+    "id": "scene_012_5ZKStnWn8Zo_O180:visibility:I2:f07",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_012_5ZKStnWn8Zo_O180",
+    "frame": "f07",
+    "from": [
+     "f07"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:42:25.684Z"
+   },
+   {
+    "id": "scene_013_82sE5b5pLXE_O510:exposure:E4:d1:open:sun",
+    "path": "answers.surfaces.E4.reachable.d1.open.sun",
+    "episode_id": "scene_013_82sE5b5pLXE_O510",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:42:38.497Z"
+   },
+   {
+    "id": "scene_013_82sE5b5pLXE_O510:exposure:I4:d1:open:sun",
+    "path": "answers.surfaces.I4.reachable.d1.open.sun",
+    "episode_id": "scene_013_82sE5b5pLXE_O510",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:44:03.178Z"
+   },
+   {
+    "id": "scene_013_82sE5b5pLXE_O510:exposure:E2:d2:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.rain",
+    "episode_id": "scene_013_82sE5b5pLXE_O510",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:43:07.518Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:material:E3",
+    "path": "answers.surfaces.E3.hierarchy_id",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "fiber_cement_board",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:53:52.979Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:material:E3",
+    "path": "answers.surfaces.E3.material",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "fiber cement board",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:53:52.979Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:material:E3",
+    "path": "answers.surfaces.E3.substrate_known",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:52.979Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:material:E3",
+    "path": "answers.surfaces.E3.substrate_hierarchy_id",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:52.979Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:material:E3",
+    "path": "answers.surfaces.E3.substrate_material",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:53:52.979Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:43:24.764Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:43:25.345Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:43:26.490Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:43:27.182Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:exposure:E4:d1:open:sun",
+    "path": "answers.surfaces.E4.reachable.d1.open.sun",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:43:39.307Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:exposure:E4:d1:open:rain",
+    "path": "answers.surfaces.E4.reachable.d1.open.rain",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:43:40.031Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:exposure:I4:d1:open:sun",
+    "path": "answers.surfaces.I4.reachable.d1.open.sun",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:43:51.495Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:passage:d2:sealed",
+    "path": "checks.opening_passage.d2.sealed",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:44:08.006Z"
+   },
+   {
+    "id": "scene_014_ARNzJeq3xxb_O310:visibility:I3:f08",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_014_ARNzJeq3xxb_O310",
+    "frame": "f08",
+    "from": [
+     "f07"
+    ],
+    "to": [
+     "f07",
+     "f08"
+    ],
+    "answer": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:44:15.549Z"
+   },
+   {
+    "id": "scene_015_D7N2EKCX4Sj_O628:material:E1",
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "kept": true,
+    "answered_at": "2026-11-15T17:44:21.776Z"
+   },
+   {
+    "id": "scene_015_D7N2EKCX4Sj_O628:material:E2",
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "kept": true,
+    "answered_at": "2026-11-15T17:44:23.581Z"
+   },
+   {
+    "id": "scene_015_D7N2EKCX4Sj_O628:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:44:33.105Z"
+   },
+   {
+    "id": "scene_015_D7N2EKCX4Sj_O628:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:44:33.789Z"
+   },
+   {
+    "id": "scene_015_D7N2EKCX4Sj_O628:exposure:E4:d1:open:sun",
+    "path": "answers.surfaces.E4.reachable.d1.open.sun",
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:44:42.107Z"
+   },
+   {
+    "id": "scene_015_D7N2EKCX4Sj_O628:exposure:E4:d1:open:rain",
+    "path": "answers.surfaces.E4.reachable.d1.open.rain",
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:44:42.887Z"
+   },
+   {
+    "id": "scene_015_D7N2EKCX4Sj_O628:exposure:E4:d1:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.sun",
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:44:43.467Z"
+   },
+   {
+    "id": "scene_015_D7N2EKCX4Sj_O628:exposure:E4:d1:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.rain",
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:44:44.000Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:material:E2",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "kept": true,
+    "answered_at": "2026-11-15T17:44:47.869Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:44:52.470Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:44:53.114Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:44:54.700Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:44:55.360Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:00.414Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:01.440Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:02.000Z"
+   },
+   {
+    "id": "scene_016_D7N2EKCX4Sj_O66:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:02.557Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:material:E2",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "kept": true,
+    "answered_at": "2026-11-15T17:45:08.057Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:material:I4",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "kept": true,
+    "answered_at": "2026-11-15T17:45:10.315Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:16.574Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:17.966Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:20.778Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:21.326Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:21.939Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:22.773Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:exposure:I1:d1:open:sun",
+    "path": "answers.surfaces.I1.reachable.d1.open.sun",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:29.764Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:exposure:I1:d1:sealed:sun",
+    "path": "answers.surfaces.I1.reachable.d1.sealed.sun",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:33.836Z"
+   },
+   {
+    "id": "scene_018_EDJbREhghzL_O5:visibility:I3:f09",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "frame": "f09",
+    "from": [
+     "f07"
+    ],
+    "to": [
+     "f07"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:45:38.754Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:material:E2",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "kept": true,
+    "answered_at": "2026-11-15T17:47:51.719Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:material:I3",
+    "path": "answers.surfaces.I3.hierarchy_id",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "from": "mdf",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:48:00.562Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:material:I3",
+    "path": "answers.surfaces.I3.material",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "from": "mdf",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:48:00.562Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:material:I3",
+    "path": "answers.surfaces.I3.substrate_known",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:00.562Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:material:I3",
+    "path": "answers.surfaces.I3.substrate_hierarchy_id",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:00.562Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:material:I3",
+    "path": "answers.surfaces.I3.substrate_material",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:00.562Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:visibility:I4:f09",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "frame": "f09",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:05.163Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:visibility:I4:f10",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "frame": "f10",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:07.636Z"
+   },
+   {
+    "id": "scene_019_HxpKQynjfin_O103:visibility:I4:f11",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "frame": "f11",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:08.737Z"
+   },
+   {
+    "id": "scene_020_PX4nDJXEHrG_O121:material:E3",
+    "path": "answers.surfaces.E3.hierarchy_id",
+    "episode_id": "scene_020_PX4nDJXEHrG_O121",
+    "from": "gypsum_board",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:54:03.178Z"
+   },
+   {
+    "id": "scene_020_PX4nDJXEHrG_O121:material:E3",
+    "path": "answers.surfaces.E3.material",
+    "episode_id": "scene_020_PX4nDJXEHrG_O121",
+    "from": "gypsum board",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:54:03.178Z"
+   },
+   {
+    "id": "scene_020_PX4nDJXEHrG_O121:material:E3",
+    "path": "answers.surfaces.E3.substrate_known",
+    "episode_id": "scene_020_PX4nDJXEHrG_O121",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:03.178Z"
+   },
+   {
+    "id": "scene_020_PX4nDJXEHrG_O121:material:E3",
+    "path": "answers.surfaces.E3.substrate_hierarchy_id",
+    "episode_id": "scene_020_PX4nDJXEHrG_O121",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:03.178Z"
+   },
+   {
+    "id": "scene_020_PX4nDJXEHrG_O121:material:E3",
+    "path": "answers.surfaces.E3.substrate_material",
+    "episode_id": "scene_020_PX4nDJXEHrG_O121",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:03.178Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:17.843Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:18.503Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:19.131Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:19.704Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:22.141Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:22.770Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:23.390Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:23.970Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:27.275Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:27.839Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:28.408Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:28.972Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E4:d1:open:sun",
+    "path": "answers.surfaces.E4.reachable.d1.open.sun",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:32.169Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E4:d1:open:rain",
+    "path": "answers.surfaces.E4.reachable.d1.open.rain",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:32.706Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E4:d1:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.sun",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:33.247Z"
+   },
+   {
+    "id": "scene_021_PX4nDJXEHrG_O621:exposure:E4:d1:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.rain",
+    "episode_id": "scene_021_PX4nDJXEHrG_O621",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:34.448Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:material:I1",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "kept": true,
+    "answered_at": "2026-11-15T17:48:39.160Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:47.844Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:48.480Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:49.052Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:49.617Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:52.794Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:53.486Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:54.182Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:48:55.422Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:03.458Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:04.476Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:05.431Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:06.599Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E3:d2:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:13.835Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:E3:d2:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.rain",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:14.957Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:I3:d2:open:sun",
+    "path": "answers.surfaces.I3.reachable.d2.open.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:49:30.278Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:exposure:I3:d2:sealed:sun",
+    "path": "answers.surfaces.I3.reachable.d2.sealed.sun",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:49:30.834Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:visibility:I4:f09",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "frame": "f09",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:35.570Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:visibility:I4:f10",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "frame": "f10",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:36.517Z"
+   },
+   {
+    "id": "scene_022_PX4nDJXEHrG_O995:visibility:I4:f11",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_022_PX4nDJXEHrG_O995",
+    "frame": "f11",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:38.103Z"
+   },
+   {
+    "id": "scene_023_SN83YJsR3w2_O1134:material:E3",
+    "episode_id": "scene_023_SN83YJsR3w2_O1134",
+    "kept": true,
+    "answered_at": "2026-11-15T17:49:42.266Z"
+   },
+   {
+    "id": "scene_023_SN83YJsR3w2_O1134:material:I1",
+    "episode_id": "scene_023_SN83YJsR3w2_O1134",
+    "kept": true,
+    "answered_at": "2026-11-15T17:49:45.567Z"
+   },
+   {
+    "id": "scene_023_SN83YJsR3w2_O1134:material:I4",
+    "episode_id": "scene_023_SN83YJsR3w2_O1134",
+    "kept": true,
+    "answered_at": "2026-11-15T17:49:48.028Z"
+   },
+   {
+    "id": "scene_023_SN83YJsR3w2_O1134:exposure:E4:d2:open:sun",
+    "path": "answers.surfaces.E4.reachable.d2.open.sun",
+    "episode_id": "scene_023_SN83YJsR3w2_O1134",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:49:54.461Z"
+   },
+   {
+    "id": "scene_023_SN83YJsR3w2_O1134:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_023_SN83YJsR3w2_O1134",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:00.150Z"
+   },
+   {
+    "id": "scene_024_Uxmj2M2itWa_O12:passage:d1:open",
+    "path": "checks.opening_passage.d1.open",
+    "episode_id": "scene_024_Uxmj2M2itWa_O12",
+    "from": [
+     "air",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:03.798Z"
+   },
+   {
+    "id": "scene_024_Uxmj2M2itWa_O12:passage:d1:sealed",
+    "path": "checks.opening_passage.d1.sealed",
+    "episode_id": "scene_024_Uxmj2M2itWa_O12",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:04.697Z"
+   },
+   {
+    "id": "scene_024_Uxmj2M2itWa_O12:passage:d2:open",
+    "path": "checks.opening_passage.d2.open",
+    "episode_id": "scene_024_Uxmj2M2itWa_O12",
+    "from": [
+     "air",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:05.818Z"
+   },
+   {
+    "id": "scene_024_Uxmj2M2itWa_O12:passage:d2:sealed",
+    "path": "checks.opening_passage.d2.sealed",
+    "episode_id": "scene_024_Uxmj2M2itWa_O12",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:06.768Z"
+   },
+   {
+    "id": "scene_024_Uxmj2M2itWa_O12:visibility:I2:f10",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_024_Uxmj2M2itWa_O12",
+    "frame": "f10",
+    "from": [
+     "f12"
+    ],
+    "to": [
+     "f12"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:50:13.428Z"
+   },
+   {
+    "id": "scene_025_VFuaQ6m2Qom_O391:visibility:I4:f09",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_025_VFuaQ6m2Qom_O391",
+    "frame": "f09",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:50:18.585Z"
+   },
+   {
+    "id": "scene_025_VFuaQ6m2Qom_O391:visibility:I4:f10",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_025_VFuaQ6m2Qom_O391",
+    "frame": "f10",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:50:20.474Z"
+   },
+   {
+    "id": "scene_026_Vvot9Ly1tCj_O23:material:E2",
+    "episode_id": "scene_026_Vvot9Ly1tCj_O23",
+    "kept": true,
+    "answered_at": "2026-11-15T17:50:23.945Z"
+   },
+   {
+    "id": "scene_026_Vvot9Ly1tCj_O23:exposure:E4:d2:open:sun",
+    "path": "answers.surfaces.E4.reachable.d2.open.sun",
+    "episode_id": "scene_026_Vvot9Ly1tCj_O23",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:50:34.052Z"
+   },
+   {
+    "id": "scene_026_Vvot9Ly1tCj_O23:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_026_Vvot9Ly1tCj_O23",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:50:35.722Z"
+   },
+   {
+    "id": "scene_026_Vvot9Ly1tCj_O23:passage:d1:open",
+    "path": "checks.opening_passage.d1.open",
+    "episode_id": "scene_026_Vvot9Ly1tCj_O23",
+    "from": [
+     "air",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:38.288Z"
+   },
+   {
+    "id": "scene_026_Vvot9Ly1tCj_O23:passage:d1:sealed",
+    "path": "checks.opening_passage.d1.sealed",
+    "episode_id": "scene_026_Vvot9Ly1tCj_O23",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:39.163Z"
+   },
+   {
+    "id": "scene_026_Vvot9Ly1tCj_O23:passage:d2:sealed",
+    "path": "checks.opening_passage.d2.sealed",
+    "episode_id": "scene_026_Vvot9Ly1tCj_O23",
+    "from": [
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:39.942Z"
+   },
+   {
+    "id": "scene_026_Vvot9Ly1tCj_O23:visibility:I4:f11",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_026_Vvot9Ly1tCj_O23",
+    "frame": "f11",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "f11"
+    ],
+    "answer": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:50:46.422Z"
+   },
+   {
+    "id": "scene_027_Vvot9Ly1tCj_O617:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_027_Vvot9Ly1tCj_O617",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:51:01.346Z"
+   },
+   {
+    "id": "scene_027_Vvot9Ly1tCj_O617:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_027_Vvot9Ly1tCj_O617",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:51:02.110Z"
+   },
+   {
+    "id": "scene_028_Vvot9Ly1tCj_O599:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_028_Vvot9Ly1tCj_O599",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:07.020Z"
+   },
+   {
+    "id": "scene_028_Vvot9Ly1tCj_O599:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_028_Vvot9Ly1tCj_O599",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:08.742Z"
+   },
+   {
+    "id": "scene_028_Vvot9Ly1tCj_O599:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_028_Vvot9Ly1tCj_O599",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:10.046Z"
+   },
+   {
+    "id": "scene_028_Vvot9Ly1tCj_O599:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_028_Vvot9Ly1tCj_O599",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:10.610Z"
+   },
+   {
+    "id": "scene_028_Vvot9Ly1tCj_O599:exposure:E4:d1:open:rain",
+    "path": "answers.surfaces.E4.reachable.d1.open.rain",
+    "episode_id": "scene_028_Vvot9Ly1tCj_O599",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:15.084Z"
+   },
+   {
+    "id": "scene_028_Vvot9Ly1tCj_O599:exposure:E4:d1:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.rain",
+    "episode_id": "scene_028_Vvot9Ly1tCj_O599",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:15.637Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:material:E2",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "kept": true,
+    "answered_at": "2026-11-15T17:54:56.490Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:19.160Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:20.023Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:20.540Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:21.112Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:23.741Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:24.608Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:26.070Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:26.611Z"
+   },
+   {
+    "id": "scene_030_VzqfbhrpDEA_O1301:exposure:E4:d1:open:rain",
+    "path": "answers.surfaces.E4.reachable.d1.open.rain",
+    "episode_id": "scene_030_VzqfbhrpDEA_O1301",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:28.937Z"
+   },
+   {
+    "id": "scene_031_ac26ZMwG7aT_O449:visibility:I1:f12",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_031_ac26ZMwG7aT_O449",
+    "frame": "f12",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:51:37.100Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:material:I3",
+    "path": "answers.surfaces.I3.hierarchy_id",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "gypsum_board",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:55:01.218Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:material:I3",
+    "path": "answers.surfaces.I3.material",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "gypsum board",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T17:55:01.218Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:material:I3",
+    "path": "answers.surfaces.I3.substrate_known",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:01.218Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:material:I3",
+    "path": "answers.surfaces.I3.substrate_hierarchy_id",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:01.218Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:material:I3",
+    "path": "answers.surfaces.I3.substrate_material",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:01.218Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:52:09.097Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:exposure:E4:d1:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.rain",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:52:11.689Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:exposure:I4:d1:sealed:rain",
+    "path": "answers.surfaces.I4.reachable.d1.sealed.rain",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:52:15.454Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:exposure:E3:d2:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.rain",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:52:18.337Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:52:22.182Z"
+   },
+   {
+    "id": "scene_032_b8cTxDM8gDG_O302:exposure:I4:d2:sealed:rain",
+    "path": "answers.surfaces.I4.reachable.d2.sealed.rain",
+    "episode_id": "scene_032_b8cTxDM8gDG_O302",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:52:29.716Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:material:E2",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "kept": true,
+    "answered_at": "2026-11-15T17:55:11.874Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:material:E3",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "kept": true,
+    "answered_at": "2026-11-15T17:55:16.005Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:material:E4",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "kept": true,
+    "answered_at": "2026-11-15T17:55:18.395Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:20.959Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:21.524Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:23.440Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:22.868Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:passage:d1:open",
+    "path": "checks.opening_passage.d1.open",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "from": [
+     "air",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:55:24.857Z"
+   },
+   {
+    "id": "scene_033_cV4RVeZvu5T_O2:passage:d2:open",
+    "path": "checks.opening_passage.d2.open",
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "from": [
+     "rain",
+     "air"
+    ],
+    "to": [
+     "sunlight",
+     "rain",
+     "air"
+    ],
+    "changed": true,
+    "answered_at": "2026-11-15T17:55:26.261Z"
+   },
+   {
+    "id": "scene_035_kEZ7cmS4wCh_O56:material:E3",
+    "episode_id": "scene_035_kEZ7cmS4wCh_O56",
+    "kept": true,
+    "answered_at": "2026-11-15T17:55:29.640Z"
+   },
+   {
+    "id": "scene_035_kEZ7cmS4wCh_O56:material:I3",
+    "episode_id": "scene_035_kEZ7cmS4wCh_O56",
+    "kept": true,
+    "answered_at": "2026-11-15T17:55:31.639Z"
+   },
+   {
+    "id": "scene_035_kEZ7cmS4wCh_O56:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_035_kEZ7cmS4wCh_O56",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:34.896Z"
+   },
+   {
+    "id": "scene_035_kEZ7cmS4wCh_O56:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_035_kEZ7cmS4wCh_O56",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:55:37.401Z"
+   },
+   {
+    "id": "scene_035_kEZ7cmS4wCh_O56:exposure:E4:d1:open:sun",
+    "path": "answers.surfaces.E4.reachable.d1.open.sun",
+    "episode_id": "scene_035_kEZ7cmS4wCh_O56",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:43.035Z"
+   },
+   {
+    "id": "scene_035_kEZ7cmS4wCh_O56:exposure:E4:d1:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.sun",
+    "episode_id": "scene_035_kEZ7cmS4wCh_O56",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:55:44.256Z"
+   },
+   {
+    "id": "scene_035_kEZ7cmS4wCh_O56:exposure:E2:d2:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.sun",
+    "episode_id": "scene_035_kEZ7cmS4wCh_O56",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:55:48.912Z"
+   },
+   {
+    "id": "scene_035_kEZ7cmS4wCh_O56:exposure:E2:d2:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.rain",
+    "episode_id": "scene_035_kEZ7cmS4wCh_O56",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:55:51.799Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:material:E3",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "kept": true,
+    "answered_at": "2026-11-15T17:55:55.326Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:material:I4",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "kept": true,
+    "answered_at": "2026-11-15T17:55:57.716Z"
+   },
+   {
+    "id": "scene_038_p5wJjkQkbXX_O597:material:I4",
+    "episode_id": "scene_038_p5wJjkQkbXX_O597",
+    "kept": true,
+    "answered_at": "2026-11-15T17:55:58.861Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:03.116Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:03.919Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:04.635Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:05.216Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:I3:d1:open:sun",
+    "path": "answers.surfaces.I3.reachable.d1.open.sun",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:10.568Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:I3:d1:sealed:sun",
+    "path": "answers.surfaces.I3.reachable.d1.sealed.sun",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:11.514Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:E1:d2:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d2.sealed.rain",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T17:56:17.555Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:I3:d2:open:sun",
+    "path": "answers.surfaces.I3.reachable.d2.open.sun",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:21.050Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:I3:d2:sealed:sun",
+    "path": "answers.surfaces.I3.reachable.d2.sealed.sun",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:21.933Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:I4:d2:open:sun",
+    "path": "answers.surfaces.I4.reachable.d2.open.sun",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:56:28.506Z"
+   },
+   {
+    "id": "scene_037_p5wJjkQkbXX_O570:exposure:I4:d2:sealed:sun",
+    "path": "answers.surfaces.I4.reachable.d2.sealed.sun",
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:56:31.182Z"
+   },
+   {
+    "id": "scene_038_p5wJjkQkbXX_O597:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_038_p5wJjkQkbXX_O597",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:58:11.690Z"
+   },
+   {
+    "id": "scene_038_p5wJjkQkbXX_O597:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_038_p5wJjkQkbXX_O597",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:58:12.255Z"
+   },
+   {
+    "id": "scene_038_p5wJjkQkbXX_O597:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_038_p5wJjkQkbXX_O597",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:58:12.779Z"
+   },
+   {
+    "id": "scene_038_p5wJjkQkbXX_O597:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_038_p5wJjkQkbXX_O597",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:58:13.400Z"
+   },
+   {
+    "id": "scene_038_p5wJjkQkbXX_O597:exposure:E1:d2:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d2.sealed.sun",
+    "episode_id": "scene_038_p5wJjkQkbXX_O597",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:58:23.260Z"
+   },
+   {
+    "id": "scene_038_p5wJjkQkbXX_O597:exposure:E1:d2:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d2.sealed.rain",
+    "episode_id": "scene_038_p5wJjkQkbXX_O597",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T17:58:30.756Z"
+   },
+   {
+    "id": "scene_038_p5wJjkQkbXX_O597:exposure:I3:d2:open:sun",
+    "path": "answers.surfaces.I3.reachable.d2.open.sun",
+    "episode_id": "scene_038_p5wJjkQkbXX_O597",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:59:10.114Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:00:41.839Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:00:42.422Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:00:43.000Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:00:43.549Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E2:d2:open:rain",
+    "path": "answers.surfaces.E2.reachable.d2.open.rain",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:01:43.377Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E2:d2:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.rain",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:01:45.724Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E3:d2:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.rain",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:02:07.033Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:02:13.742Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:02:14.410Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:I1:d2:open:sun",
+    "path": "answers.surfaces.I1.reachable.d2.open.sun",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:02:19.202Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:exposure:I1:d2:sealed:sun",
+    "path": "answers.surfaces.I1.reachable.d2.sealed.sun",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:02:21.226Z"
+   },
+   {
+    "id": "scene_039_pRbA3pwrgk9_O406:visibility:I4:f11",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_039_pRbA3pwrgk9_O406",
+    "frame": "f11",
+    "from": [
+     "f07",
+     "f09"
+    ],
+    "to": [
+     "f07",
+     "f09",
+     "f11"
+    ],
+    "answer": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:02:27.498Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:06.750Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:09.582Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:10.771Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:03:32.370Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:03:34.697Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:03:35.660Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E4:d2:open:sun",
+    "path": "answers.surfaces.E4.reachable.d2.open.sun",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:03:42.136Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E4:d2:open:rain",
+    "path": "answers.surfaces.E4.reachable.d2.open.rain",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:03:42.788Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:03:46.483Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:03:47.080Z"
+   },
+   {
+    "id": "scene_040_q9vSo1VnCiC_O234:exposure:I4:d2:open:rain",
+    "path": "answers.surfaces.I4.reachable.d2.open.rain",
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:03:55.806Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:material:E3",
+    "path": "answers.surfaces.E3.hierarchy_id",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": "engineered_wood",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:47.611Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:material:E3",
+    "path": "answers.surfaces.E3.material",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": "engineered wood",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:47.611Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:material:E3",
+    "path": "answers.surfaces.E3.substrate_known",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:47.611Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:material:E3",
+    "path": "answers.surfaces.E3.substrate_hierarchy_id",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": null,
+    "to": "engineered_wood",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:47.611Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:material:E3",
+    "path": "answers.surfaces.E3.substrate_material",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": null,
+    "to": "engineered wood",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:47.611Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:exposure:E2:d2:open:sun",
+    "path": "answers.surfaces.E2.reachable.d2.open.sun",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:43.866Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:exposure:E2:d2:open:rain",
+    "path": "answers.surfaces.E2.reachable.d2.open.rain",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:44.598Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:exposure:E2:d2:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.sun",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:46.300Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:exposure:E2:d2:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.rain",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:47.222Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:visibility:I1:f10",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "frame": "f10",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "f10"
+    ],
+    "answer": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:04:50.957Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:visibility:I3:f08",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "frame": "f08",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:56.565Z"
+   },
+   {
+    "id": "scene_041_qoiz87JEwZ2_O68:visibility:I3:f12",
+    "path": "checks.indoor_visibility.I3",
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "frame": "f12",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:04:58.617Z"
+   },
+   {
+    "id": "scene_042_r1Q1Z4BcV1o_O469:material:E2",
+    "path": "answers.surfaces.E2.hierarchy_id",
+    "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+    "from": "engineered_wood",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:41.873Z"
+   },
+   {
+    "id": "scene_042_r1Q1Z4BcV1o_O469:material:E2",
+    "path": "answers.surfaces.E2.material",
+    "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+    "from": "engineered wood",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:41.873Z"
+   },
+   {
+    "id": "scene_042_r1Q1Z4BcV1o_O469:material:E2",
+    "path": "answers.surfaces.E2.substrate_known",
+    "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:41.873Z"
+   },
+   {
+    "id": "scene_042_r1Q1Z4BcV1o_O469:material:E2",
+    "path": "answers.surfaces.E2.substrate_hierarchy_id",
+    "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+    "from": null,
+    "to": "engineered_wood",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:41.873Z"
+   },
+   {
+    "id": "scene_042_r1Q1Z4BcV1o_O469:material:E2",
+    "path": "answers.surfaces.E2.substrate_material",
+    "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+    "from": null,
+    "to": "engineered wood",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:41.873Z"
+   },
+   {
+    "id": "scene_042_r1Q1Z4BcV1o_O469:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:05:56.297Z"
+   },
+   {
+    "id": "scene_042_r1Q1Z4BcV1o_O469:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:05:56.965Z"
+   },
+   {
+    "id": "scene_042_r1Q1Z4BcV1o_O469:visibility:I2:f07",
+    "path": "checks.indoor_visibility.I2",
+    "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+    "frame": "f07",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:05:59.912Z"
+   },
+   {
+    "id": "scene_043_rPc6DW4iMge_O220:exposure:E3:d2:open:sun",
+    "path": "answers.surfaces.E3.reachable.d2.open.sun",
+    "episode_id": "scene_043_rPc6DW4iMge_O220",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:06:11.699Z"
+   },
+   {
+    "id": "scene_043_rPc6DW4iMge_O220:exposure:E3:d2:open:rain",
+    "path": "answers.surfaces.E3.reachable.d2.open.rain",
+    "episode_id": "scene_043_rPc6DW4iMge_O220",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:06:13.227Z"
+   },
+   {
+    "id": "scene_043_rPc6DW4iMge_O220:exposure:E3:d2:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.sun",
+    "episode_id": "scene_043_rPc6DW4iMge_O220",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:15.370Z"
+   },
+   {
+    "id": "scene_043_rPc6DW4iMge_O220:exposure:E3:d2:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.rain",
+    "episode_id": "scene_043_rPc6DW4iMge_O220",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:15.966Z"
+   },
+   {
+    "id": "scene_043_rPc6DW4iMge_O220:passage:d1:sealed",
+    "path": "checks.opening_passage.d1.sealed",
+    "episode_id": "scene_043_rPc6DW4iMge_O220",
+    "from": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "to": [
+     "sunlight",
+     "air",
+     "visible_light"
+    ],
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:22.492Z"
+   },
+   {
+    "id": "scene_044_rPc6DW4iMge_O242:material:E2",
+    "path": "answers.surfaces.E2.hierarchy_id",
+    "episode_id": "scene_044_rPc6DW4iMge_O242",
+    "from": "engineered_wood",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:28.457Z"
+   },
+   {
+    "id": "scene_044_rPc6DW4iMge_O242:material:E2",
+    "path": "answers.surfaces.E2.material",
+    "episode_id": "scene_044_rPc6DW4iMge_O242",
+    "from": "engineered wood",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:28.457Z"
+   },
+   {
+    "id": "scene_044_rPc6DW4iMge_O242:material:E2",
+    "path": "answers.surfaces.E2.substrate_known",
+    "episode_id": "scene_044_rPc6DW4iMge_O242",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:28.457Z"
+   },
+   {
+    "id": "scene_044_rPc6DW4iMge_O242:material:E2",
+    "path": "answers.surfaces.E2.substrate_hierarchy_id",
+    "episode_id": "scene_044_rPc6DW4iMge_O242",
+    "from": null,
+    "to": "engineered_wood",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:28.457Z"
+   },
+   {
+    "id": "scene_044_rPc6DW4iMge_O242:material:E2",
+    "path": "answers.surfaces.E2.substrate_material",
+    "episode_id": "scene_044_rPc6DW4iMge_O242",
+    "from": null,
+    "to": "engineered wood",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:28.457Z"
+   },
+   {
+    "id": "scene_045_rPc6DW4iMge_O85:material:I3",
+    "path": "answers.surfaces.I3.hierarchy_id",
+    "episode_id": "scene_045_rPc6DW4iMge_O85",
+    "from": "engineered_wood",
+    "to": "paint_matte",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:36.259Z"
+   },
+   {
+    "id": "scene_045_rPc6DW4iMge_O85:material:I3",
+    "path": "answers.surfaces.I3.material",
+    "episode_id": "scene_045_rPc6DW4iMge_O85",
+    "from": "engineered wood",
+    "to": "paint matte",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:36.259Z"
+   },
+   {
+    "id": "scene_045_rPc6DW4iMge_O85:material:I3",
+    "path": "answers.surfaces.I3.substrate_known",
+    "episode_id": "scene_045_rPc6DW4iMge_O85",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:06:36.259Z"
+   },
+   {
+    "id": "scene_045_rPc6DW4iMge_O85:material:I3",
+    "path": "answers.surfaces.I3.substrate_hierarchy_id",
+    "episode_id": "scene_045_rPc6DW4iMge_O85",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T18:06:36.259Z"
+   },
+   {
+    "id": "scene_045_rPc6DW4iMge_O85:material:I3",
+    "path": "answers.surfaces.I3.substrate_material",
+    "episode_id": "scene_045_rPc6DW4iMge_O85",
+    "from": null,
+    "to": null,
+    "changed": false,
+    "answered_at": "2026-11-15T18:06:36.259Z"
+   },
+   {
+    "id": "scene_046_sT4fr6TAbpF_O292:exposure:E3:d2:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.sun",
+    "episode_id": "scene_046_sT4fr6TAbpF_O292",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:06:42.022Z"
+   },
+   {
+    "id": "scene_046_sT4fr6TAbpF_O292:exposure:E3:d2:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.rain",
+    "episode_id": "scene_046_sT4fr6TAbpF_O292",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:06:43.211Z"
+   },
+   {
+    "id": "scene_047_sT4fr6TAbpF_O322:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_047_sT4fr6TAbpF_O322",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:52.215Z"
+   },
+   {
+    "id": "scene_047_sT4fr6TAbpF_O322:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_047_sT4fr6TAbpF_O322",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:53.074Z"
+   },
+   {
+    "id": "scene_047_sT4fr6TAbpF_O322:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_047_sT4fr6TAbpF_O322",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:53.607Z"
+   },
+   {
+    "id": "scene_047_sT4fr6TAbpF_O322:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_047_sT4fr6TAbpF_O322",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T18:06:54.434Z"
+   },
+   {
+    "id": "scene_047_sT4fr6TAbpF_O322:exposure:E2:d2:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.sun",
+    "episode_id": "scene_047_sT4fr6TAbpF_O322",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:07:00.903Z"
+   },
+   {
+    "id": "scene_047_sT4fr6TAbpF_O322:exposure:E2:d2:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.rain",
+    "episode_id": "scene_047_sT4fr6TAbpF_O322",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:07:06.464Z"
+   },
+   {
+    "id": "scene_048_vyrNrziPKCB_O1054:visibility:I4:f08",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_048_vyrNrziPKCB_O1054",
+    "frame": "f08",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "none"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:13.019Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:33.982Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:34.554Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:35.167Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:35.695Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:E4:d1:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.rain",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:07:40.519Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:07:43.120Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:07:43.904Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:I2:d2:open:sun",
+    "path": "answers.surfaces.I2.reachable.d2.open.sun",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:48.995Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:I2:d2:open:rain",
+    "path": "answers.surfaces.I2.reachable.d2.open.rain",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:49.981Z"
+   },
+   {
+    "id": "scene_049_vyrNrziPKCB_O1342:exposure:I2:d2:sealed:sun",
+    "path": "answers.surfaces.I2.reachable.d2.sealed.sun",
+    "episode_id": "scene_049_vyrNrziPKCB_O1342",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:52.562Z"
+   },
+   {
+    "id": "scene_050_vyrNrziPKCB_O1335:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_050_vyrNrziPKCB_O1335",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:57.601Z"
+   },
+   {
+    "id": "scene_050_vyrNrziPKCB_O1335:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_050_vyrNrziPKCB_O1335",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:58.189Z"
+   },
+   {
+    "id": "scene_050_vyrNrziPKCB_O1335:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_050_vyrNrziPKCB_O1335",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:58.818Z"
+   },
+   {
+    "id": "scene_050_vyrNrziPKCB_O1335:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_050_vyrNrziPKCB_O1335",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:07:59.375Z"
+   },
+   {
+    "id": "scene_050_vyrNrziPKCB_O1335:exposure:E4:d1:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.sun",
+    "episode_id": "scene_050_vyrNrziPKCB_O1335",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:08:08.517Z"
+   },
+   {
+    "id": "scene_050_vyrNrziPKCB_O1335:exposure:E4:d1:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.rain",
+    "episode_id": "scene_050_vyrNrziPKCB_O1335",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:08:09.122Z"
+   },
+   {
+    "id": "scene_050_vyrNrziPKCB_O1335:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_050_vyrNrziPKCB_O1335",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:08:11.770Z"
+   },
+   {
+    "id": "scene_050_vyrNrziPKCB_O1335:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_050_vyrNrziPKCB_O1335",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:08:12.371Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:18.603Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:19.224Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:19.892Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:20.488Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:22.949Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:23.491Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:24.047Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:24.763Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E4:d1:open:rain",
+    "path": "answers.surfaces.E4.reachable.d1.open.rain",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:28.752Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:E4:d1:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.rain",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:29.431Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:I1:d1:open:sun",
+    "path": "answers.surfaces.I1.reachable.d1.open.sun",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:34.605Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:I1:d1:sealed:sun",
+    "path": "answers.surfaces.I1.reachable.d1.sealed.sun",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:08:35.448Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:I2:d1:open:sun",
+    "path": "answers.surfaces.I2.reachable.d1.open.sun",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:09:19.132Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:I2:d1:open:rain",
+    "path": "answers.surfaces.I2.reachable.d1.open.rain",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T18:09:29.044Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:exposure:I2:d1:sealed:sun",
+    "path": "answers.surfaces.I2.reachable.d1.sealed.sun",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:09:31.347Z"
+   },
+   {
+    "id": "scene_052_vyrNrziPKCB_O20:visibility:I1:f09",
+    "path": "checks.indoor_visibility.I1",
+    "episode_id": "scene_052_vyrNrziPKCB_O20",
+    "frame": "f09",
+    "from": [
+     "f10"
+    ],
+    "to": [
+     "f10"
+    ],
+    "answer": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:09:33.785Z"
+   },
+   {
+    "id": "scene_053_vyrNrziPKCB_O87:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:09:36.886Z"
+   },
+   {
+    "id": "scene_053_vyrNrziPKCB_O87:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:09:37.407Z"
+   },
+   {
+    "id": "scene_053_vyrNrziPKCB_O87:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:09:37.948Z"
+   },
+   {
+    "id": "scene_053_vyrNrziPKCB_O87:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T18:09:38.513Z"
+   },
+   {
+    "id": "scene_053_vyrNrziPKCB_O87:exposure:E4:d1:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.sun",
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:09:42.923Z"
+   },
+   {
+    "id": "scene_053_vyrNrziPKCB_O87:exposure:E4:d1:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d1.sealed.rain",
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:09:43.551Z"
+   },
+   {
+    "id": "scene_053_vyrNrziPKCB_O87:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:09:49.600Z"
+   },
+   {
+    "id": "scene_053_vyrNrziPKCB_O87:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:09:50.383Z"
+   },
+   {
+    "id": "scene_054_vyrNrziPKCB_O927:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_054_vyrNrziPKCB_O927",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:05:34.411Z"
+   },
+   {
+    "id": "scene_054_vyrNrziPKCB_O927:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_054_vyrNrziPKCB_O927",
+    "from": "no",
+    "to": "no",
+    "changed": false,
+    "answered_at": "2026-11-15T18:05:35.071Z"
+   },
+   {
+    "id": "scene_054_vyrNrziPKCB_O927:visibility:I4:f07",
+    "path": "checks.indoor_visibility.I4",
+    "episode_id": "scene_054_vyrNrziPKCB_O927",
+    "frame": "f07",
+    "from": [
+     "none"
+    ],
+    "to": [
+     "f07"
+    ],
+    "answer": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:05:26.172Z"
+   },
+   {
+    "id": "scene_055_vyrNrziPKCB_O965:exposure:E2:d2:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.sun",
+    "episode_id": "scene_055_vyrNrziPKCB_O965",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:04:31.692Z"
+   },
+   {
+    "id": "scene_055_vyrNrziPKCB_O965:exposure:E2:d2:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d2.sealed.rain",
+    "episode_id": "scene_055_vyrNrziPKCB_O965",
+    "from": "no",
+    "to": "yes",
+    "changed": true,
+    "answered_at": "2026-11-15T18:04:32.583Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E1:d1:open:sun",
+    "path": "answers.surfaces.E1.reachable.d1.open.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:10.780Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E1:d1:open:rain",
+    "path": "answers.surfaces.E1.reachable.d1.open.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:11.854Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E1:d1:sealed:sun",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:12.435Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E1:d1:sealed:rain",
+    "path": "answers.surfaces.E1.reachable.d1.sealed.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:13.023Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E2:d1:open:sun",
+    "path": "answers.surfaces.E2.reachable.d1.open.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:14.975Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E2:d1:open:rain",
+    "path": "answers.surfaces.E2.reachable.d1.open.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:15.548Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E2:d1:sealed:sun",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:16.184Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E2:d1:sealed:rain",
+    "path": "answers.surfaces.E2.reachable.d1.sealed.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:16.836Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E3:d1:open:sun",
+    "path": "answers.surfaces.E3.reachable.d1.open.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:54:21.365Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E3:d1:open:rain",
+    "path": "answers.surfaces.E3.reachable.d1.open.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:54:22.200Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E3:d1:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:54:23.178Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E3:d1:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d1.sealed.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "no",
+    "changed": true,
+    "answered_at": "2026-11-15T17:54:23.723Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E3:d2:open:sun",
+    "path": "answers.surfaces.E3.reachable.d2.open.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:36.693Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E3:d2:open:rain",
+    "path": "answers.surfaces.E3.reachable.d2.open.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:37.215Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E3:d2:sealed:sun",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:37.802Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E3:d2:sealed:rain",
+    "path": "answers.surfaces.E3.reachable.d2.sealed.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:38.335Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E4:d2:open:sun",
+    "path": "answers.surfaces.E4.reachable.d2.open.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:47.584Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E4:d2:open:rain",
+    "path": "answers.surfaces.E4.reachable.d2.open.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:48.212Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E4:d2:sealed:sun",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.sun",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:48.800Z"
+   },
+   {
+    "id": "scene_056_wc2JMjhGNzB_O53:exposure:E4:d2:sealed:rain",
+    "path": "answers.surfaces.E4.reachable.d2.sealed.rain",
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "from": "yes",
+    "to": "yes",
+    "changed": false,
+    "answered_at": "2026-11-15T17:54:49.436Z"
+   }
+  ]
+ },
+ "validator": {
+  "require_complete": false,
+  "errors": []
+ },
+ "summary": {
+  "episodes": 56,
+  "episode_status": {
+   "complete": 56
+  },
+  "buildings": 29,
+  "surface_markers": 448,
+  "finish": {
+   "painted": 259,
+   "coated_sealed": 65,
+   "other": 42,
+   "glazed": 35,
+   "untreated": 34,
+   "polished": 12,
+   "composite": 1
+  }
+ }
+}

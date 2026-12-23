@@ -1,0 +1,161 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "ovis25_9b",
+ "model_version": "AIDC-AI/Ovis2.5-9B",
+ "provider": "local-vllm",
+ "date_started": "2026-12-18 04:22:17",
+ "temperature": {
+  "greedy": 0.0,
+  "default": 0.6
+ },
+ "sampling": {
+  "greedy": "greedy (temperature 0, seed 0)",
+  "default": "model card (non-thinking) {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}; source: no mode-specific card line; generation_config.json (= the registry's thinking sampling)",
+  "thinking_requests": "model card {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}"
+ },
+ "thinking": "per request (thinking=True uses the model's thinking mode)",
+ "reasoning_cap": 22000,
+ "effort": null,
+ "answer_budgets": {
+  "questions": [
+   1024
+  ]
+ },
+ "image_resolution": "native 1280x1024 -> about 1282 tokens per frame",
+ "dataset_sha256": "2c39412b9e72133c2dfaeb95648f91642cb9b9a50477c3980dbe4188c219cfea",
+ "prompt_sha256": "f3458cb2bfd8e98f6586659676a696521001ee7cebf6f18e1037b2ebaebca211",
+ "code_sha256": {
+  "final_questions.py": "48c652158a64f9d211e8f5c34ddc65b6f1d7413c753e6c5eb3cd805de034a420",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "final_backends.py": "1943a26b503469a1ed913722115ee86175b6f079dc70f2135c9c68679d94220b"
+ },
+ "variant": "format:on:free",
+ "scope": "robustness",
+ "items": 414,
+ "requests": 414,
+ "not_in_arm": {},
+ "answer_format": "json_schema (server-side grammar, xgrammar)",
+ "backend_identity": {
+  "provider": "local-vllm",
+  "model": "ovis25_9b",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)"
+ },
+ "context": {
+  "free_text": false,
+  "has_thinking": true,
+  "can_disable": true
+ },
+ "free_choice_parse": {
+  "parser": "final_robustness.parse_answer",
+  "answer_delimiters_removed": [
+   "<|begin_of_box|>",
+   "<|end_of_box|>"
+  ],
+  "removed_by": "parse_answer"
+ },
+ "settings": {
+  "provider": "local-vllm",
+  "model": "ovis25_9b",
+  "served_model": "AIDC-AI/Ovis2.5-9B",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)",
+  "thinking": "per request (thinking=True uses the model's thinking mode)",
+  "thinking_mode": {
+   "request_extra": {
+    "chat_template_kwargs": {
+     "enable_thinking": true
+    }
+   },
+   "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "repetition_penalty": 1.05
+   },
+   "allowance": 22000,
+   "parser": "server"
+  },
+  "temperature": {
+   "greedy": 0.0,
+   "default": 0.6
+  },
+  "sampling": {
+   "greedy": "greedy (temperature 0, seed 0)",
+   "default": "model card (non-thinking) {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}; source: no mode-specific card line; generation_config.json (= the registry's thinking sampling)",
+   "thinking_requests": "model card {\"repetition_penalty\": 1.05, \"temperature\": 0.6, \"top_k\": 20, \"top_p\": 0.95}"
+  },
+  "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+  "image_resolution": "native 1280x1024 -> about 1282 tokens per frame",
+  "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+  "batch": "synchronous, workers at a time",
+  "gpus": [
+   "2"
+  ],
+  "port": 8992,
+  "engine": {
+   "model": "AIDC-AI/Ovis2.5-9B",
+   "tag": "ovis25_9b",
+   "engine": "vllm",
+   "checkpoint_revision": "d73b2283ae2a930b7762f8d7b8b8a3f0f3b5c3bd",
+   "server_version": "0.11.0",
+   "server_args": [
+    "vllm serve",
+    "--served-model-name",
+    "AIDC-AI/Ovis2.5-9B",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "0",
+    "--dtype",
+    "bfloat16",
+    "--trust-remote-code",
+    "--max-model-len",
+    "40960",
+    "--limit-mm-per-prompt",
+    "{\"image\":12,\"video\":0}",
+    "--reasoning-parser",
+    "qwen3"
+   ],
+   "nothink": {
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "thinking": {
+    "request_extra": {
+     "chat_template_kwargs": {
+      "enable_thinking": true
+     }
+    },
+    "sampling": {
+     "temperature": 0.6,
+     "top_p": 0.95,
+     "top_k": 20,
+     "repetition_penalty": 1.05
+    },
+    "allowance": 22000,
+    "parser": "server"
+   },
+   "phases": [
+    "blind",
+    "vision",
+    "memory",
+    "thinking"
+   ],
+   "image_policy": "native 1280x1024 -> about 1282 tokens per frame",
+   "notes": "",
+   "overlay": null,
+   "think_all": true,
+   "output_cap": 22700,
+   "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 40960)",
+   "reasoning_allowance_final": 22000
+  }
+ },
+ "data": "data/benchmark/questions"
+}

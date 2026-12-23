@@ -1,0 +1,313 @@
+{
+  "created": "2026-12-09",
+  "stage1": {
+    "main": {
+      "rings": [
+        {
+          "radius_px": 16,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            14,
+            16
+          ]
+        },
+        {
+          "radius_px": 14,
+          "width_px": 3,
+          "rgb": [
+            255,
+            0,
+            0
+          ],
+          "band_px": [
+            11,
+            14
+          ]
+        },
+        {
+          "radius_px": 11,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            9,
+            11
+          ]
+        }
+      ],
+      "source": "scripts/final_render_s1.py RING"
+    },
+    "alt": {
+      "rings": [
+        {
+          "radius_px": 22,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            20,
+            22
+          ]
+        },
+        {
+          "radius_px": 20,
+          "width_px": 3,
+          "rgb": [
+            0,
+            120,
+            255
+          ],
+          "band_px": [
+            17,
+            20
+          ]
+        },
+        {
+          "radius_px": 17,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            15,
+            17
+          ]
+        }
+      ]
+    },
+    "image": "1280 x 1024 PNG, ring centred on the annotated pixel"
+  },
+  "stage2_walk_markers": {
+    "main": {
+      "rings": [
+        {
+          "radius_px": 16,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            14,
+            16
+          ]
+        },
+        {
+          "radius_px": 14,
+          "width_px": 3,
+          "rgb": [
+            230,
+            0,
+            0
+          ],
+          "band_px": [
+            11,
+            14
+          ]
+        },
+        {
+          "radius_px": 11,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            9,
+            11
+          ]
+        }
+      ],
+      "leader_line": {
+        "width_px": 3,
+        "rgb": [
+          230,
+          0,
+          0
+        ],
+        "from": "ring outer edge (radius 16) to the number box corner"
+      },
+      "number_box": {
+        "offset_px": 28,
+        "placement": "up-right of the point, flipped to stay inside the image (render._place)",
+        "fill": "white",
+        "outline": "2 px marker colour",
+        "digits": "black DejaVuSans-Bold 26 px, 5 px padding"
+      },
+      "source": "scripts/final_render_s2.py ring_render_frame"
+    },
+    "alt": {
+      "rings": [
+        {
+          "radius_px": 22,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            20,
+            22
+          ]
+        },
+        {
+          "radius_px": 20,
+          "width_px": 3,
+          "rgb": [
+            0,
+            120,
+            255
+          ],
+          "band_px": [
+            17,
+            20
+          ]
+        },
+        {
+          "radius_px": 17,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            15,
+            17
+          ]
+        }
+      ],
+      "leader_line": {
+        "width_px": 3,
+        "rgb": [
+          0,
+          120,
+          255
+        ],
+        "from": "ring outer edge (radius 22)"
+      },
+      "number_box": "same position rule and size; outline blue"
+    },
+    "opening": {
+      "box": "yellow (255, 215, 0) 4 px rectangle",
+      "label": "OPENING, black DejaVuSans-Bold 24 px on yellow, above the box (below if no room)",
+      "callout": "yellow 5 px arrow of 110 px from the image centre side, 22 px head, with its own OPENING label",
+      "alt": "unchanged"
+    },
+    "image": "1280 x 1024 JPEG quality 92, 4:4:4"
+  },
+  "qrs_question_ring": {
+    "main": {
+      "rings": [
+        {
+          "radius_px": 20,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            18,
+            20
+          ]
+        },
+        {
+          "radius_px": 18,
+          "width_px": 4,
+          "rgb": [
+            230,
+            0,
+            0
+          ],
+          "band_px": [
+            14,
+            18
+          ]
+        },
+        {
+          "radius_px": 14,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            12,
+            14
+          ]
+        }
+      ]
+    },
+    "alt": {
+      "rings": [
+        {
+          "radius_px": 27,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            25,
+            27
+          ]
+        },
+        {
+          "radius_px": 25,
+          "width_px": 4,
+          "rgb": [
+            0,
+            120,
+            255
+          ],
+          "band_px": [
+            21,
+            25
+          ]
+        },
+        {
+          "radius_px": 21,
+          "width_px": 2,
+          "rgb": [
+            255,
+            255,
+            255
+          ],
+          "band_px": [
+            19,
+            21
+          ]
+        }
+      ]
+    },
+    "note": "drawn by the question-set builder on the after-crossing frame"
+  },
+  "text": {
+    "pattern": "\\bred\\b",
+    "replacement": "blue",
+    "note": "every whole-word 'red' in a request (system and user text) names the marker colour",
+    "examples": [
+      "The red ring marks ... -> The blue ring marks ...",
+      "Numbered red markers point ... -> Numbered blue markers point ..."
+    ]
+  }
+}

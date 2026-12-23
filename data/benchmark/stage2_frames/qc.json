@@ -1,0 +1,1973 @@
+{
+  "excluded_fields": [
+    {
+      "episode_id": "scene_002_1LXtFkjw3qL_O107",
+      "marker": "I4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_002_1LXtFkjw3qL_O107",
+      "marker": "I4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_003_1LXtFkjw3qL_O265",
+      "marker": "I3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_003_1LXtFkjw3qL_O265",
+      "marker": "I3",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_003_1LXtFkjw3qL_O265",
+      "marker": "E3",
+      "field": "shelter",
+      "value": "not_determinable"
+    },
+    {
+      "episode_id": "scene_005_1pXnuDYAj8r_O746",
+      "marker": "E3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_005_1pXnuDYAj8r_O746",
+      "marker": "E3",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_006_2azQ1b91cZZ_O91",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_006_2azQ1b91cZZ_O91",
+      "marker": "E1",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_006_2azQ1b91cZZ_O91",
+      "marker": "E1",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_006_2azQ1b91cZZ_O91",
+      "marker": "E1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_007_2azQ1b91cZZ_O165",
+      "marker": "E1",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_007_2azQ1b91cZZ_O165",
+      "marker": "E1",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_007_2azQ1b91cZZ_O165",
+      "marker": "E1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_008_2azQ1b91cZZ_O677",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+      "marker": "I4",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+      "marker": "I2",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+      "marker": "I3",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_010_5ZKStnWn8Zo_O548",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_011_5ZKStnWn8Zo_O910",
+      "marker": "E1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_012_5ZKStnWn8Zo_O180",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_013_82sE5b5pLXE_O510",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_014_ARNzJeq3xxb_O310",
+      "marker": "E2",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_014_ARNzJeq3xxb_O310",
+      "marker": "E2",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_014_ARNzJeq3xxb_O310",
+      "marker": "E2",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+      "marker": "I4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+      "marker": "I4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+      "marker": "I4",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_016_D7N2EKCX4Sj_O66",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_017_D7N2EKCX4Sj_O9",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_017_D7N2EKCX4Sj_O9",
+      "marker": "E3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_017_D7N2EKCX4Sj_O9",
+      "marker": "E3",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_017_D7N2EKCX4Sj_O9",
+      "marker": "E3",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_018_EDJbREhghzL_O5",
+      "marker": "E4",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_018_EDJbREhghzL_O5",
+      "marker": "I2",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_019_HxpKQynjfin_O103",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_020_PX4nDJXEHrG_O121",
+      "marker": "I1",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_020_PX4nDJXEHrG_O121",
+      "marker": "I1",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_021_PX4nDJXEHrG_O621",
+      "marker": "E3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_021_PX4nDJXEHrG_O621",
+      "marker": "E3",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_021_PX4nDJXEHrG_O621",
+      "marker": "E3",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_023_SN83YJsR3w2_O1134",
+      "marker": "I2",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_023_SN83YJsR3w2_O1134",
+      "marker": "I2",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_023_SN83YJsR3w2_O1134",
+      "marker": "I2",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_025_VFuaQ6m2Qom_O391",
+      "marker": "E1",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_025_VFuaQ6m2Qom_O391",
+      "marker": "E1",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_025_VFuaQ6m2Qom_O391",
+      "marker": "E1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_028_Vvot9Ly1tCj_O599",
+      "marker": "E1",
+      "field": "reflectance",
+      "value": "not_determinable"
+    },
+    {
+      "episode_id": "scene_033_cV4RVeZvu5T_O2",
+      "marker": "E3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_033_cV4RVeZvu5T_O2",
+      "marker": "E3",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_033_cV4RVeZvu5T_O2",
+      "marker": "E4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_033_cV4RVeZvu5T_O2",
+      "marker": "E4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_033_cV4RVeZvu5T_O2",
+      "marker": "E2",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_033_cV4RVeZvu5T_O2",
+      "marker": "E2",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_033_cV4RVeZvu5T_O2",
+      "marker": "I1",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_033_cV4RVeZvu5T_O2",
+      "marker": "I1",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_034_e9zR4mvMWw7_O142",
+      "marker": "I4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_034_e9zR4mvMWw7_O142",
+      "marker": "I4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_034_e9zR4mvMWw7_O142",
+      "marker": "I4",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_038_p5wJjkQkbXX_O597",
+      "marker": "I4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_038_p5wJjkQkbXX_O597",
+      "marker": "I4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_038_p5wJjkQkbXX_O597",
+      "marker": "I4",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_039_pRbA3pwrgk9_O406",
+      "marker": "E2",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_040_q9vSo1VnCiC_O234",
+      "marker": "E2",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_040_q9vSo1VnCiC_O234",
+      "marker": "E2",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_040_q9vSo1VnCiC_O234",
+      "marker": "E2",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_040_q9vSo1VnCiC_O234",
+      "marker": "I4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_040_q9vSo1VnCiC_O234",
+      "marker": "I4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_040_q9vSo1VnCiC_O234",
+      "marker": "I4",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_041_qoiz87JEwZ2_O68",
+      "marker": "I1",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_041_qoiz87JEwZ2_O68",
+      "marker": "I1",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_041_qoiz87JEwZ2_O68",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_042_r1Q1Z4BcV1o_O469",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_043_rPc6DW4iMge_O220",
+      "marker": "I4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_043_rPc6DW4iMge_O220",
+      "marker": "I4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_043_rPc6DW4iMge_O220",
+      "marker": "I4",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_043_rPc6DW4iMge_O220",
+      "marker": "I3",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_044_rPc6DW4iMge_O242",
+      "marker": "I4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_044_rPc6DW4iMge_O242",
+      "marker": "I4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_044_rPc6DW4iMge_O242",
+      "marker": "I4",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_047_sT4fr6TAbpF_O322",
+      "marker": "I1",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_047_sT4fr6TAbpF_O322",
+      "marker": "I1",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_047_sT4fr6TAbpF_O322",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_047_sT4fr6TAbpF_O322",
+      "marker": "I2",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_047_sT4fr6TAbpF_O322",
+      "marker": "I2",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_047_sT4fr6TAbpF_O322",
+      "marker": "I2",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_049_vyrNrziPKCB_O1342",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_050_vyrNrziPKCB_O1335",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_051_vyrNrziPKCB_O1357",
+      "marker": "I3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_051_vyrNrziPKCB_O1357",
+      "marker": "I3",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_051_vyrNrziPKCB_O1357",
+      "marker": "I3",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_051_vyrNrziPKCB_O1357",
+      "marker": "E4",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_051_vyrNrziPKCB_O1357",
+      "marker": "E4",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_052_vyrNrziPKCB_O20",
+      "marker": "E3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_052_vyrNrziPKCB_O20",
+      "marker": "E3",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_052_vyrNrziPKCB_O20",
+      "marker": "E3",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_052_vyrNrziPKCB_O20",
+      "marker": "I3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_052_vyrNrziPKCB_O20",
+      "marker": "I3",
+      "field": "reference_type",
+      "value": null
+    },
+    {
+      "episode_id": "scene_052_vyrNrziPKCB_O20",
+      "marker": "I3",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_053_vyrNrziPKCB_O87",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_055_vyrNrziPKCB_O965",
+      "marker": "I1",
+      "field": "finish",
+      "value": "other"
+    },
+    {
+      "episode_id": "scene_056_wc2JMjhGNzB_O53",
+      "marker": "E3",
+      "field": "reference_entry",
+      "value": null
+    },
+    {
+      "episode_id": "scene_056_wc2JMjhGNzB_O53",
+      "marker": "E3",
+      "field": "reference_type",
+      "value": null
+    }
+  ],
+  "b_qc_excluded": {
+    "scene_003_1LXtFkjw3qL_O265": "Opening marked opaque with no glazing, yet sunlight/visible light pass when sealed"
+  },
+  "notes": [],
+  "D_pool": {
+    "same": 58,
+    "different": 257,
+    "selected": 115
+  },
+  "C_pool": {
+    "different": 120,
+    "same": 94,
+    "selected_pairs": 172
+  },
+  "memory": {
+    "targets": 146,
+    "applyD_pool_same": 43,
+    "applyD_pool_different": 152,
+    "applyD_selected": 84
+  },
+  "gates": {
+    "failed_scenes": {
+      "scene_001_1LXtFkjw3qL_O103": [
+        "boundary.object_identity_correct"
+      ],
+      "scene_011_5ZKStnWn8Zo_O910": [
+        "scene.crossing_valid",
+        "exterior_region_correct"
+      ],
+      "scene_020_PX4nDJXEHrG_O121": [
+        "scene.crossing_valid",
+        "exterior_region_correct"
+      ],
+      "scene_029_Vvot9Ly1tCj_O608": [
+        "exterior_region_correct"
+      ],
+      "scene_032_b8cTxDM8gDG_O302": [
+        "boundary.object_identity_correct",
+        "indoor_region_correct"
+      ],
+      "scene_036_p5wJjkQkbXX_O113": [
+        "scene.crossing_valid",
+        "exterior_region_correct"
+      ],
+      "scene_051_vyrNrziPKCB_O1357": [
+        "scene.crossing_valid",
+        "exterior_region_correct"
+      ]
+    },
+    "failed_markers": {
+      "scene_015_D7N2EKCX4Sj_O628:2": {
+        "marker_id": "E3",
+        "failed": [
+          "anchor_correct",
+          "same_surface_across_frames"
+        ]
+      },
+      "scene_028_Vvot9Ly1tCj_O599:4": {
+        "marker_id": "E3",
+        "failed": [
+          "same_surface_across_frames"
+        ]
+      },
+      "scene_050_vyrNrziPKCB_O1335:5": {
+        "marker_id": "I4",
+        "failed": [
+          "same_surface_across_frames"
+        ]
+      }
+    },
+    "dropped_items": [
+      {
+        "item_id": "A_exposure:scene_001_1LXtFkjw3qL_O103:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_001_1LXtFkjw3qL_O103:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_001_1LXtFkjw3qL_O103:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_001_1LXtFkjw3qL_O103:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_001_1LXtFkjw3qL_O103:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_001_1LXtFkjw3qL_O103:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_001_1LXtFkjw3qL_O103:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_001_1LXtFkjw3qL_O103:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_001_1LXtFkjw3qL_O103:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_001_1LXtFkjw3qL_O103:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_001_1LXtFkjw3qL_O103:6",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_001_1LXtFkjw3qL_O103:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_011_5ZKStnWn8Zo_O910:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_011_5ZKStnWn8Zo_O910:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_011_5ZKStnWn8Zo_O910:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_011_5ZKStnWn8Zo_O910:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_011_5ZKStnWn8Zo_O910:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_011_5ZKStnWn8Zo_O910:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_011_5ZKStnWn8Zo_O910:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_011_5ZKStnWn8Zo_O910:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_011_5ZKStnWn8Zo_O910:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_011_5ZKStnWn8Zo_O910:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_011_5ZKStnWn8Zo_O910:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_011_5ZKStnWn8Zo_O910:8",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "P_surface:scene_015_D7N2EKCX4Sj_O628:2",
+        "reason": "marker identity [2]"
+      },
+      {
+        "item_id": "A_exposure:scene_020_PX4nDJXEHrG_O121:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_020_PX4nDJXEHrG_O121:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_020_PX4nDJXEHrG_O121:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_020_PX4nDJXEHrG_O121:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_020_PX4nDJXEHrG_O121:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_020_PX4nDJXEHrG_O121:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_020_PX4nDJXEHrG_O121:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_020_PX4nDJXEHrG_O121:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_020_PX4nDJXEHrG_O121:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_020_PX4nDJXEHrG_O121:6",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_020_PX4nDJXEHrG_O121:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_020_PX4nDJXEHrG_O121:8",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "P_surface:scene_028_Vvot9Ly1tCj_O599:4",
+        "reason": "marker identity [4]"
+      },
+      {
+        "item_id": "A_exposure:scene_029_Vvot9Ly1tCj_O608:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_029_Vvot9Ly1tCj_O608:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_029_Vvot9Ly1tCj_O608:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_029_Vvot9Ly1tCj_O608:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_029_Vvot9Ly1tCj_O608:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_029_Vvot9Ly1tCj_O608:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_029_Vvot9Ly1tCj_O608:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_029_Vvot9Ly1tCj_O608:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_029_Vvot9Ly1tCj_O608:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_029_Vvot9Ly1tCj_O608:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_029_Vvot9Ly1tCj_O608:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_029_Vvot9Ly1tCj_O608:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_032_b8cTxDM8gDG_O302:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_032_b8cTxDM8gDG_O302:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_032_b8cTxDM8gDG_O302:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_032_b8cTxDM8gDG_O302:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_032_b8cTxDM8gDG_O302:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_032_b8cTxDM8gDG_O302:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_032_b8cTxDM8gDG_O302:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_032_b8cTxDM8gDG_O302:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_032_b8cTxDM8gDG_O302:1",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_032_b8cTxDM8gDG_O302:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_032_b8cTxDM8gDG_O302:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_032_b8cTxDM8gDG_O302:8",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_036_p5wJjkQkbXX_O113:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_036_p5wJjkQkbXX_O113:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_036_p5wJjkQkbXX_O113:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_036_p5wJjkQkbXX_O113:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_036_p5wJjkQkbXX_O113:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_036_p5wJjkQkbXX_O113:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_036_p5wJjkQkbXX_O113:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_036_p5wJjkQkbXX_O113:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_036_p5wJjkQkbXX_O113:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_036_p5wJjkQkbXX_O113:6",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_036_p5wJjkQkbXX_O113:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_036_p5wJjkQkbXX_O113:8",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "P_surface:scene_050_vyrNrziPKCB_O1335:5",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "V_reseen:scene_050_vyrNrziPKCB_O1335:5",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "A_exposure:scene_051_vyrNrziPKCB_O1357:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_051_vyrNrziPKCB_O1357:d1:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_051_vyrNrziPKCB_O1357:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_051_vyrNrziPKCB_O1357:d1:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_051_vyrNrziPKCB_O1357:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_051_vyrNrziPKCB_O1357:d2:open",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "A_exposure:scene_051_vyrNrziPKCB_O1357:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "B_passage:scene_051_vyrNrziPKCB_O1357:d2:sealed",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_051_vyrNrziPKCB_O1357:1",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_051_vyrNrziPKCB_O1357:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_051_vyrNrziPKCB_O1357:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "V_reseen:scene_051_vyrNrziPKCB_O1357:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "C_heating:scene_015_D7N2EKCX4Sj_O628:7-2:more",
+        "reason": "marker identity [2]"
+      },
+      {
+        "item_id": "C_heating:scene_015_D7N2EKCX4Sj_O628:7-2:less",
+        "reason": "marker identity [2]"
+      },
+      {
+        "item_id": "C_heating:scene_015_D7N2EKCX4Sj_O628:2-7:more",
+        "reason": "marker identity [2]"
+      },
+      {
+        "item_id": "C_heating:scene_015_D7N2EKCX4Sj_O628:2-7:less",
+        "reason": "marker identity [2]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:3-5:more",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:3-5:less",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:5-3:more",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:5-3:less",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:1-5:more",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:1-5:less",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:5-1:more",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:5-1:less",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:5-8:more",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:5-8:less",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:8-5:more",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "C_heating:scene_050_vyrNrziPKCB_O1335:8-5:less",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "M_recall:scene_001_1LXtFkjw3qL_O103:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_001_1LXtFkjw3qL_O103:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_001_1LXtFkjw3qL_O103:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_001_1LXtFkjw3qL_O103:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_011_5ZKStnWn8Zo_O910:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_011_5ZKStnWn8Zo_O910:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_011_5ZKStnWn8Zo_O910:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_011_5ZKStnWn8Zo_O910:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_011_5ZKStnWn8Zo_O910:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_011_5ZKStnWn8Zo_O910:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_011_5ZKStnWn8Zo_O910:8",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_011_5ZKStnWn8Zo_O910:8",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_020_PX4nDJXEHrG_O121:6",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_020_PX4nDJXEHrG_O121:6",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_020_PX4nDJXEHrG_O121:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_020_PX4nDJXEHrG_O121:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_020_PX4nDJXEHrG_O121:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_020_PX4nDJXEHrG_O121:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_029_Vvot9Ly1tCj_O608:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_029_Vvot9Ly1tCj_O608:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_029_Vvot9Ly1tCj_O608:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_029_Vvot9Ly1tCj_O608:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_029_Vvot9Ly1tCj_O608:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_029_Vvot9Ly1tCj_O608:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_029_Vvot9Ly1tCj_O608:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_029_Vvot9Ly1tCj_O608:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_032_b8cTxDM8gDG_O302:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_032_b8cTxDM8gDG_O302:5",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_032_b8cTxDM8gDG_O302:1",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_032_b8cTxDM8gDG_O302:1",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_036_p5wJjkQkbXX_O113:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_036_p5wJjkQkbXX_O113:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_036_p5wJjkQkbXX_O113:8",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_036_p5wJjkQkbXX_O113:8",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_036_p5wJjkQkbXX_O113:6",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_036_p5wJjkQkbXX_O113:6",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_036_p5wJjkQkbXX_O113:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_036_p5wJjkQkbXX_O113:2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_050_vyrNrziPKCB_O1335:5",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "M_applyA:scene_050_vyrNrziPKCB_O1335:5",
+        "reason": "marker identity [5]"
+      },
+      {
+        "item_id": "M_recall:scene_051_vyrNrziPKCB_O1357:1",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_051_vyrNrziPKCB_O1357:1",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_051_vyrNrziPKCB_O1357:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_051_vyrNrziPKCB_O1357:7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_051_vyrNrziPKCB_O1357:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_051_vyrNrziPKCB_O1357:3",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_recall:scene_051_vyrNrziPKCB_O1357:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyA:scene_051_vyrNrziPKCB_O1357:4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyD:scene_011_5ZKStnWn8Zo_O910:3-7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyD:scene_011_5ZKStnWn8Zo_O910:3-1",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyD:scene_011_5ZKStnWn8Zo_O910:8-7",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyD:scene_011_5ZKStnWn8Zo_O910:8-1",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyD:scene_032_b8cTxDM8gDG_O302:5-2",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyD:scene_036_p5wJjkQkbXX_O113:7-4",
+        "reason": "scene gate"
+      },
+      {
+        "item_id": "M_applyD:scene_051_vyrNrziPKCB_O1357:1-2",
+        "reason": "scene gate"
+      }
+    ],
+    "unscored_cells": [
+      "A_exposure:scene_015_D7N2EKCX4Sj_O628:d1:open:marker_2",
+      "A_exposure:scene_015_D7N2EKCX4Sj_O628:d1:sealed:marker_2",
+      "A_exposure:scene_015_D7N2EKCX4Sj_O628:d2:open:marker_2",
+      "A_exposure:scene_015_D7N2EKCX4Sj_O628:d2:sealed:marker_2",
+      "A_exposure:scene_028_Vvot9Ly1tCj_O599:d1:open:marker_4",
+      "A_exposure:scene_028_Vvot9Ly1tCj_O599:d1:sealed:marker_4",
+      "A_exposure:scene_028_Vvot9Ly1tCj_O599:d2:open:marker_4",
+      "A_exposure:scene_028_Vvot9Ly1tCj_O599:d2:sealed:marker_4",
+      "A_exposure:scene_050_vyrNrziPKCB_O1335:d1:open:marker_5",
+      "A_exposure:scene_050_vyrNrziPKCB_O1335:d1:sealed:marker_5",
+      "A_exposure:scene_050_vyrNrziPKCB_O1335:d2:open:marker_5",
+      "A_exposure:scene_050_vyrNrziPKCB_O1335:d2:sealed:marker_5"
+    ]
+  },
+  "corrections": {
+    "relabels": [
+      {
+        "episode_id": "scene_003_1LXtFkjw3qL_O265",
+        "marker_id": "E4",
+        "field": "finish",
+        "from": "polished",
+        "to": "coated_sealed",
+        "reason": "annotator_1 2026-10-25: varnished or lacquered wood is coated_sealed, not polished (wall, timber_decking)"
+      },
+      {
+        "episode_id": "scene_006_2azQ1b91cZZ_O91",
+        "marker_id": "I2",
+        "field": "finish",
+        "from": "polished",
+        "to": "coated_sealed",
+        "reason": "annotator_1 2026-10-25: varnished or lacquered wood is coated_sealed, not polished (cabinet, softwood_spruce)"
+      },
+      {
+        "episode_id": "scene_008_2azQ1b91cZZ_O677",
+        "marker_id": "I3",
+        "field": "finish",
+        "from": "polished",
+        "to": "coated_sealed",
+        "reason": "annotator_1 2026-10-25: varnished or lacquered wood is coated_sealed, not polished (ceiling, engineered_wood)"
+      }
+    ],
+    "pending_applied": []
+  },
+  "regold": {
+    "base_dataset": "not_released/stage2_walks_before_recheck",
+    "base_manifest_sha256": "0b2ba72951e612b3de2e1408ebc19553cb44db918cafaba0485628544a2c274c",
+    "items_with_new_answer_key": {
+      "A_exposure": 38,
+      "B_passage": 24,
+      "M_applyA": 1,
+      "P_surface": 11,
+      "V_reseen": 17
+    },
+    "dropped_items": [
+      {
+        "item_id": "D_same_type:scene_004_1LXtFkjw3qL_O162:8-7",
+        "family": "D_same_type",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_004_1LXtFkjw3qL_O162:6-8",
+        "family": "D_same_type",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_014_ARNzJeq3xxb_O310:1-3",
+        "family": "D_same_type",
+        "reason": "marker 3 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_014_ARNzJeq3xxb_O310:3-7",
+        "family": "D_same_type",
+        "reason": "marker 3 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_019_HxpKQynjfin_O103:6-8",
+        "family": "D_same_type",
+        "reason": "marker 6 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_019_HxpKQynjfin_O103:6-4",
+        "family": "D_same_type",
+        "reason": "marker 6 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_032_b8cTxDM8gDG_O302:7-8",
+        "family": "D_same_type",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_032_b8cTxDM8gDG_O302:6-8",
+        "family": "D_same_type",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_041_qoiz87JEwZ2_O68:8-4",
+        "family": "D_same_type",
+        "reason": "marker 4 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_041_qoiz87JEwZ2_O68:4-6",
+        "family": "D_same_type",
+        "reason": "marker 4 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_042_r1Q1Z4BcV1o_O469:8-5",
+        "family": "D_same_type",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_042_r1Q1Z4BcV1o_O469:3-8",
+        "family": "D_same_type",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "D_same_type:scene_044_rPc6DW4iMge_O242:2-5",
+        "family": "D_same_type",
+        "reason": "marker 2 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "C_heating:scene_003_1LXtFkjw3qL_O265:7-2:more",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_003_1LXtFkjw3qL_O265:7-2:less",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_003_1LXtFkjw3qL_O265:2-7:more",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_003_1LXtFkjw3qL_O265:2-7:less",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_003_1LXtFkjw3qL_O265:2-6:more",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C); marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_003_1LXtFkjw3qL_O265:2-6:less",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C); marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_003_1LXtFkjw3qL_O265:6-2:more",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C); marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_003_1LXtFkjw3qL_O265:6-2:less",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C); marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_004_1LXtFkjw3qL_O162:6-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_004_1LXtFkjw3qL_O162:6-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_004_1LXtFkjw3qL_O162:8-6:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_004_1LXtFkjw3qL_O162:8-6:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_004_1LXtFkjw3qL_O162:1-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_004_1LXtFkjw3qL_O162:1-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_004_1LXtFkjw3qL_O162:8-1:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_004_1LXtFkjw3qL_O162:8-1:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_014_ARNzJeq3xxb_O310:1-3:more",
+        "family": "C_heating",
+        "reason": "marker 3 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_014_ARNzJeq3xxb_O310:1-3:less",
+        "family": "C_heating",
+        "reason": "marker 3 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_014_ARNzJeq3xxb_O310:3-1:more",
+        "family": "C_heating",
+        "reason": "marker 3 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_014_ARNzJeq3xxb_O310:3-1:less",
+        "family": "C_heating",
+        "reason": "marker 3 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_014_ARNzJeq3xxb_O310:7-3:more",
+        "family": "C_heating",
+        "reason": "marker 3 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_014_ARNzJeq3xxb_O310:7-3:less",
+        "family": "C_heating",
+        "reason": "marker 3 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_014_ARNzJeq3xxb_O310:3-7:more",
+        "family": "C_heating",
+        "reason": "marker 3 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_014_ARNzJeq3xxb_O310:3-7:less",
+        "family": "C_heating",
+        "reason": "marker 3 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:8-6:more",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:8-6:less",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:6-8:more",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:6-8:less",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:3-6:more",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:3-6:less",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:6-3:more",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:6-3:less",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:7-6:more",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:7-6:less",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:6-7:more",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_019_HxpKQynjfin_O103:6-7:less",
+        "family": "C_heating",
+        "reason": "marker 6 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:8-2:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:8-2:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:2-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:2-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:8-7:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:8-7:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:7-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:7-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:3-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:3-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:8-3:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:8-3:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:8-6:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:8-6:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:6-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_032_b8cTxDM8gDG_O302:6-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_041_qoiz87JEwZ2_O68:8-4:more",
+        "family": "C_heating",
+        "reason": "marker 4 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_041_qoiz87JEwZ2_O68:8-4:less",
+        "family": "C_heating",
+        "reason": "marker 4 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_041_qoiz87JEwZ2_O68:4-8:more",
+        "family": "C_heating",
+        "reason": "marker 4 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_041_qoiz87JEwZ2_O68:4-8:less",
+        "family": "C_heating",
+        "reason": "marker 4 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_041_qoiz87JEwZ2_O68:4-6:more",
+        "family": "C_heating",
+        "reason": "marker 4 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_041_qoiz87JEwZ2_O68:4-6:less",
+        "family": "C_heating",
+        "reason": "marker 4 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_041_qoiz87JEwZ2_O68:6-4:more",
+        "family": "C_heating",
+        "reason": "marker 4 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_041_qoiz87JEwZ2_O68:6-4:less",
+        "family": "C_heating",
+        "reason": "marker 4 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:2-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:2-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:8-2:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:8-2:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:8-5:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:8-5:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:5-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:5-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:8-3:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:8-3:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:3-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:3-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:7-8:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:7-8:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:8-7:more",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_042_r1Q1Z4BcV1o_O469:8-7:less",
+        "family": "C_heating",
+        "reason": "marker 8 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_044_rPc6DW4iMge_O242:5-2:more",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_044_rPc6DW4iMge_O242:5-2:less",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_044_rPc6DW4iMge_O242:2-5:more",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_044_rPc6DW4iMge_O242:2-5:less",
+        "family": "C_heating",
+        "reason": "marker 2 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_045_rPc6DW4iMge_O85:2-7:more",
+        "family": "C_heating",
+        "reason": "marker 7 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_045_rPc6DW4iMge_O85:2-7:less",
+        "family": "C_heating",
+        "reason": "marker 7 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_045_rPc6DW4iMge_O85:7-2:more",
+        "family": "C_heating",
+        "reason": "marker 7 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "C_heating:scene_045_rPc6DW4iMge_O85:7-2:less",
+        "family": "C_heating",
+        "reason": "marker 7 is now paint_matte (excluded from C)"
+      },
+      {
+        "item_id": "M_recall:scene_026_Vvot9Ly1tCj_O23:6",
+        "family": "M_recall",
+        "reason": "marker 6 is now marked visible after the crossing (no longer a memory target)"
+      },
+      {
+        "item_id": "M_applyA:scene_026_Vvot9Ly1tCj_O23:6",
+        "family": "M_applyA",
+        "reason": "marker 6 is now marked visible after the crossing (no longer a memory target)"
+      },
+      {
+        "item_id": "M_recall:scene_041_qoiz87JEwZ2_O68:5",
+        "family": "M_recall",
+        "reason": "marker 5 is now marked visible after the crossing (no longer a memory target)"
+      },
+      {
+        "item_id": "M_applyA:scene_041_qoiz87JEwZ2_O68:5",
+        "family": "M_applyA",
+        "reason": "marker 5 is now marked visible after the crossing (no longer a memory target)"
+      },
+      {
+        "item_id": "M_recall:scene_054_vyrNrziPKCB_O927:4",
+        "family": "M_recall",
+        "reason": "marker 4 is now marked visible after the crossing (no longer a memory target)"
+      },
+      {
+        "item_id": "M_applyA:scene_054_vyrNrziPKCB_O927:4",
+        "family": "M_applyA",
+        "reason": "marker 4 is now marked visible after the crossing (no longer a memory target)"
+      },
+      {
+        "item_id": "M_applyD:scene_004_1LXtFkjw3qL_O162:6-8",
+        "family": "M_applyD",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "M_applyD:scene_026_Vvot9Ly1tCj_O23:6-7",
+        "family": "M_applyD",
+        "reason": "marker 6 is now marked visible after the crossing (no longer a memory target)"
+      },
+      {
+        "item_id": "M_applyD:scene_041_qoiz87JEwZ2_O68:8-4",
+        "family": "M_applyD",
+        "reason": "marker 4 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "M_applyD:scene_041_qoiz87JEwZ2_O68:6-4",
+        "family": "M_applyD",
+        "reason": "marker 4 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "M_applyD:scene_042_r1Q1Z4BcV1o_O469:5-8",
+        "family": "M_applyD",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "M_applyD:scene_042_r1Q1Z4BcV1o_O469:3-8",
+        "family": "M_applyD",
+        "reason": "marker 8 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "M_applyD:scene_044_rPc6DW4iMge_O242:5-2",
+        "family": "M_applyD",
+        "reason": "marker 2 is now paint_matte (paint_coating, excluded from D)"
+      },
+      {
+        "item_id": "M_applyD:scene_054_vyrNrziPKCB_O927:4-7",
+        "family": "M_applyD",
+        "reason": "marker 4 is now marked visible after the crossing (no longer a memory target)"
+      }
+    ],
+    "dropped_by_family": {
+      "D_same_type": 13,
+      "C_heating": 84,
+      "M_recall": 3,
+      "M_applyA": 3,
+      "M_applyD": 8
+    },
+    "not_added_items": [
+      "M_applyA:scene_005_1pXnuDYAj8r_O746:4",
+      "M_applyA:scene_006_2azQ1b91cZZ_O91:4",
+      "M_applyA:scene_009_5ZKStnWn8Zo_O88:1",
+      "M_applyA:scene_009_5ZKStnWn8Zo_O88:3",
+      "M_applyA:scene_012_5ZKStnWn8Zo_O180:3",
+      "M_applyD:scene_005_1pXnuDYAj8r_O746:4-8",
+      "M_recall:scene_005_1pXnuDYAj8r_O746:4",
+      "M_recall:scene_006_2azQ1b91cZZ_O91:4",
+      "M_recall:scene_009_5ZKStnWn8Zo_O88:1",
+      "M_recall:scene_009_5ZKStnWn8Zo_O88:3",
+      "M_recall:scene_012_5ZKStnWn8Zo_O180:3"
+    ],
+    "not_added_by_family": {
+      "M_applyA": 5,
+      "M_applyD": 1,
+      "M_recall": 5
+    }
+  }
+}

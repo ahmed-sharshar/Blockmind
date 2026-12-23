@@ -1,0 +1,1255 @@
+{
+ "points": {
+  "clear_cut": 279,
+  "textile": 103,
+  "without_textiles": 176
+ },
+ "arms": {
+  "plain": {
+   "claude-fable-5-2": {
+    "thermal_all_bands": {
+     "value": 0.9041719711095394,
+     "ci": [
+      0.7410557530554314,
+      0.9437629344888687
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8805298013245033,
+     "ci": [
+      0.6739260597402725,
+      0.92626453474418
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9514563106796117,
+     "medium": 0.019417475728155338,
+     "high": 0.02912621359223301
+    },
+    "textile_estimate_median": 0.35
+   },
+   "claude-sonnet-5-5": {
+    "thermal_all_bands": {
+     "value": 0.878282003471999,
+     "ci": [
+      0.7089205461997149,
+      0.9246704890801757
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8805298013245033,
+     "ci": [
+      0.6718089429728068,
+      0.9235144823910978
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.8737864077669902,
+     "medium": 0.0970873786407767,
+     "high": 0.02912621359223301
+    },
+    "textile_estimate_median": 0.4
+   },
+   "gemini-4-hydrogen": {
+    "thermal_all_bands": {
+     "value": 0.896582438543475,
+     "ci": [
+      0.7382951878214337,
+      0.9417696887763768
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8837086092715232,
+     "ci": [
+      0.6904098343811335,
+      0.9333777290424361
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9223300970873787,
+     "medium": 0.02912621359223301,
+     "high": 0.04854368932038835
+    },
+    "textile_estimate_median": 0.35
+   },
+   "gemini-4-neon": {
+    "thermal_all_bands": {
+     "value": 0.9077082663580445,
+     "ci": [
+      0.7512544134536808,
+      0.9491791284484561
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.9003973509933775,
+     "ci": [
+      0.7077447671892462,
+      0.944301288960289
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9223300970873787,
+     "medium": 0.019417475728155338,
+     "high": 0.05825242718446602
+    },
+    "textile_estimate_median": 0.3
+   },
+   "glm46v_flash": {
+    "thermal_all_bands": {
+     "value": 0.485121412803532,
+     "ci": [
+      0.3304274848201601,
+      0.5572049558338765
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.727682119205298,
+     "ci": [
+      0.4947430023690103,
+      0.8059312690603815
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 0.7475728155339806,
+     "high": 0.2524271844660194
+    },
+    "textile_estimate_median": 1.8
+   },
+   "glm46v_flash_think": {
+    "thermal_all_bands": {
+     "value": 0.6080104588610986,
+     "ci": [
+      0.44451507481642566,
+      0.704824600799224
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.7275496688741722,
+     "ci": [
+      0.5383449264759106,
+      0.8228874324728163
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.36893203883495146,
+     "medium": 0.44660194174757284,
+     "high": 0.18446601941747573
+    },
+    "textile_estimate_median": 1.2
+   },
+   "gpt-6.2-astra": {
+    "thermal_all_bands": {
+     "value": 0.9100657965237146,
+     "ci": [
+      0.7457181637471151,
+      0.9483716937734421
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.9136423841059602,
+     "ci": [
+      0.7107228939109624,
+      0.9500503616363936
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9029126213592233,
+     "medium": 0.019417475728155338,
+     "high": 0.07766990291262135
+    },
+    "textile_estimate_median": 0.4
+   },
+   "gpt-6.2-sol": {
+    "thermal_all_bands": {
+     "value": 0.9153595233502646,
+     "ci": [
+      0.7576138824210212,
+      0.954334820998042
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.9070198675496689,
+     "ci": [
+      0.7112408374917786,
+      0.9486293566030062
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9320388349514563,
+     "medium": 0.019417475728155338,
+     "high": 0.04854368932038835
+    },
+    "textile_estimate_median": 0.4
+   },
+   "gpt-6.3-astra": {
+    "thermal_all_bands": {
+     "value": 0.9175670288690285,
+     "ci": [
+      0.7588879255844609,
+      0.9550883384908242
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.9103311258278146,
+     "ci": [
+      0.7153950518432759,
+      0.9500555581950927
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9320388349514563,
+     "medium": 0.02912621359223301,
+     "high": 0.038834951456310676
+    },
+    "textile_estimate_median": 0.35
+   },
+   "internvl35_14b": {
+    "thermal_all_bands": {
+     "value": 0.3421633554083885,
+     "ci": [
+      0.2772792139170872,
+      0.3882108938526791
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5132450331125827,
+     "ci": [
+      0.4142932293341878,
+      0.5553098831694617
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 0.9902912621359223,
+     "high": 0.009708737864077669
+    },
+    "textile_estimate_median": 1.5
+   },
+   "internvl35_14b_think": {
+    "thermal_all_bands": {
+     "value": 0.3723534580681112,
+     "ci": [
+      0.2395168073019572,
+      0.46038789185792134
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5294039735099337,
+     "ci": [
+      0.3435397041577549,
+      0.6180106082014067
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.05825242718446602,
+     "medium": 0.8932038834951457,
+     "high": 0.04854368932038835
+    },
+    "textile_estimate_median": 1.5
+   },
+   "kimivl_a3b_instruct_freetext": {
+    "thermal_all_bands": {
+     "value": 0.3333333333333333,
+     "ci": [
+      0.27234752868022494,
+      0.3686550140826665
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5,
+     "ci": [
+      0.40689570147889437,
+      0.5259760635144429
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 1.0,
+     "high": 0.0
+    },
+    "textile_estimate_median": 1.9
+   },
+   "kimivl_a3b_thinking2506_freetext": {
+    "thermal_all_bands": {
+     "value": 0.45117555026897277,
+     "ci": [
+      0.3137763963982588,
+      0.5456119801173361
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5456953642384106,
+     "ci": [
+      0.3802885736869195,
+      0.6366674973648377
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.978494623655914,
+    "textile_says": {
+     "low": 0.2621359223300971,
+     "medium": 0.6213592233009708,
+     "high": 0.07766990291262135
+    },
+    "textile_estimate_median": 1.0
+   },
+   "llavaov15_8b": {
+    "thermal_all_bands": {
+     "value": 0.43920529801324504,
+     "ci": [
+      0.33953635743902444,
+      0.5032045554445187
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.6588079470198676,
+     "ci": [
+      0.5085654012767069,
+      0.7273053787259496
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 0.8058252427184466,
+     "high": 0.1941747572815534
+    },
+    "textile_estimate_median": 1.5
+   },
+   "minicpmv47_35b_a3b_fp8": {
+    "thermal_all_bands": {
+     "value": 0.5714790286975718,
+     "ci": [
+      0.44065111321701284,
+      0.6244666203233574
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8572185430463577,
+     "ci": [
+      0.6601649647207182,
+      0.9080928314062665
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 0.7281553398058253,
+     "high": 0.27184466019417475
+    },
+    "textile_estimate_median": 1.8
+   },
+   "minicpmv47_35b_a3b_fp8_think": {
+    "thermal_all_bands": {
+     "value": 0.6418242997063803,
+     "ci": [
+      0.49905720405325454,
+      0.7065553291688424
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.860794701986755,
+     "ci": [
+      0.6789679266952113,
+      0.9043777475381014
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.996415770609319,
+    "textile_says": {
+     "low": 0.20388349514563106,
+     "medium": 0.7184466019417476,
+     "high": 0.06796116504854369
+    },
+    "textile_estimate_median": 1.5
+   },
+   "molmo2_8b": {
+    "thermal_all_bands": {
+     "value": 0.36944812362030904,
+     "ci": [
+      0.2923827856603955,
+      0.5151898522209516
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5541721854304635,
+     "ci": [
+      0.4372570104998172,
+      0.74100922705075
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 0.5533980582524272,
+     "high": 0.44660194174757284
+    },
+    "textile_estimate_median": 2.4
+   },
+   "ovis25_9b": {
+    "thermal_all_bands": {
+     "value": 0.5019558927538096,
+     "ci": [
+      0.3622133720644236,
+      0.5657769510356409
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.7480794701986755,
+     "ci": [
+      0.5410553646615713,
+      0.8099513886224453
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.009708737864077669,
+     "medium": 0.8252427184466019,
+     "high": 0.1650485436893204
+    },
+    "textile_estimate_median": 2.0
+   },
+   "ovis25_9b_think": {
+    "thermal_all_bands": {
+     "value": 0.5433121155618423,
+     "ci": [
+      0.3957641086663834,
+      0.63279437666699
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.7178807947019867,
+     "ci": [
+      0.5274420599497844,
+      0.8009961049272766
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.992831541218638,
+    "textile_says": {
+     "low": 0.1941747572815534,
+     "medium": 0.5631067961165048,
+     "high": 0.22330097087378642
+    },
+    "textile_estimate_median": 1.4
+   },
+   "qwen36_27b_fp8": {
+    "thermal_all_bands": {
+     "value": 0.39499346321181333,
+     "ci": [
+      0.308413219119657,
+      0.4429608700811721
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5827814569536424,
+     "ci": [
+      0.45764472080852703,
+      0.6209440756891038
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.019417475728155338,
+     "medium": 0.9805825242718447,
+     "high": 0.0
+    },
+    "textile_estimate_median": 1.5
+   },
+   "qwen36_27b_fp8_think": {
+    "thermal_all_bands": {
+     "value": 0.6969022053623095,
+     "ci": [
+      0.5307898181775319,
+      0.7619620354540079
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8705960264900663,
+     "ci": [
+      0.6663817897047046,
+      0.9151114503542418
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.9390681003584229,
+    "textile_says": {
+     "low": 0.34951456310679613,
+     "medium": 0.4174757281553398,
+     "high": 0.07766990291262135
+    },
+    "textile_estimate_median": 1.5
+   },
+   "qwen36_35b_a3b_fp8": {
+    "thermal_all_bands": {
+     "value": 0.6612769240660965,
+     "ci": [
+      0.5084459829468029,
+      0.7340096375848034
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8802649006622516,
+     "ci": [
+      0.6871078852325244,
+      0.9393046867428338
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.22330097087378642,
+     "medium": 0.5145631067961165,
+     "high": 0.2621359223300971
+    },
+    "textile_estimate_median": 1.5
+   },
+   "qwen36_35b_a3b_fp8_think": {
+    "thermal_all_bands": {
+     "value": 0.6604247840716689,
+     "ci": [
+      0.5101268499877185,
+      0.7203114431506241
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.883841059602649,
+     "ci": [
+      0.695014434357895,
+      0.9278190929467479
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.9713261648745519,
+    "textile_says": {
+     "low": 0.21359223300970873,
+     "medium": 0.6601941747572816,
+     "high": 0.05825242718446602
+    },
+    "textile_estimate_median": 1.6
+   }
+  },
+  "as_laid": {
+   "claude-fable-5-2": {
+    "thermal_all_bands": {
+     "value": 0.8975494545532481,
+     "ci": [
+      0.7263741253958155,
+      0.9351691041195632
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8705960264900663,
+     "ci": [
+      0.6519036182508485,
+      0.9133737891902216
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9514563106796117,
+     "medium": 0.019417475728155338,
+     "high": 0.02912621359223301
+    },
+    "textile_estimate_median": 0.3
+   },
+   "claude-sonnet-5-5": {
+    "thermal_all_bands": {
+     "value": 0.8943132085985556,
+     "ci": [
+      0.7219449795151591,
+      0.9331958660078732
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8705960264900663,
+     "ci": [
+      0.6506051873709072,
+      0.9134449209336795
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.941747572815534,
+     "medium": 0.038834951456310676,
+     "high": 0.019417475728155338
+    },
+    "textile_estimate_median": 0.4
+   },
+   "gemini-4-hydrogen": {
+    "thermal_all_bands": {
+     "value": 0.9131520178315009,
+     "ci": [
+      0.753615003676898,
+      0.9509612251944661
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.9037086092715232,
+     "ci": [
+      0.706364121614814,
+      0.943783689381674
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9320388349514563,
+     "medium": 0.02912621359223301,
+     "high": 0.038834951456310676
+    },
+    "textile_estimate_median": 0.25
+   },
+   "gemini-4-neon": {
+    "thermal_all_bands": {
+     "value": 0.9055007608392808,
+     "ci": [
+      0.7455655073519343,
+      0.946450425548872
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8970860927152318,
+     "ci": [
+      0.6992114080366263,
+      0.9402082346109129
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.9223300970873787,
+     "medium": 0.019417475728155338,
+     "high": 0.05825242718446602
+    },
+    "textile_estimate_median": 0.3
+   },
+   "glm46v_flash": {
+    "thermal_all_bands": {
+     "value": 0.5083135086478493,
+     "ci": [
+      0.3625740140159647,
+      0.5852329664849776
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.7576158940397351,
+     "ci": [
+      0.5417382970095455,
+      0.8379910988652478
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.009708737864077669,
+     "medium": 0.6213592233009708,
+     "high": 0.36893203883495146
+    },
+    "textile_estimate_median": 1.8
+   },
+   "glm46v_flash_think": {
+    "thermal_all_bands": {
+     "value": 0.7111545468184058,
+     "ci": [
+      0.5361984887374751,
+      0.7846418848871303
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8143046357615894,
+     "ci": [
+      0.6199614933150804,
+      0.8819671931901357
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.5048543689320388,
+     "medium": 0.3592233009708738,
+     "high": 0.13592233009708737
+    },
+    "textile_estimate_median": 1.0
+   },
+   "gpt-6.2-astra": {
+    "thermal_all_bands": {
+     "value": 0.9230107803424848,
+     "ci": [
+      0.7589456715541327,
+      0.957124243106588
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.9136423841059602,
+     "ci": [
+      0.7107228939109624,
+      0.9500503616363936
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.941747572815534,
+     "medium": 0.019417475728155338,
+     "high": 0.038834951456310676
+    },
+    "textile_estimate_median": 0.3
+   },
+   "gpt-6.2-sol": {
+    "thermal_all_bands": {
+     "value": 0.9141807582674296,
+     "ci": [
+      0.7567178732733791,
+      0.9518731761938681
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.9003973509933775,
+     "ci": [
+      0.705552214945834,
+      0.9418751951252751
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.996415770609319,
+    "textile_says": {
+     "low": 0.941747572815534,
+     "medium": 0.02912621359223301,
+     "high": 0.019417475728155338
+    },
+    "textile_estimate_median": 0.3
+   },
+   "gpt-6.3-astra": {
+    "thermal_all_bands": {
+     "value": 0.9185957693049572,
+     "ci": [
+      0.7593740990734705,
+      0.9550883118986847
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.9070198675496689,
+     "ci": [
+      0.7095365536459711,
+      0.9466978986825
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.941747572815534,
+     "medium": 0.019417475728155338,
+     "high": 0.038834951456310676
+    },
+    "textile_estimate_median": 0.35
+   },
+   "internvl35_14b": {
+    "thermal_all_bands": {
+     "value": 0.3355408388520971,
+     "ci": [
+      0.2733522146800163,
+      0.37969832431605527
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5033112582781457,
+     "ci": [
+      0.4084027304785814,
+      0.542541028864526
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 1.0,
+     "high": 0.0
+    },
+    "textile_estimate_median": 1.5
+   },
+   "internvl35_14b_think": {
+    "thermal_all_bands": {
+     "value": 0.38823463854776136,
+     "ci": [
+      0.2850782029782526,
+      0.47694964659223665
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5095364238410596,
+     "ci": [
+      0.3803377577728568,
+      0.5951443129984295
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.14563106796116504,
+     "medium": 0.8155339805825242,
+     "high": 0.038834951456310676
+    },
+    "textile_estimate_median": 1.5
+   },
+   "kimivl_a3b_instruct_freetext": {
+    "thermal_all_bands": {
+     "value": 0.3333333333333333,
+     "ci": [
+      0.27234752868022494,
+      0.3686550140826665
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5,
+     "ci": [
+      0.40689570147889437,
+      0.5259760635144429
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 1.0,
+     "high": 0.0
+    },
+    "textile_estimate_median": 1.9
+   },
+   "kimivl_a3b_thinking2506_freetext": {
+    "thermal_all_bands": {
+     "value": 0.4798996978074969,
+     "ci": [
+      0.34389525100122775,
+      0.5648127653142253
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5790728476821192,
+     "ci": [
+      0.41370203376386067,
+      0.653594033586034
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.967741935483871,
+    "textile_says": {
+     "low": 0.2815533980582524,
+     "medium": 0.5728155339805825,
+     "high": 0.11650485436893204
+    },
+    "textile_estimate_median": 1.2
+   },
+   "llavaov15_8b": {
+    "thermal_all_bands": {
+     "value": 0.38631346578366443,
+     "ci": [
+      0.30481746762403833,
+      0.4325474651193732
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.5794701986754967,
+     "ci": [
+      0.45560060989461443,
+      0.621814740069503
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 0.912621359223301,
+     "high": 0.08737864077669903
+    },
+    "textile_estimate_median": 1.5
+   },
+   "minicpmv47_35b_a3b_fp8": {
+    "thermal_all_bands": {
+     "value": 0.5624372575494546,
+     "ci": [
+      0.40482951593154654,
+      0.6170254874751686
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8242384105960265,
+     "ci": [
+      0.5969372123097503,
+      0.8599754612373836
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.038834951456310676,
+     "medium": 0.8543689320388349,
+     "high": 0.10679611650485436
+    },
+    "textile_estimate_median": 1.5
+   },
+   "minicpmv47_35b_a3b_fp8_think": {
+    "thermal_all_bands": {
+     "value": 0.7890627745986841,
+     "ci": [
+      0.6321274976753719,
+      0.8454246676381253
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8243708609271523,
+     "ci": [
+      0.6446101393172866,
+      0.8722359135426999
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.992831541218638,
+    "textile_says": {
+     "low": 0.7184466019417476,
+     "medium": 0.24271844660194175,
+     "high": 0.038834951456310676
+    },
+    "textile_estimate_median": 0.5
+   },
+   "molmo2_8b": {
+    "thermal_all_bands": {
+     "value": 0.39947019867549666,
+     "ci": [
+      0.3065168396442871,
+      0.4700212579051782
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.599205298013245,
+     "ci": [
+      0.4579799801279428,
+      0.6774799846386246
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.0,
+     "medium": 1.0,
+     "high": 0.0
+    },
+    "textile_estimate_median": 1.5
+   },
+   "ovis25_9b": {
+    "thermal_all_bands": {
+     "value": 0.44187659401187335,
+     "ci": [
+      0.3153041836760402,
+      0.5350803283262642
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.6385430463576158,
+     "ci": [
+      0.4603354350695256,
+      0.7351780217422331
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.04854368932038835,
+     "medium": 0.883495145631068,
+     "high": 0.06796116504854369
+    },
+    "textile_estimate_median": 1.5
+   },
+   "ovis25_9b_think": {
+    "thermal_all_bands": {
+     "value": 0.5749724597612466,
+     "ci": [
+      0.4258311283288965,
+      0.6594975309328382
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.7313907284768212,
+     "ci": [
+      0.5453558574353998,
+      0.8071731015710042
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.996415770609319,
+    "textile_says": {
+     "low": 0.2621359223300971,
+     "medium": 0.6407766990291263,
+     "high": 0.08737864077669903
+    },
+    "textile_estimate_median": 1.0
+   },
+   "qwen36_27b_fp8": {
+    "thermal_all_bands": {
+     "value": 0.4744156540003,
+     "ci": [
+      0.3498980809372265,
+      0.5486564043482113
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.6388079470198675,
+     "ci": [
+      0.48060591734738345,
+      0.7049069358417204
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.14563106796116504,
+     "medium": 0.8446601941747572,
+     "high": 0.009708737864077669
+    },
+    "textile_estimate_median": 1.5
+   },
+   "qwen36_27b_fp8_think": {
+    "thermal_all_bands": {
+     "value": 0.8439023553869563,
+     "ci": [
+      0.6759206491470179,
+      0.9006018237026291
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8241059602649007,
+     "ci": [
+      0.6241040511320448,
+      0.8856928841763596
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.985663082437276,
+    "textile_says": {
+     "low": 0.883495145631068,
+     "medium": 0.06796116504854369,
+     "high": 0.038834951456310676
+    },
+    "textile_estimate_median": 0.375
+   },
+   "qwen36_35b_a3b_fp8": {
+    "thermal_all_bands": {
+     "value": 0.7069109925201998,
+     "ci": [
+      0.5476824718497926,
+      0.7705698422132278
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8904635761589403,
+     "ci": [
+      0.6963989871866849,
+      0.933193082246986
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 1.0,
+    "textile_says": {
+     "low": 0.33980582524271846,
+     "medium": 0.6019417475728155,
+     "high": 0.05825242718446602
+    },
+    "textile_estimate_median": 1.4
+   },
+   "qwen36_35b_a3b_fp8_think": {
+    "thermal_all_bands": {
+     "value": 0.8438140551662059,
+     "ci": [
+      0.6691718889109564,
+      0.9018137116647162
+     ],
+     "n": 279,
+     "clusters": 70
+    },
+    "thermal_without_textiles": {
+     "value": 0.8239735099337748,
+     "ci": [
+      0.6105683654576833,
+      0.8867908069549141
+     ],
+     "n": 176,
+     "clusters": 49
+    },
+    "answered": 0.982078853046595,
+    "textile_says": {
+     "low": 0.883495145631068,
+     "medium": 0.08737864077669903,
+     "high": 0.019417475728155338
+    },
+    "textile_estimate_median": 0.4
+   }
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "about": "Run in 5 parts side by side, each over a share of the test walks; the fields every part shares are given once, the others per part under parts. predictions.jsonl and responses.jsonl.gz hold every part.",
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "gpt-6.2-sol",
+ "model_version": "gpt-6.2-sol",
+ "provider": "openai",
+ "temperature": {
+  "greedy": null,
+  "default": null
+ },
+ "sampling": {
+  "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+  "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+ },
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort high",
+ "reasoning_cap": 22000,
+ "effort": "high",
+ "answer_budgets": {
+  "questions": [
+   200
+  ]
+ },
+ "image_resolution": "data URL, 'detail' not set (OpenAI default: auto)",
+ "dataset_sha256": "2c39412b9e72133c2dfaeb95648f91642cb9b9a50477c3980dbe4188c219cfea",
+ "code_sha256": {
+  "final_questions.py": "48c652158a64f9d211e8f5c34ddc65b6f1d7413c753e6c5eb3cd805de034a420",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "final_backends.py": "a4735c70512de6580a5b973a9252808ae2be870e46f997136024bdff8da68c4b"
+ },
+ "variant": "text_only",
+ "scope": "test",
+ "not_in_arm": {},
+ "answer_format": "json_schema (provider structured outputs)",
+ "backend_identity": {
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": "high",
+  "answer_format": "json_schema (provider structured outputs)"
+ },
+ "context": {
+  "free_text": false,
+  "has_thinking": true,
+  "can_disable": false
+ },
+ "free_choice_parse": null,
+ "settings": {
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": "high",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort high",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 22000 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 2.0,
+   "output": 10.0,
+   "cache_write": 2.0,
+   "cache_read": 0.1
+  },
+  "batch_discount": 0.5,
+  "model_max_output": 128000,
+  "image_resolution": "data URL, 'detail' not set (OpenAI default: auto)",
+  "cache": "automatic provider prefix caching (cache_prefix_blocks ignored)",
+  "batch": "OpenAI Batch API (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "reasoning_effort = high"
+ },
+ "data": "data/benchmark/questions",
+ "parts": [
+  {
+   "date_started": "2026-12-11 17:08:49",
+   "prompt_sha256": "360d56d82f71a4240fe8c2473797f7692eb79ac9de2ade26dc312f6491f29c88",
+   "items": 414,
+   "requests": 1242
+  },
+  {
+   "date_started": "2026-12-12 01:59:55",
+   "prompt_sha256": "7ca1e0c0418dce6e329e34b06db8140c9290c5c3cdafcb1ba7f0b9f690480d9b",
+   "items": 346,
+   "requests": 1038
+  },
+  {
+   "date_started": "2026-12-11 18:21:14",
+   "prompt_sha256": "efd46fe94c67d2a95aad4cc3a0b356d610d961265ce1937e13943498d4c71d03",
+   "items": 341,
+   "requests": 1023
+  },
+  {
+   "date_started": "2026-12-11 19:11:10",
+   "prompt_sha256": "e09299c36c27fb54b93a55ae4ed7bc4049105a438764c7e3b3b3124de9094b2d",
+   "items": 368,
+   "requests": 1104
+  },
+  {
+   "date_started": "2026-12-11 20:00:39",
+   "prompt_sha256": "40bef86a9aab6b1ec31a03331b1d92f6df743651fb5e5a4dfb910719b12388e6",
+   "items": 319,
+   "requests": 957
+  }
+ ]
+}

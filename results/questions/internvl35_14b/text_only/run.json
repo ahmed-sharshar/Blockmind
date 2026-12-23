@@ -1,0 +1,533 @@
+{
+ "about": "Run in 5 parts side by side, each over a share of the test walks; the fields every part shares are given once, the others per part under parts. predictions.jsonl and responses.jsonl.gz hold every part.",
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "internvl35_14b",
+ "model_version": "OpenGVLab/InternVL3_5-14B",
+ "provider": "local-vllm",
+ "temperature": {
+  "greedy": 0.0,
+  "default": 0.8
+ },
+ "sampling": {
+  "greedy": "greedy (temperature 0, seed 0)",
+  "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_p\": 0.8}; source: no stated non-thinking recommendation; the card's OpenAI-API serving example",
+  "thinking_requests": "model card {\"temperature\": 0.6, \"top_k\": 50, \"top_p\": 0.95}"
+ },
+ "thinking": "per request (thinking=True uses the model's thinking mode)",
+ "reasoning_cap": 22000,
+ "effort": null,
+ "answer_budgets": {
+  "questions": [
+   200
+  ]
+ },
+ "image_resolution": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+ "dataset_sha256": "2c39412b9e72133c2dfaeb95648f91642cb9b9a50477c3980dbe4188c219cfea",
+ "code_sha256": {
+  "final_questions.py": "48c652158a64f9d211e8f5c34ddc65b6f1d7413c753e6c5eb3cd805de034a420",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "final_backends.py": "09f7b61292ee67e75bee4d57ecced71b252dc244a523f072711d0e500fb707c8"
+ },
+ "variant": "text_only",
+ "scope": "test",
+ "not_in_arm": {},
+ "answer_format": "json_schema (server-side grammar, xgrammar)",
+ "backend_identity": {
+  "provider": "local-vllm",
+  "model": "internvl35_14b",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)"
+ },
+ "context": {
+  "free_text": false,
+  "has_thinking": true,
+  "can_disable": true
+ },
+ "free_choice_parse": null,
+ "data": "data/benchmark/questions",
+ "parts": [
+  {
+   "date_started": "2026-12-15 02:43:49",
+   "prompt_sha256": "94ab69ffab560fbc501d5ead6d3b0f910028e71907ce44375a963bc53dd3cead",
+   "items": 414,
+   "requests": 1242,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "internvl35_14b",
+    "served_model": "OpenGVLab/InternVL3_5-14B",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+     "sampling": {
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 50
+     },
+     "allowance": 22000,
+     "parser": "client",
+     "open": "<think>",
+     "close": "</think>"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_p\": 0.8}; source: no stated non-thinking recommendation; the card's OpenAI-API serving example",
+     "thinking_requests": "model card {\"temperature\": 0.6, \"top_k\": 50, \"top_p\": 0.95}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "4"
+    ],
+    "port": 8802,
+    "engine": {
+     "model": "OpenGVLab/InternVL3_5-14B",
+     "tag": "internvl35_14b",
+     "engine": "vllm",
+     "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+     "server_version": "0.11.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "OpenGVLab/InternVL3_5-14B",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--trust-remote-code",
+      "--max-model-len",
+      "40960",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--mm-processor-kwargs",
+      "{\"max_dynamic_patch\":4}"
+     ],
+     "nothink": {},
+     "thinking": {
+      "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+      "sampling": {
+       "temperature": 0.6,
+       "top_p": 0.95,
+       "top_k": 50
+      },
+      "allowance": 22000,
+      "parser": "client",
+      "open": "<think>",
+      "close": "</think>"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 40960)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  },
+  {
+   "date_started": "2026-12-15 05:02:49",
+   "prompt_sha256": "71e93990b77d9d42b85e7fae54571330a254b4b208975501dcc988d0ad5330ca",
+   "items": 346,
+   "requests": 1038,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "internvl35_14b",
+    "served_model": "OpenGVLab/InternVL3_5-14B",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+     "sampling": {
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 50
+     },
+     "allowance": 22000,
+     "parser": "client",
+     "open": "<think>",
+     "close": "</think>"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_p\": 0.8}; source: no stated non-thinking recommendation; the card's OpenAI-API serving example",
+     "thinking_requests": "model card {\"temperature\": 0.6, \"top_k\": 50, \"top_p\": 0.95}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "6"
+    ],
+    "port": 8806,
+    "engine": {
+     "model": "OpenGVLab/InternVL3_5-14B",
+     "tag": "internvl35_14b",
+     "engine": "vllm",
+     "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+     "server_version": "0.11.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "OpenGVLab/InternVL3_5-14B",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--trust-remote-code",
+      "--max-model-len",
+      "40960",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--mm-processor-kwargs",
+      "{\"max_dynamic_patch\":4}"
+     ],
+     "nothink": {},
+     "thinking": {
+      "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+      "sampling": {
+       "temperature": 0.6,
+       "top_p": 0.95,
+       "top_k": 50
+      },
+      "allowance": 22000,
+      "parser": "client",
+      "open": "<think>",
+      "close": "</think>"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 40960)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  },
+  {
+   "date_started": "2026-12-15 05:02:50",
+   "prompt_sha256": "05b5697aef68f3dd31702b43b6251286868acae84ad84fd14bb3af28cab9efa6",
+   "items": 341,
+   "requests": 1023,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "internvl35_14b",
+    "served_model": "OpenGVLab/InternVL3_5-14B",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+     "sampling": {
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 50
+     },
+     "allowance": 22000,
+     "parser": "client",
+     "open": "<think>",
+     "close": "</think>"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_p\": 0.8}; source: no stated non-thinking recommendation; the card's OpenAI-API serving example",
+     "thinking_requests": "model card {\"temperature\": 0.6, \"top_k\": 50, \"top_p\": 0.95}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "5"
+    ],
+    "port": 8804,
+    "engine": {
+     "model": "OpenGVLab/InternVL3_5-14B",
+     "tag": "internvl35_14b",
+     "engine": "vllm",
+     "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+     "server_version": "0.11.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "OpenGVLab/InternVL3_5-14B",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--trust-remote-code",
+      "--max-model-len",
+      "40960",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--mm-processor-kwargs",
+      "{\"max_dynamic_patch\":4}"
+     ],
+     "nothink": {},
+     "thinking": {
+      "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+      "sampling": {
+       "temperature": 0.6,
+       "top_p": 0.95,
+       "top_k": 50
+      },
+      "allowance": 22000,
+      "parser": "client",
+      "open": "<think>",
+      "close": "</think>"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 40960)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  },
+  {
+   "date_started": "2026-12-15 04:04:22",
+   "prompt_sha256": "7ee087286767c4bfb1526ce59dfea27efb1dd7a54175af2d33d760f991f56bfa",
+   "items": 368,
+   "requests": 1104,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "internvl35_14b",
+    "served_model": "OpenGVLab/InternVL3_5-14B",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+     "sampling": {
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 50
+     },
+     "allowance": 22000,
+     "parser": "client",
+     "open": "<think>",
+     "close": "</think>"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_p\": 0.8}; source: no stated non-thinking recommendation; the card's OpenAI-API serving example",
+     "thinking_requests": "model card {\"temperature\": 0.6, \"top_k\": 50, \"top_p\": 0.95}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "7"
+    ],
+    "port": 8803,
+    "engine": {
+     "model": "OpenGVLab/InternVL3_5-14B",
+     "tag": "internvl35_14b",
+     "engine": "vllm",
+     "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+     "server_version": "0.11.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "OpenGVLab/InternVL3_5-14B",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--trust-remote-code",
+      "--max-model-len",
+      "40960",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--mm-processor-kwargs",
+      "{\"max_dynamic_patch\":4}"
+     ],
+     "nothink": {},
+     "thinking": {
+      "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+      "sampling": {
+       "temperature": 0.6,
+       "top_p": 0.95,
+       "top_k": 50
+      },
+      "allowance": 22000,
+      "parser": "client",
+      "open": "<think>",
+      "close": "</think>"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 40960)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  },
+  {
+   "date_started": "2026-12-15 05:20:45",
+   "prompt_sha256": "cae05526f53b0a75fcbbda4482c04a8bc2fb99bcd0dc1cb29b36ae9d06ed1f75",
+   "items": 319,
+   "requests": 957,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "internvl35_14b",
+    "served_model": "OpenGVLab/InternVL3_5-14B",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+     "sampling": {
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 50
+     },
+     "allowance": 22000,
+     "parser": "client",
+     "open": "<think>",
+     "close": "</think>"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_p\": 0.8}; source: no stated non-thinking recommendation; the card's OpenAI-API serving example",
+     "thinking_requests": "model card {\"temperature\": 0.6, \"top_k\": 50, \"top_p\": 0.95}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "3"
+    ],
+    "port": 8805,
+    "engine": {
+     "model": "OpenGVLab/InternVL3_5-14B",
+     "tag": "internvl35_14b",
+     "engine": "vllm",
+     "checkpoint_revision": "a1e37197b393ce9eec9df700fef65c11f4a6ffbd",
+     "server_version": "0.11.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "OpenGVLab/InternVL3_5-14B",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--trust-remote-code",
+      "--max-model-len",
+      "40960",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--mm-processor-kwargs",
+      "{\"max_dynamic_patch\":4}"
+     ],
+     "nothink": {},
+     "thinking": {
+      "system_prefix": "You are an AI assistant that rigorously follows this response protocol:\n\n1. First, conduct a detailed analysis of the question. Consider different angles, potential solutions, and reason through the problem step-by-step. Enclose this entire thinking process within <think> and </think> tags.\n\n2. After the thinking section, provide a clear, concise, and direct answer to the user's question. Separate the answer from the think section with a newline.\n\nEnsure that the thinking process is thorough but remains focused on the query. The final answer should be standalone and not reference the thinking section.",
+      "sampling": {
+       "temperature": 0.6,
+       "top_p": 0.95,
+       "top_k": 50
+      },
+      "allowance": 22000,
+      "parser": "client",
+      "open": "<think>",
+      "close": "</think>"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "4 tiles of 448 + thumbnail per frame -> 1280 tokens (12 frames + reasoning must fit 40,960)",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 40960)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  }
+ ]
+}

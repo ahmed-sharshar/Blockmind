@@ -1,0 +1,160 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "minicpmv47_35b_a3b_fp8",
+ "model_version": "openbmb/MiniCPM-V-4.7-35B-A3B-FP8",
+ "provider": "local-vllm",
+ "date_started": "2026-12-18 03:35:19",
+ "temperature": {
+  "greedy": 0.0,
+  "default": 0.7
+ },
+ "sampling": {
+  "greedy": "greedy (temperature 0, seed 0)",
+  "default": "model card (non-thinking) {\"min_p\": 0.0, \"presence_penalty\": 0.0, \"repetition_penalty\": 1.03, \"temperature\": 0.7, \"top_k\": 100, \"top_p\": 0.95}; source: card: 'recommended instruct-mode sampling parameters'",
+  "thinking_requests": "model card {\"temperature\": 1.0, \"top_k\": 20, \"top_p\": 0.95}"
+ },
+ "thinking": "per request (thinking=True uses the model's thinking mode)",
+ "reasoning_cap": 22000,
+ "effort": null,
+ "answer_budgets": {
+  "questions": [
+   200
+  ]
+ },
+ "image_resolution": "max_slice_nums 36 -> about 461 tokens per frame",
+ "dataset_sha256": "2c39412b9e72133c2dfaeb95648f91642cb9b9a50477c3980dbe4188c219cfea",
+ "prompt_sha256": "0e13c36c8208b4eee9f3bc8802d719861472934a901c61715f5d48f0294e9d5d",
+ "code_sha256": {
+  "final_questions.py": "48c652158a64f9d211e8f5c34ddc65b6f1d7413c753e6c5eb3cd805de034a420",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "final_backends.py": "1943a26b503469a1ed913722115ee86175b6f079dc70f2135c9c68679d94220b"
+ },
+ "variant": "paraphrase:3",
+ "scope": "robustness",
+ "items": 414,
+ "requests": 1242,
+ "not_in_arm": {},
+ "answer_format": "json_schema (server-side grammar, xgrammar)",
+ "backend_identity": {
+  "provider": "local-vllm",
+  "model": "minicpmv47_35b_a3b_fp8",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)"
+ },
+ "context": {
+  "free_text": false,
+  "has_thinking": true,
+  "can_disable": true
+ },
+ "free_choice_parse": null,
+ "settings": {
+  "provider": "local-vllm",
+  "model": "minicpmv47_35b_a3b_fp8",
+  "served_model": "openbmb/MiniCPM-V-4.7-35B-A3B-FP8",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)",
+  "thinking": "per request (thinking=True uses the model's thinking mode)",
+  "thinking_mode": {
+   "request_extra": {
+    "chat_template_kwargs": {
+     "enable_thinking": true
+    }
+   },
+   "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "allowance": 22000,
+   "parser": "server"
+  },
+  "temperature": {
+   "greedy": 0.0,
+   "default": 0.7
+  },
+  "sampling": {
+   "greedy": "greedy (temperature 0, seed 0)",
+   "default": "model card (non-thinking) {\"min_p\": 0.0, \"presence_penalty\": 0.0, \"repetition_penalty\": 1.03, \"temperature\": 0.7, \"top_k\": 100, \"top_p\": 0.95}; source: card: 'recommended instruct-mode sampling parameters'",
+   "thinking_requests": "model card {\"temperature\": 1.0, \"top_k\": 20, \"top_p\": 0.95}"
+  },
+  "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+  "image_resolution": "max_slice_nums 36 -> about 461 tokens per frame",
+  "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+  "batch": "synchronous, workers at a time",
+  "gpus": [
+   "4"
+  ],
+  "port": 8804,
+  "engine": {
+   "model": "openbmb/MiniCPM-V-4.7-35B-A3B-FP8",
+   "tag": "minicpmv47_35b_a3b_fp8",
+   "engine": "vllm",
+   "checkpoint_revision": "747e8cf6c0203f78575b759ec4ed9d634780b6d1",
+   "server_version": "0.32.0",
+   "server_args": [
+    "vllm serve",
+    "--served-model-name",
+    "openbmb/MiniCPM-V-4.7-35B-A3B-FP8",
+    "--generation-config",
+    "vllm",
+    "--seed",
+    "0",
+    "--max-model-len",
+    "73728",
+    "--limit-mm-per-prompt",
+    "{\"image\":12,\"video\":0}",
+    "--reasoning-parser",
+    "minicpmv",
+    "--mm-processor-kwargs",
+    "{\"max_slice_nums\":36}"
+   ],
+   "nothink": {
+    "chat_template_kwargs": {
+     "enable_thinking": false
+    }
+   },
+   "thinking": {
+    "request_extra": {
+     "chat_template_kwargs": {
+      "enable_thinking": true
+     }
+    },
+    "sampling": {
+     "temperature": 1.0,
+     "top_p": 0.95,
+     "top_k": 20
+    },
+    "allowance": 22000,
+    "parser": "server"
+   },
+   "phases": [
+    "blind",
+    "vision",
+    "memory",
+    "thinking"
+   ],
+   "image_policy": "max_slice_nums 36 -> about 461 tokens per frame",
+   "notes": "",
+   "overlay": {
+    "fp8_snapshot": "747e8cf6c0203f78575b759ec4ed9d634780b6d1",
+    "tokenizer_processor_from": "openbmb/MiniCPM-V-4.7-35B-A3B@ee2d0a272c9d55db52a8b6841b6b24c9d0dda0a3",
+    "replaced": [
+     "tokenizer_config.json",
+     "processor_config.json",
+     "tokenizer.json"
+    ],
+    "reason": "FP8 repo tokenizer_config auto_map points to processing_minicpmv4_7.py, which is in neither repo; transformers 5.19 has the processor natively"
+   },
+   "think_all": true,
+   "output_cap": 22700,
+   "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 73728)",
+   "reasoning_allowance_final": 22000
+  }
+ },
+ "data": "data/benchmark/questions"
+}

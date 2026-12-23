@@ -1,0 +1,132 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "claude-fable-5-2",
+ "model_version": "claude-fable-5-2",
+ "provider": "anthropic",
+ "date_started": "2026-12-15T23:11:56.807773+00:00",
+ "temperature": null,
+ "sampling": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort xhigh",
+ "reasoning_cap": 16384,
+ "effort": "xhigh",
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "sent as rendered (1280x1024 PNG / JPEG, base64); Anthropic resizes larger images server-side; the input tokens per request are in usage",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "48f568a567520aa9be616c9191f34efa62010abc254216eee4ff17995ea6fc6b",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "09f7b61292ee67e75bee4d57ecced71b252dc244a523f072711d0e500fb707c8",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "material:2",
+  "label": "material:given",
+  "sampling": "greedy",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {},
+  "format_texts": {},
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "parse": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {},
+  "material_given": {
+   "swaps": [
+    [
+     "{ring} The material name is not supplied; infer the bulk substrate and predict its properties.",
+     "No photograph is provided. The surface's material is named \"{label}\"; infer the bulk substrate and predict its properties."
+    ],
+    [
+     "Choose cannot_tell for a property the photograph does not let you decide.",
+     "Choose cannot_tell for a property the material name does not let you decide."
+    ],
+    [
+     "choose cannot_tell when the photograph does not let you decide.",
+     "choose cannot_tell when the material name does not let you decide."
+    ]
+   ],
+   "sample": 1,
+   "label_rule": "answers.jsonl human_material, lower case, whitespace collapsed"
+  }
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "anthropic",
+  "model": "claude-fable-5-2",
+  "stage": "s1",
+  "reasoning_cap": 16384,
+  "effort": "xhigh",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort xhigh",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 16384 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 8.0,
+   "output": 40.0,
+   "cache_write": 10.0,
+   "cache_read": 0.2
+  },
+  "batch_discount": 0.5,
+  "model_max_output": 128000,
+  "image_resolution": "sent as rendered (1280x1024 PNG / JPEG, base64); Anthropic resizes larger images server-side; the input tokens per request are in usage",
+  "cache": "cache_control (ttl 1h) on the system text and the last block of the shared prefix (cache_prefix_blocks); none when cache_prefix_blocks is None",
+  "batch": "Anthropic Message Batches (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "{'type': 'adaptive', 'display': 'summarized'} + output_config.effort",
+  "streaming": "requests with max_tokens > 16000 stream",
+  "identity": {
+   "provider": "anthropic",
+   "model": "claude-fable-5-2",
+   "stage": "s1",
+   "reasoning_cap": 16384,
+   "effort": "xhigh",
+   "answer_format": "json_schema (provider structured outputs)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-15T23:11:56.807468+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "P"
+   ],
+   "requests": 84,
+   "batch": true,
+   "max_cost": 183.75,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

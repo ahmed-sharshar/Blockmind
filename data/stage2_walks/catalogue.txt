@@ -1,0 +1,15 @@
+- wood or bamboo (solid wood, engineered wood, MDF, decking, bamboo): engineered_wood, hardwood_maple, hardwood_oak, mdf, softwood_pine, softwood_spruce, glulam, cross_laminated_timber_clt, tropical_hardwood_ipe, tropical_hardwood_merbau, tropical_hardwood_teak, thermally_modified_wood, charred_wood_shou_sugi_ban, timber_decking, bamboo_finish, bamboo_structural, woven_bamboo_panel
+- glass (clear, frosted, tinted, mirror, glass block): glass_clear_float, glass_curtain_wall, glass_frosted, glass_tempered, glass_tinted, mirror_reflective_glass, glass_block
+- metal (aluminium, steel, metal roofing or cladding): aluminum, stainless_steel, steel_structural, aluminum_composite_panel, metal_roofing_copper, metal_roofing_galvanized, metal_roofing_zinc, corrugated_metal_tropical, painted_metal_exterior
+- natural stone (granite, marble, slate, limestone, gravel): stone_flagstone, stone_granite, stone_limestone, stone_marble, stone_slate, stone_basalt_volcanic_mena, polished_granite_chinese, laterite_stone_block, stone_coral_cut, gravel_crushed_stone
+- concrete or cement-based (concrete, fibre-cement board, terrazzo, concrete tile): concrete_cast_in_place, concrete_pavement, concrete_precast, aac_block_chinese, exposed_aggregate_concrete, polished_sealed_concrete_floor, volcanic_pumice_concrete, coral_aggregate_concrete, fiber_cement_board, concrete_roof_tile, terrazzo_floor, painted_concrete_exterior
+- brick or fired clay (brick, clay roof tile): brick_clay_facing, brick_exterior_masonry, chinese_gray_brick_qingzhuan, uk_dense_engineering_brick, clay_brick_tropical, brick_sand_lime_calcium_silicate, clay_roof_tile, kawara_tile_japanese, chinese_glazed_roof_tile
+- ceramic or porcelain tile: ceramic_tile_glazed, ceramic_tile_porcelain, ceramic_tile_unglazed, zellige_mosaic_tile
+- earth (adobe, rammed earth, cob, mud plaster, soil): adobe, compressed_earth_block, cob, rammed_earth, stabilised_earth_tile, mudbrick_mesopotamian, mud_plaster_earthen, soil_earth
+- plaster, gypsum board or render: gypsum_board, plaster_cement, plaster_lime, lime_surkhi_plaster, tadelakt, gypsum_plaster_juss, eifs_stucco
+- paint or thin coating: paint_matte, paint_semigloss, lime_wash
+- textile or carpet: carpet, fabric_upholstery, tatami_mat
+- plastic, vinyl, linoleum or rubber: vinyl_lvt_linoleum, rubber_flooring, natural_linoleum, vinyl_siding, foam_insulation_exposed
+- insulation, acoustic ceiling tile or cork: mineral_wool_stone_wool, wood_fiber_insulation_board, straw_bale, hempcrete, acoustic_ceiling_tile, cork
+- ground cover, vegetation, asphalt or water: asphalt_bitumen, grass_turf, green_roof, thatch, palm_thatch, water_surface
+- other: shoji_screen_washi

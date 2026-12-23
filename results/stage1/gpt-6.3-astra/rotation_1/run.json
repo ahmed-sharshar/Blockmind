@@ -1,0 +1,120 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "gpt-6.3-astra",
+ "model_version": "gpt-6.3-astra",
+ "provider": "openai",
+ "date_started": "2026-12-17T01:18:56.680663+00:00",
+ "temperature": null,
+ "sampling": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort high",
+ "reasoning_cap": 16384,
+ "effort": "high",
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "data URL, 'detail' not set (OpenAI default: auto)",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "556c2c2a17cf3ac5444fbdff48323390916630109a04b24605e9bb6b9f1c1065",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "1943a26b503469a1ed913722115ee86175b6f079dc70f2135c9c68679d94220b",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "rotation:1",
+  "label": "rotation:1",
+  "sampling": "greedy",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {},
+  "format_texts": {},
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "parse": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {},
+  "rotation": 1,
+  "rotated_fields": [
+   "thermal_mass",
+   "porosity"
+  ],
+  "rotation_rule": "movable options rotated r places from the main order, cannot_tell last; a list takes part while r < its movable options"
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "stage": "s1",
+  "reasoning_cap": 16384,
+  "effort": "high",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort high",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 16384 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 8.0,
+   "output": 40.0,
+   "cache_write": 10.0,
+   "cache_read": 0.4
+  },
+  "batch_discount": 0.5,
+  "model_max_output": 128000,
+  "image_resolution": "data URL, 'detail' not set (OpenAI default: auto)",
+  "cache": "automatic provider prefix caching (cache_prefix_blocks ignored)",
+  "batch": "OpenAI Batch API (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "reasoning_effort = high",
+  "identity": {
+   "provider": "openai",
+   "model": "gpt-6.3-astra",
+   "stage": "s1",
+   "reasoning_cap": 16384,
+   "effort": "high",
+   "answer_format": "json_schema (provider structured outputs)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-17T01:18:56.680363+00:00",
+   "split": "test",
+   "subset": "robustness",
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "P",
+    "P2"
+   ],
+   "requests": 219,
+   "batch": true,
+   "max_cost": 748.44,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

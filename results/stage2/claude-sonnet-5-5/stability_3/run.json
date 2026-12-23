@@ -1,0 +1,107 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": {
+  "variant": "stability:3",
+  "variant_label": "stability:3",
+  "experiments": [
+   "S2-D",
+   "S2-M",
+   "S2-N",
+   "S2-O",
+   "S2-P",
+   "S2-V"
+  ],
+  "phases": [
+   "memory",
+   "vision"
+  ],
+  "families": [
+   "P_surface",
+   "P_opening",
+   "V_reseen",
+   "D_same_type",
+   "M_recall",
+   "M_applyA",
+   "M_applyD",
+   "note"
+  ],
+  "episodes": [
+   "scene_002_1LXtFkjw3qL_O107",
+   "scene_006_2azQ1b91cZZ_O91",
+   "scene_009_5ZKStnWn8Zo_O88",
+   "scene_012_5ZKStnWn8Zo_O180",
+   "scene_026_Vvot9Ly1tCj_O23",
+   "scene_028_Vvot9Ly1tCj_O599",
+   "scene_031_ac26ZMwG7aT_O449",
+   "scene_035_kEZ7cmS4wCh_O56",
+   "scene_042_r1Q1Z4BcV1o_O469",
+   "scene_056_wc2JMjhGNzB_O53"
+  ]
+ },
+ "model": "claude-sonnet-5-5",
+ "model_version": {
+  "claude-sonnet-5-5": 1175
+ },
+ "provider": "anthropic",
+ "date_started": "2026-12-16T13:09:36.176928+00:00",
+ "temperature": "provider fixed",
+ "sampling": "provider fixed (no temperature sent)",
+ "thinking": "adaptive at effort high in every request",
+ "reasoning_cap": 22000,
+ "effort": "high",
+ "answer_budgets": {
+  "P_surface": 200,
+  "P_opening": 200,
+  "A_exposure": 700,
+  "B_passage": 120,
+  "V_reseen": 120,
+  "D_same_type": 60,
+  "C_heating": 60,
+  "M_recall": 120,
+  "M_applyA": 400,
+  "M_applyD": 60,
+  "note": 350
+ },
+ "image_resolution": "1280x1024 JPEG frames sent; provider-side resizing is not reported",
+ "dataset_sha256": {
+  "stage2_ring_manifest": "f9e2dc0505dec49d90208970939c6d748f15badf680c6b1396e132b9fe4b5997",
+  "facts": "ab3f8d0695359947655a0043812d7b6066dfe4c6e266ab78700632ff14451a3e",
+  "data/benchmark/stage2/answers.jsonl": "6c5251a38b02b8e2a3bd8f46362a5e2c5c67ce0dc7826ffa1322a6bd12202e51",
+  "data/benchmark/stage2/facts.json": "34e6ca719883d766c582ed5c31efd49b7945110029bd5925c1379070c57b186c",
+  "data/benchmark/stage2/oracle_notes.json": "c950efd577d1c0bd88ec089d913fbaa465bd45754e3e74ef97be5d8fb7bf6794",
+  "data/benchmark/splits.json": "a42bdfff1677ad3038750a12b4d5189b54298653f7301f627f3ce6971e442ec0"
+ },
+ "prompt_sha256": "d8623850c687b410a1e04b3bf4cf6ac4959c06aaa48ad1525702e22a200270fa",
+ "code_sha256": {
+  "scripts/final_s2.py": "4519a6395966b27446424cd2f15ee0238a6893efb7a575aa469eaef9b79dc7b1",
+  "scripts/final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "scripts/final_s2_prompts.py": "fa6cc7df66bb9979fcb8cd6505b33c3b5220558f908ee4826e5dc83af914c63f",
+  "scripts/final_s2_variants.py": "8dd638832a49096fdbde8bbce5630a19cdc47bc4f5f4f36d659dd7e784825278",
+  "scripts/open_models_stage2.py": "09233a4c4e16b0b0a79209ba278bb7d5a360b359d1ff1657ee7d39a2967bc53f",
+  "blockmind/level2/spec.py": "e63d4b2447b6303d885b3e1b84e0eb019c7a2c9ab3162d26adf692c604b56c30",
+  "blockmind/level2/prompts.py": "279651a7f174140571cfdffd58485023894b9f0d42cbf5364c961d9026d6040c",
+  "blockmind/level2/runner.py": "9b5d21adb8716634921aeecbcda8c776d2ebbc78acf200651309ac07061702d9",
+  "blockmind/level2/dataset.py": "de7965b4fc83c8c1d5052a1a0d06704ed0edb2d2d754fb840fcee679992c88d6",
+  "blockmind/openai_compat_client.py": "6796d444863bc9738032d814e1c055d4a3d8a589761b30323475d2d9fbb01558"
+ },
+ "runner": {
+  "model": "claude-sonnet-5-5",
+  "tag": "claude-sonnet-5-5",
+  "closed": true,
+  "think_all": true,
+  "shared_schema": false,
+  "effort": "high",
+  "provider": "anthropic",
+  "free_text": false,
+  "runner_version": "4+final-20261209:stability:3:d8623850c687",
+  "prompt_version": "l2-pilot-v4+final-20261209+stability:3"
+ },
+ "three_samples": {
+  "families": [
+   "A_exposure",
+   "B_passage",
+   "C_heating"
+  ],
+  "samples": 3
+ }
+}

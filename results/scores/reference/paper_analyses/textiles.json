@@ -1,0 +1,1594 @@
+{
+ "split": "test",
+ "composition": {
+  "thermal": {
+   "low": {
+    "textile": 103
+   },
+   "medium": {
+    "wood": 20,
+    "brick": 3,
+    "stone or stone composite": 1,
+    "ceramic": 1
+   },
+   "high": {
+    "stone or stone composite": 100,
+    "metal": 44,
+    "ceramic": 7
+   }
+  },
+  "porosity": {
+   "non-porous": {
+    "glass": 239,
+    "stone or stone composite": 100,
+    "metal": 44,
+    "ceramic": 7
+   },
+   "porous": {
+    "textile": 103,
+    "wood": 69,
+    "None": 1,
+    "brick": 3,
+    "stone or stone composite": 1
+   }
+  },
+  "textile_objects": {
+   "floor": 88,
+   "curtain": 10,
+   "blinds": 3,
+   "wall": 1,
+   "door": 1
+  },
+  "textile_key_ranges": {
+   "[0.252, 0.4]": 89,
+   "[0.169, 0.499]": 14
+  }
+ },
+ "configs": {
+  "claude-fable-5-2": {
+   "thermal_all_bands": {
+    "value": 0.9009357251548469,
+    "ci": [
+     0.7333553165722149,
+     0.9400619087511397
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.8805298013245033,
+    "ci": [
+     0.6705083798940875,
+     0.9241582939611824
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.941747572815534,
+    "medium": 0.92,
+    "high": 0.8410596026490066
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.941747572815534,
+    "medium": 0.019417475728155338,
+    "high": 0.038834951456310676
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 0.35,
+   "textile_estimate_below_low_cutoff": 0.941747572815534,
+   "textile_estimate_solid_fibre_range": 0.038834951456310676,
+   "textile_material_named_right": 0.941747572815534,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 562,
+    "photo": 0.8094857210569972,
+    "given": 0.8711340206185567,
+    "diff": 0.06164829956155948,
+    "ci": [
+     0.027700699745350697,
+     0.11503902464319318
+    ],
+    "p": 0.002,
+    "n": 562,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 459,
+    "photo": 0.8043052127196166,
+    "given": 0.8711340206185567,
+    "diff": 0.06682880789894008,
+    "ci": [
+     0.017883654770816694,
+     0.14961504508821896
+    ],
+    "p": 0.0155,
+    "n": 459,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 1.0,
+    "medium": 0.0,
+    "high": 0.0
+   }
+  },
+  "claude-sonnet-5-5": {
+   "thermal_all_bands": {
+    "value": 0.8437120384063096,
+    "ci": [
+     0.6711469234706937,
+     0.8971962837236407
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.8772185430463577,
+    "ci": [
+     0.6752681642272791,
+     0.9233914563633205
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.7766990291262136,
+    "medium": 0.92,
+    "high": 0.8344370860927153
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.7766990291262136,
+    "medium": 0.1941747572815534,
+    "high": 0.02912621359223301
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 0.5,
+   "textile_estimate_below_low_cutoff": 0.7766990291262136,
+   "textile_estimate_solid_fibre_range": 0.1650485436893204,
+   "textile_material_named_right": 0.941747572815534,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 564,
+    "photo": 0.7789566755083996,
+    "given": 0.824771588564692,
+    "diff": 0.04581491305629243,
+    "ci": [
+     -0.01321171900500693,
+     0.1041801367725824
+    ],
+    "p": 0.125,
+    "n": 564,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 461,
+    "photo": 0.7654387865655472,
+    "given": 0.7849464307210783,
+    "diff": 0.019507644155531467,
+    "ci": [
+     -0.06925553231742348,
+     0.112228722886882
+    ],
+    "p": 0.644,
+    "n": 461,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.883495145631068,
+    "medium": 0.11650485436893204,
+    "high": 0.0
+   }
+  },
+  "gemini-4-hydrogen": {
+   "thermal_all_bands": {
+    "value": 0.847902441115326,
+    "ci": [
+     0.7057491894233208,
+     0.9223576095905818
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.8203973509933775,
+    "ci": [
+     0.6548492711901257,
+     0.910895318040744
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.9029126213592233,
+    "medium": 0.76,
+    "high": 0.8807947019867549
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.9029126213592233,
+    "medium": 0.06796116504854369,
+    "high": 0.02912621359223301
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 0.35,
+   "textile_estimate_below_low_cutoff": 0.9029126213592233,
+   "textile_estimate_solid_fibre_range": 0.06796116504854369,
+   "textile_material_named_right": 0.9223300970873787,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 557,
+    "photo": 0.8186122017517367,
+    "given": 0.896969696969697,
+    "diff": 0.07835749521796032,
+    "ci": [
+     0.02406562782653343,
+     0.12584193558539736
+    ],
+    "p": 0.004,
+    "n": 557,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 454,
+    "photo": 0.8172219085262564,
+    "given": 0.896969696969697,
+    "diff": 0.0797477884434406,
+    "ci": [
+     0.011338076841531135,
+     0.1596219047555017
+    ],
+    "p": 0.0285,
+    "n": 454,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.9514563106796117,
+    "medium": 0.04854368932038835,
+    "high": 0.0
+   }
+  },
+  "gemini-4-neon": {
+   "thermal_all_bands": {
+    "value": 0.9065295012752096,
+    "ci": [
+     0.749348386979634,
+     0.9470337273273114
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.8937748344370862,
+    "ci": [
+     0.6993755037984883,
+     0.9377573158894047
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.9320388349514563,
+    "medium": 0.92,
+    "high": 0.8675496688741722
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.9320388349514563,
+    "medium": 0.009708737864077669,
+    "high": 0.05825242718446602
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 0.3,
+   "textile_estimate_below_low_cutoff": 0.9320388349514563,
+   "textile_estimate_solid_fibre_range": 0.05825242718446602,
+   "textile_material_named_right": 0.9223300970873787,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 564,
+    "photo": 0.835632183908046,
+    "given": 0.8948717948717948,
+    "diff": 0.05923961096374891,
+    "ci": [
+     0.015528305604179374,
+     0.10588172743086671
+    ],
+    "p": 0.0075,
+    "n": 564,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 461,
+    "photo": 0.8429577464788732,
+    "given": 0.8948717948717948,
+    "diff": 0.05191404839292163,
+    "ci": [
+     -0.013235478704445181,
+     0.12832146158164623
+    ],
+    "p": 0.103,
+    "n": 461,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 1.0,
+    "medium": 0.0,
+    "high": 0.0
+   }
+  },
+  "glm46v_flash": {
+   "thermal_all_bands": {
+    "value": 0.496158940397351,
+    "ci": [
+     0.3478146047234066,
+     0.5698013374843371
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.7442384105960265,
+    "ci": [
+     0.5208236822238801,
+     0.8248258415360725
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.0,
+    "medium": 0.76,
+    "high": 0.7284768211920529
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.0,
+    "medium": 0.6796116504854369,
+    "high": 0.32038834951456313
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.8,
+   "textile_estimate_below_low_cutoff": 0.0,
+   "textile_estimate_solid_fibre_range": 0.9611650485436893,
+   "textile_material_named_right": 0.7475728155339806,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 496,
+    "photo": 0.5574780058651027,
+    "given": 0.9645161290322581,
+    "diff": 0.40703812316715543,
+    "ci": [
+     0.31712164403042176,
+     0.47000793166796184
+    ],
+    "p": 0.0,
+    "n": 496,
+    "clusters": 76
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 414,
+    "photo": 0.5763467641505644,
+    "given": 0.952054794520548,
+    "diff": 0.37570803036998346,
+    "ci": [
+     0.22139398351397588,
+     0.4590047986450352
+    ],
+    "p": 0.0,
+    "n": 414,
+    "clusters": 70
+   },
+   "textile_says_given_material": {
+    "low": 0.04854368932038835,
+    "medium": 0.9514563106796117,
+    "high": 0.0
+   }
+  },
+  "glm46v_flash_think": {
+   "thermal_all_bands": {
+    "value": 0.6251184123105938,
+    "ci": [
+     0.4547003571580187,
+     0.7163433226318185
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.7774834437086093,
+    "ci": [
+     0.5720416405017021,
+     0.863492613078336
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.32038834951456313,
+    "medium": 0.8,
+    "high": 0.7549668874172185
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.32038834951456313,
+    "medium": 0.3883495145631068,
+    "high": 0.2912621359223301
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.1650485436893204,
+   "textile_estimate_solid_fibre_range": 0.6504854368932039,
+   "textile_material_named_right": 0.8446601941747572,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 562,
+    "photo": 0.7643233795473398,
+    "given": 0.9061302681992336,
+    "diff": 0.1418068886518939,
+    "ci": [
+     0.07606636315093561,
+     0.20677331146058123
+    ],
+    "p": 0.0,
+    "n": 562,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 459,
+    "photo": 0.8174640627268768,
+    "given": 0.9906103286384977,
+    "diff": 0.17314626591162086,
+    "ci": [
+     0.10183672198831457,
+     0.24996222365156567
+    ],
+    "p": 0.0,
+    "n": 459,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.009708737864077669,
+    "medium": 0.05825242718446602,
+    "high": 0.9320388349514563
+   }
+  },
+  "gpt-6.2-astra": {
+   "thermal_all_bands": {
+    "value": 0.9209532994706273,
+    "ci": [
+     0.7701995025344996,
+     0.9590171525976853
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.9202649006622516,
+    "ci": [
+     0.7365619597417481,
+     0.9591005201875233
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.9223300970873787,
+    "medium": 0.92,
+    "high": 0.9205298013245033
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.9223300970873787,
+    "medium": 0.019417475728155338,
+    "high": 0.05825242718446602
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 0.4,
+   "textile_estimate_below_low_cutoff": 0.9223300970873787,
+   "textile_estimate_solid_fibre_range": 0.05825242718446602,
+   "textile_material_named_right": 0.941747572815534,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 564,
+    "photo": 0.809106984969054,
+    "given": 0.7684350132625994,
+    "diff": -0.04067197170645448,
+    "ci": [
+     -0.09377724929008455,
+     0.03323491077881347
+    ],
+    "p": 0.335,
+    "n": 564,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 461,
+    "photo": 0.801336222462983,
+    "given": 0.6202239075478512,
+    "diff": -0.18111231491513183,
+    "ci": [
+     -0.2824244064820379,
+     -0.06360269777570364
+    ],
+    "p": 0.0045,
+    "n": 461,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.9514563106796117,
+    "medium": 0.04854368932038835,
+    "high": 0.0
+   }
+  },
+  "gpt-6.2-sol": {
+   "thermal_all_bands": {
+    "value": 0.9175670288690285,
+    "ci": [
+     0.7609614389540568,
+     0.954755196188309
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.9103311258278146,
+    "ci": [
+     0.7162621722913317,
+     0.9492599193884067
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.9320388349514563,
+    "medium": 0.92,
+    "high": 0.9006622516556292
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.9320388349514563,
+    "medium": 0.02912621359223301,
+    "high": 0.038834951456310676
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 0.4,
+   "textile_estimate_below_low_cutoff": 0.9320388349514563,
+   "textile_estimate_solid_fibre_range": 0.04854368932038835,
+   "textile_material_named_right": 0.941747572815534,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 562,
+    "photo": 0.8104298854332288,
+    "given": 0.748473186026123,
+    "diff": -0.06195669940710585,
+    "ci": [
+     -0.10635759912538376,
+     0.020081379695589978
+    ],
+    "p": 0.182,
+    "n": 562,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 459,
+    "photo": 0.8036173338229894,
+    "given": 0.6013220712449504,
+    "diff": -0.20229526257803895,
+    "ci": [
+     -0.2971860760223724,
+     -0.0739015865300435
+    ],
+    "p": 0.0015,
+    "n": 459,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.9320388349514563,
+    "medium": 0.04854368932038835,
+    "high": 0.019417475728155338
+   }
+  },
+  "gpt-6.3-astra": {
+   "thermal_all_bands": {
+    "value": 0.9165382884330997,
+    "ci": [
+     0.7534196981505578,
+     0.952897217784436
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.9136423841059602,
+    "ci": [
+     0.713306641799826,
+     0.9502322216322309
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.9223300970873787,
+    "medium": 0.92,
+    "high": 0.9072847682119205
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.9223300970873787,
+    "medium": 0.019417475728155338,
+    "high": 0.05825242718446602
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 0.35,
+   "textile_estimate_below_low_cutoff": 0.9223300970873787,
+   "textile_estimate_solid_fibre_range": 0.05825242718446602,
+   "textile_material_named_right": 0.941747572815534,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 564,
+    "photo": 0.8218832891246683,
+    "given": 0.8651193633952254,
+    "diff": 0.043236074270557034,
+    "ci": [
+     -0.0008488090041791985,
+     0.0889416969967586
+    ],
+    "p": 0.055,
+    "n": 564,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 461,
+    "photo": 0.8237450343084145,
+    "given": 0.8794871794871795,
+    "diff": 0.05574214517876491,
+    "ci": [
+     0.0011695175174045508,
+     0.1354813415235662
+    ],
+    "p": 0.0475,
+    "n": 461,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 1.0,
+    "medium": 0.0,
+    "high": 0.0
+   }
+  },
+  "internvl35_14b": {
+   "thermal_all_bands": {
+    "value": 0.33995584988962474,
+    "ci": [
+     0.2758492814248,
+     0.38570232341195015
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.5099337748344371,
+    "ci": [
+     0.41214833059575695,
+     0.5515470275083685
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.019867549668874173
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.0
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.0,
+   "textile_estimate_solid_fibre_range": 0.9514563106796117,
+   "textile_material_named_right": 0.8543689320388349,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 372,
+    "photo": 0.4996157786885246,
+    "given": 0.7890625,
+    "diff": 0.2894467213114754,
+    "ci": [
+     0.23750581603687448,
+     0.3903498858788864
+    ],
+    "p": 0.0,
+    "n": 372,
+    "clusters": 69
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 305,
+    "photo": 0.4918032786885246,
+    "given": 0.5737704918032787,
+    "diff": 0.0819672131147541,
+    "ci": [
+     -0.011207420072280736,
+     0.15872901386957355
+    ],
+    "p": 0.0995,
+    "n": 305,
+    "clusters": 64
+   },
+   "textile_says_given_material": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.0
+   }
+  },
+  "internvl35_14b_think": {
+   "thermal_all_bands": {
+    "value": 0.41220343342120486,
+    "ci": [
+     0.321820912690137,
+     0.47834857267859315
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.5794701986754967,
+    "ci": [
+     0.4606668128041396,
+     0.6335938646382274
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.07766990291262135,
+    "medium": 1.0,
+    "high": 0.15894039735099338
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.07766990291262135,
+    "medium": 0.9029126213592233,
+    "high": 0.019417475728155338
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.0,
+   "textile_estimate_solid_fibre_range": 0.9320388349514563,
+   "textile_material_named_right": 0.8737864077669902,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 490,
+    "photo": 0.44505494505494503,
+    "given": 0.9246031746031744,
+    "diff": 0.4795482295482295,
+    "ci": [
+     0.3861620320752733,
+     0.5450650363306431
+    ],
+    "p": 0.0,
+    "n": 490,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 397,
+    "photo": 0.4796869796869797,
+    "given": 0.7727272727272727,
+    "diff": 0.293040293040293,
+    "ci": [
+     0.14503493338951043,
+     0.4124506843564899
+    ],
+    "p": 0.0,
+    "n": 397,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.0
+   }
+  },
+  "kimivl_a3b_instruct_freetext": {
+   "thermal_all_bands": {
+    "value": 0.3333333333333333,
+    "ci": [
+     0.27234752868022494,
+     0.3686550140826665
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.5,
+    "ci": [
+     0.40689570147889437,
+     0.5259760635144429
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.0
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.0
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.9,
+   "textile_estimate_below_low_cutoff": 0.0,
+   "textile_estimate_solid_fibre_range": 1.0,
+   "textile_material_named_right": 0.8252427184466019,
+   "textile_says_given_material": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.0
+   }
+  },
+  "kimivl_a3b_thinking2506_freetext": {
+   "thermal_all_bands": {
+    "value": 0.4281334790715618,
+    "ci": [
+     0.31884321214992417,
+     0.5577811427827032
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.5256953642384106,
+    "ci": [
+     0.3979503977824987,
+     0.6676756403047819
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.23300970873786409,
+    "medium": 0.76,
+    "high": 0.2913907284768212
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.23300970873786409,
+    "medium": 0.6019417475728155,
+    "high": 0.11650485436893204
+   },
+   "textile_not_answered": 0.04854368932038833,
+   "textile_estimate_median": 1.2,
+   "textile_estimate_below_low_cutoff": 0.18556701030927836,
+   "textile_estimate_solid_fibre_range": 0.44329896907216493,
+   "textile_material_named_right": 0.7184466019417476,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 543,
+    "photo": 0.5999560989886508,
+    "given": 0.6566344725916776,
+    "diff": 0.05667837360302644,
+    "ci": [
+     -0.03676671960229518,
+     0.1412870042783969
+    ],
+    "p": 0.237,
+    "n": 543,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 452,
+    "photo": 0.6338070306656693,
+    "given": 0.7014584891548246,
+    "diff": 0.06765145848915483,
+    "ci": [
+     -0.045208950118858664,
+     0.17822691653961006
+    ],
+    "p": 0.247,
+    "n": 452,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.009708737864077669,
+    "medium": 0.8737864077669902,
+    "high": 0.06796116504854369
+   }
+  },
+  "llavaov15_8b": {
+   "thermal_all_bands": {
+    "value": 0.5185871964679912,
+    "ci": [
+     0.37955399241138704,
+     0.577898147764567
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.7778807947019868,
+    "ci": [
+     0.5684003812885531,
+     0.8385799701951332
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.0,
+    "medium": 0.92,
+    "high": 0.6357615894039735
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.0,
+    "medium": 0.6796116504854369,
+    "high": 0.32038834951456313
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.0,
+   "textile_estimate_solid_fibre_range": 1.0,
+   "textile_material_named_right": 0.3106796116504854,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 567,
+    "photo": 0.46794871794871795,
+    "given": 0.5079965232507606,
+    "diff": 0.04004780530204262,
+    "ci": [
+     -0.0048751809351708095,
+     0.0960669345897666
+    ],
+    "p": 0.086,
+    "n": 567,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 464,
+    "photo": 0.46794871794871795,
+    "given": 0.503950103950104,
+    "diff": 0.036001386001386027,
+    "ci": [
+     -0.019976157933558697,
+     0.11664447469232822
+    ],
+    "p": 0.1945,
+    "n": 464,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 1.0,
+    "medium": 0.0,
+    "high": 0.0
+   }
+  },
+  "minicpmv47_35b_a3b_fp8": {
+   "thermal_all_bands": {
+    "value": 0.5493156732891832,
+    "ci": [
+     0.4025767661100123,
+     0.6087800066822598
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.8239735099337748,
+    "ci": [
+     0.6030191620902566,
+     0.8843588609822666
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.0,
+    "medium": 0.84,
+    "high": 0.8079470198675497
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.0,
+    "medium": 0.7572815533980582,
+    "high": 0.24271844660194175
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.7,
+   "textile_estimate_below_low_cutoff": 0.0,
+   "textile_estimate_solid_fibre_range": 0.9320388349514563,
+   "textile_material_named_right": 0.8932038834951457,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 564,
+    "photo": 0.596684350132626,
+    "given": 0.6882110226937813,
+    "diff": 0.09152667256115529,
+    "ci": [
+     0.038236463992797995,
+     0.19673930258213182
+    ],
+    "p": 0.0035,
+    "n": 564,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 461,
+    "photo": 0.4998736005778259,
+    "given": 0.4434994582881907,
+    "diff": -0.05637414228963525,
+    "ci": [
+     -0.13384540863761107,
+     0.08249312726536599
+    ],
+    "p": 0.6395,
+    "n": 461,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.0
+   }
+  },
+  "minicpmv47_35b_a3b_fp8_think": {
+   "thermal_all_bands": {
+    "value": 0.635201783150089,
+    "ci": [
+     0.48140660338450436,
+     0.6928448724370471
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.8508609271523179,
+    "ci": [
+     0.6575201553616885,
+     0.8912118381482534
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.20388349514563106,
+    "medium": 0.96,
+    "high": 0.7417218543046358
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.20388349514563106,
+    "medium": 0.6796116504854369,
+    "high": 0.11650485436893204
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.20388349514563106,
+   "textile_estimate_solid_fibre_range": 0.6699029126213593,
+   "textile_material_named_right": 0.912621359223301,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 471,
+    "photo": 0.7241025959508136,
+    "given": 0.7261830828468516,
+    "diff": 0.002080486896037681,
+    "ci": [
+     -0.088225199842824,
+     0.10489578853369096
+    ],
+    "p": 0.8675,
+    "n": 471,
+    "clusters": 75
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 459,
+    "photo": 0.7611804849716858,
+    "given": 0.7284739364019169,
+    "diff": -0.03270654856976912,
+    "ci": [
+     -0.12078010002942467,
+     0.07428107221742307
+    ],
+    "p": 0.6275,
+    "n": 459,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.0,
+    "medium": 0.9902912621359223,
+    "high": 0.009708737864077669
+   }
+  },
+  "molmo2_8b": {
+   "thermal_all_bands": {
+    "value": 0.3934657836644592,
+    "ci": [
+     0.308597256404948,
+     0.494375792271132
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.5901986754966888,
+    "ci": [
+     0.4620799640227542,
+     0.7096225729818336
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.0,
+    "medium": 0.24,
+    "high": 0.9403973509933775
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.0,
+    "medium": 0.18446601941747573,
+    "high": 0.8155339805825242
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 2.4,
+   "textile_estimate_below_low_cutoff": 0.0,
+   "textile_estimate_solid_fibre_range": 1.0,
+   "textile_material_named_right": 0.8349514563106796,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 567,
+    "photo": 0.5,
+    "given": 0.38539765319426333,
+    "diff": -0.11460234680573664,
+    "ci": [
+     -0.1753628223591704,
+     -0.06479582819174776
+    ],
+    "p": 0.0,
+    "n": 567,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 464,
+    "photo": 0.5,
+    "given": 0.38367983367983366,
+    "diff": -0.11632016632016633,
+    "ci": [
+     -0.1978576886254954,
+     -0.029930290964792272
+    ],
+    "p": 0.0135,
+    "n": 464,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.11650485436893204,
+    "medium": 0.883495145631068,
+    "high": 0.0
+   }
+  },
+  "ovis25_9b": {
+   "thermal_all_bands": {
+    "value": 0.4796425126985147,
+    "ci": [
+     0.345360270895933,
+     0.5608545646519767
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.7049006622516556,
+    "ci": [
+     0.5110956119979612,
+     0.785876631609305
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.02912621359223301,
+    "medium": 0.88,
+    "high": 0.5298013245033113
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.02912621359223301,
+    "medium": 0.7961165048543689,
+    "high": 0.17475728155339806
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.0,
+   "textile_estimate_solid_fibre_range": 1.0,
+   "textile_material_named_right": 0.6893203883495146,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 561,
+    "photo": 0.49537424523225926,
+    "given": 0.7830653036009645,
+    "diff": 0.2876910583687053,
+    "ci": [
+     0.24807326826507844,
+     0.4078010327586732
+    ],
+    "p": 0.0,
+    "n": 561,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 459,
+    "photo": 0.5290121189864121,
+    "given": 0.5363875627371771,
+    "diff": 0.007375443750765064,
+    "ci": [
+     -0.046102932206864525,
+     0.14003341088178295
+    ],
+    "p": 0.3255,
+    "n": 459,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.9902912621359223,
+    "medium": 0.009708737864077669,
+    "high": 0.0
+   }
+  },
+  "ovis25_9b_think": {
+   "thermal_all_bands": {
+    "value": 0.580225894254056,
+    "ci": [
+     0.43284204532611403,
+     0.6522879165763322
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.7878145695364238,
+    "ci": [
+     0.60154477217996,
+     0.8503842186445666
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.1650485436893204,
+    "medium": 0.92,
+    "high": 0.6556291390728477
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.1650485436893204,
+    "medium": 0.5922330097087378,
+    "high": 0.24271844660194175
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.14563106796116504,
+   "textile_estimate_solid_fibre_range": 0.49514563106796117,
+   "textile_material_named_right": 0.9029126213592233,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 514,
+    "photo": 0.5227945224332508,
+    "given": 0.903723965501422,
+    "diff": 0.38092944306817134,
+    "ci": [
+     0.2821546501578945,
+     0.4482016136578363
+    ],
+    "p": 0.0,
+    "n": 514,
+    "clusters": 77
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 417,
+    "photo": 0.5721322152568591,
+    "given": 0.8273630220630135,
+    "diff": 0.25523080680615484,
+    "ci": [
+     0.12418291975686772,
+     0.34953822168260296
+    ],
+    "p": 0.0,
+    "n": 417,
+    "clusters": 73
+   },
+   "textile_says_given_material": {
+    "low": 0.019417475728155338,
+    "medium": 0.9805825242718447,
+    "high": 0.0
+   }
+  },
+  "qwen36_27b_fp8": {
+   "thermal_all_bands": {
+    "value": 0.36968216206948284,
+    "ci": [
+     0.2897338702892508,
+     0.41226143935147336
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.5496688741721855,
+    "ci": [
+     0.4317374898041236,
+     0.5832225839836565
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.009708737864077669,
+    "medium": 1.0,
+    "high": 0.09933774834437085
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.009708737864077669,
+    "medium": 0.9902912621359223,
+    "high": 0.0
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.009708737864077669,
+   "textile_estimate_solid_fibre_range": 0.9902912621359223,
+   "textile_material_named_right": 0.9223300970873787,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 564,
+    "photo": 0.6321396993810787,
+    "given": 0.693633952254642,
+    "diff": 0.06149425287356322,
+    "ci": [
+     -0.002917643411026012,
+     0.1484504017020932
+    ],
+    "p": 0.0615,
+    "n": 564,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 461,
+    "photo": 0.47555074033947276,
+    "given": 0.4351751534850127,
+    "diff": -0.04037558685446009,
+    "ci": [
+     -0.13382180988601078,
+     0.06190471868922787
+    ],
+    "p": 0.454,
+    "n": 461,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.0,
+    "medium": 1.0,
+    "high": 0.0
+   }
+  },
+  "qwen36_27b_fp8_think": {
+   "thermal_all_bands": {
+    "value": 0.6644514455946333,
+    "ci": [
+     0.4888105771080813,
+     0.7278309921847583
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.8704635761589403,
+    "ci": [
+     0.6450676680571671,
+     0.9131289979990337
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.2524271844660194,
+    "medium": 0.88,
+    "high": 0.8609271523178808
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.2524271844660194,
+    "medium": 0.5242718446601942,
+    "high": 0.10679611650485436
+   },
+   "textile_not_answered": 0.11650485436893199,
+   "textile_estimate_median": 1.6,
+   "textile_estimate_below_low_cutoff": 0.2857142857142857,
+   "textile_estimate_solid_fibre_range": 0.6813186813186813,
+   "textile_material_named_right": 0.9223300970873787,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 547,
+    "photo": 0.637683841276993,
+    "given": 0.8673714586082235,
+    "diff": 0.22968761733123083,
+    "ci": [
+     0.1601414308209971,
+     0.2932243019692903
+    ],
+    "p": 0.0,
+    "n": 547,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 457,
+    "photo": 0.6751258848427352,
+    "given": 0.8737867620229145,
+    "diff": 0.19866087718017955,
+    "ci": [
+     0.11781697619679886,
+     0.2799761584696371
+    ],
+    "p": 0.0,
+    "n": 457,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.8640776699029126,
+    "medium": 0.13592233009708737,
+    "high": 0.0
+   }
+  },
+  "qwen36_35b_a3b_fp8": {
+   "thermal_all_bands": {
+    "value": 0.6679877408431385,
+    "ci": [
+     0.5228149399680893,
+     0.7357737714579831
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.8903311258278146,
+    "ci": [
+     0.7076050085076121,
+     0.9406201291341204
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.22330097087378642,
+    "medium": 0.88,
+    "high": 0.9006622516556292
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.22330097087378642,
+    "medium": 0.5145631067961165,
+    "high": 0.2621359223300971
+   },
+   "textile_not_answered": 0.0,
+   "textile_estimate_median": 1.5,
+   "textile_estimate_below_low_cutoff": 0.21359223300970873,
+   "textile_estimate_solid_fibre_range": 0.7572815533980582,
+   "textile_material_named_right": 0.8932038834951457,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 563,
+    "photo": 0.617392915369794,
+    "given": 0.7632429227804951,
+    "diff": 0.145850007410701,
+    "ci": [
+     0.08709692837653933,
+     0.24794010060794294
+    ],
+    "p": 0.0,
+    "n": 563,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 461,
+    "photo": 0.4979595521849043,
+    "given": 0.5999277717587577,
+    "diff": 0.10196821957385332,
+    "ci": [
+     0.011078758093560143,
+     0.2139885712716408
+    ],
+    "p": 0.028,
+    "n": 461,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.0,
+    "medium": 0.941747572815534,
+    "high": 0.05825242718446602
+   }
+  },
+  "qwen36_35b_a3b_fp8_think": {
+   "thermal_all_bands": {
+    "value": 0.6774444373004136,
+    "ci": [
+     0.5339220355336104,
+     0.7228829393341347
+    ],
+    "n": 279,
+    "clusters": 70
+   },
+   "thermal_without_textiles": {
+    "value": 0.9336423841059602,
+    "ci": [
+     0.7591232205184618,
+     0.9615534118647184
+    ],
+    "n": 176,
+    "clusters": 49
+   },
+   "recall": {
+    "low": 0.1650485436893204,
+    "medium": 0.96,
+    "high": 0.9072847682119205
+   },
+   "textile_points": 103,
+   "textile_says": {
+    "low": 0.1650485436893204,
+    "medium": 0.7087378640776699,
+    "high": 0.05825242718446602
+   },
+   "textile_not_answered": 0.06796116504854366,
+   "textile_estimate_median": 1.6,
+   "textile_estimate_below_low_cutoff": 0.17708333333333334,
+   "textile_estimate_solid_fibre_range": 0.75,
+   "textile_material_named_right": 0.9514563106796117,
+   "given_minus_photo_porosity_all_answered_both": {
+    "points": 549,
+    "photo": 0.7102982954545454,
+    "given": 0.9252525252525254,
+    "diff": 0.21495422979797985,
+    "ci": [
+     0.14180512806146295,
+     0.2813711227168462
+    ],
+    "p": 0.0,
+    "n": 549,
+    "clusters": 78
+   },
+   "given_minus_photo_porosity_without_textiles_answered_both": {
+    "points": 453,
+    "photo": 0.7402060688405797,
+    "given": 0.8574879227053137,
+    "diff": 0.11728185386473428,
+    "ci": [
+     0.023059350555294678,
+     0.21320435330961418
+    ],
+    "p": 0.014,
+    "n": 453,
+    "clusters": 74
+   },
+   "textile_says_given_material": {
+    "low": 0.0,
+    "medium": 0.9805825242718447,
+    "high": 0.019417475728155338
+   }
+  }
+ },
+ "closed_vs_best_open_all_bands": {
+  "closed": "gpt-6.2-astra",
+  "closed_value": 0.9209532994706273,
+  "open": "qwen36_35b_a3b_fp8_think",
+  "open_value": 0.6774444373004136,
+  "points": 279,
+  "diff": 0.24350886217021372,
+  "ci": [
+   0.11278780794863347,
+   0.34303352376275503
+  ],
+  "p": 0.001,
+  "n": 279,
+  "clusters": 70
+ },
+ "closed_vs_best_open_without_textiles": {
+  "closed": "gpt-6.2-astra",
+  "closed_value": 0.9202649006622516,
+  "open": "qwen36_35b_a3b_fp8_think",
+  "open_value": 0.9336423841059602,
+  "points": 176,
+  "diff": -0.013377483443708538,
+  "ci": [
+   -0.13616336532279685,
+   0.09711379863355503
+  ],
+  "p": 0.773,
+  "n": 176,
+  "clusters": 49
+ }
+}

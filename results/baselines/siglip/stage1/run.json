@@ -1,0 +1,55 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "stage1",
+ "model": "baseline:siglip",
+ "model_version": "transformers google/siglip-so400m-patch14-384",
+ "provider": "local",
+ "date_started": "2026-12-09T11:57:21.991015+00:00",
+ "temperature": null,
+ "sampling": "deterministic",
+ "thinking": false,
+ "reasoning_cap": 0,
+ "effort": null,
+ "answer_budgets": null,
+ "image_resolution": "224x224 crop -> processor {'height': 384, 'width': 384}",
+ "dataset_sha256": null,
+ "prompt_sha256": null,
+ "code_sha256": "f29f1ddd726336ca45acda2712b0c87a06e32899314f31f1d4f8bfcce348d40b",
+ "key_source": [
+  "question-set key: none (final questions not built)"
+ ],
+ "split": "test (majorities and lookup tables from the test key)",
+ "checkpoint": [
+  "transformers",
+  "google/siglip-so400m-patch14-384"
+ ],
+ "revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+ "prompts": {
+  "material": "a close-up photo of a {material} surface",
+  "options": [
+   "plaster or drywall",
+   "plastic",
+   "mineral fiber",
+   "metal",
+   "brick",
+   "paper or wallpaper",
+   "stone or stone composite",
+   "glass",
+   "rubber",
+   "laminate",
+   "wood",
+   "concrete",
+   "textile",
+   "cork",
+   "ceramic"
+  ],
+  "reflectance": {
+   "reflective": "a glossy, shiny surface with highlights",
+   "non_reflective": "a matte, non-reflective surface"
+  }
+ },
+ "crop": "224 px square centred on the point in the unmarked photo (shifted inside at the borders)",
+ "gpu": "7",
+ "torch": "2.8.0+cu128",
+ "note": "transformers google/siglip-so400m-patch14-384"
+}

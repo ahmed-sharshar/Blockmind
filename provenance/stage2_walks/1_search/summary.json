@@ -1,0 +1,142 @@
+{
+  "dataset_buildings_screened": 90,
+  "route_search": "exhaustive within frozen taxonomy, native object association and original-frame inventory",
+  "counting_unit": "assistant-screened physical doorway assembly; multiple native object IDs or routes through that assembly count once",
+  "not_an_absolute_global_physical_capacity_maximum": true,
+  "raw_candidate_native_objects": 134,
+  "measured_original_frames": 33948,
+  "measured_or_reused_image_pairs": 1398906,
+  "passing_profile_certificates": 344,
+  "RGB_reviewed_native_candidates": 126,
+  "profiles": [
+    {
+      "variant": "reference",
+      "settings": {
+        "name": "reference",
+        "step": 3.0,
+        "distance": 0.75,
+        "pixels": 40,
+        "overlap": 0.15
+      },
+      "automatic_native_object_candidates": 102,
+      "automatic_buildings": 31,
+      "automatic_outdoor": 96,
+      "automatic_semi_outdoor": 6,
+      "RGB_review_status_native_objects": {
+        "rejected": 10,
+        "accepted": 89,
+        "uncertain": 3
+      },
+      "accepted_native_objects": 89,
+      "screened_distinct_physical_boundaries": 59,
+      "screened_buildings": 29,
+      "screened_outdoor": 55,
+      "screened_semi_outdoor": 4,
+      "duplicate_accepted_native_object_ids_removed": 30
+    },
+    {
+      "variant": "looser_boundary",
+      "settings": {
+        "name": "looser_boundary",
+        "step": 3.0,
+        "distance": 1.0,
+        "pixels": 20,
+        "overlap": 0.15
+      },
+      "automatic_native_object_candidates": 116,
+      "automatic_buildings": 31,
+      "automatic_outdoor": 110,
+      "automatic_semi_outdoor": 6,
+      "RGB_review_status_native_objects": {
+        "rejected": 14,
+        "accepted": 99,
+        "uncertain": 3
+      },
+      "accepted_native_objects": 99,
+      "screened_distinct_physical_boundaries": 62,
+      "screened_buildings": 29,
+      "screened_outdoor": 58,
+      "screened_semi_outdoor": 4,
+      "duplicate_accepted_native_object_ids_removed": 37
+    },
+    {
+      "variant": "extended_3_5m",
+      "settings": {
+        "name": "extended_3_5m",
+        "step": 3.5,
+        "distance": 1.0,
+        "pixels": 20,
+        "overlap": 0.15
+      },
+      "automatic_native_object_candidates": 126,
+      "automatic_buildings": 32,
+      "automatic_outdoor": 115,
+      "automatic_semi_outdoor": 11,
+      "RGB_review_status_native_objects": {
+        "rejected": 19,
+        "accepted": 104,
+        "uncertain": 3
+      },
+      "accepted_native_objects": 104,
+      "screened_distinct_physical_boundaries": 67,
+      "screened_buildings": 30,
+      "screened_outdoor": 60,
+      "screened_semi_outdoor": 7,
+      "duplicate_accepted_native_object_ids_removed": 37
+    }
+  ],
+  "validation": {
+    "validated_scans": 32,
+    "scan_ids": [
+      "1LXtFkjw3qL",
+      "1pXnuDYAj8r",
+      "2azQ1b91cZZ",
+      "5ZKStnWn8Zo",
+      "82sE5b5pLXE",
+      "ARNzJeq3xxb",
+      "D7N2EKCX4Sj",
+      "EDJbREhghzL",
+      "HxpKQynjfin",
+      "PX4nDJXEHrG",
+      "QUCTc6BB5sX",
+      "SN83YJsR3w2",
+      "Uxmj2M2itWa",
+      "VFuaQ6m2Qom",
+      "VVfe2KiqLaN",
+      "Vvot9Ly1tCj",
+      "VzqfbhrpDEA",
+      "ac26ZMwG7aT",
+      "b8cTxDM8gDG",
+      "cV4RVeZvu5T",
+      "e9zR4mvMWw7",
+      "kEZ7cmS4wCh",
+      "p5wJjkQkbXX",
+      "pRbA3pwrgk9",
+      "q9vSo1VnCiC",
+      "qoiz87JEwZ2",
+      "r1Q1Z4BcV1o",
+      "rPc6DW4iMge",
+      "rqfALeAoiTq",
+      "sT4fr6TAbpF",
+      "vyrNrziPKCB",
+      "wc2JMjhGNzB"
+    ],
+    "inventory_scans_screened": 90,
+    "active_candidate_scans": 32,
+    "missing_active_scan_ids": [],
+    "unexpected_validation_scan_ids": [],
+    "candidate_profile_coverage_error_count": 0,
+    "validated_certificates": 344,
+    "invalid_certificates": 0,
+    "unique_independently_recomputed_image_pairs": 1279,
+    "overlap_disagreements_above_one_pixel": 0
+  },
+  "remaining_limits": [
+    "Native house files have no portal assembly IDs; RGB assembly grouping is assistant screening, not human consensus.",
+    "147 position-feasible native crossing links lack a strict door-instance association within1m; one more has only a known wrong association. These links are not distinct episodes and are not certified zero capacity.",
+    "78 links touch unknown context labels; some additional labelled regions/captures have unresolved physical crossing context.",
+    "Transparency strata, door state, shelter and reachability human GT have not been completed by this census.",
+    "These counts establish12-frame Level2 witnesses, not automatically Level3 last-sighting-plus8-frame memory horizons.",
+    "Overlap0.15 is the declared project mesh co-visibility threshold, not a verified published numerical OST-Bench threshold."
+  ]
+}

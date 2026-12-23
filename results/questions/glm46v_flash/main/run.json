@@ -1,0 +1,568 @@
+{
+ "about": "Run in 5 parts side by side, each over a share of the test walks; the fields every part shares are given once, the others per part under parts. predictions.jsonl and responses.jsonl.gz hold every part.",
+ "protocol": "final-20261209",
+ "experiment_set": "questions",
+ "model": "glm46v_flash",
+ "model_version": "zai-org/GLM-4.6V-Flash",
+ "provider": "local-vllm",
+ "temperature": {
+  "greedy": 0.0,
+  "default": 0.8
+ },
+ "sampling": {
+  "greedy": "greedy (temperature 0, seed 0)",
+  "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}; source: card 'Evaluation Settings' = generation_config.json (the registry's thinking sampling; the card also lists repetition_penalty 1.1, which the registry omits for thinking too)",
+  "thinking_requests": "model card {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}"
+ },
+ "thinking": "per request (thinking=True uses the model's thinking mode)",
+ "reasoning_cap": 22000,
+ "effort": null,
+ "answer_budgets": {
+  "questions": [
+   200
+  ]
+ },
+ "image_resolution": "processor default -> about 1702 tokens per frame",
+ "dataset_sha256": "2c39412b9e72133c2dfaeb95648f91642cb9b9a50477c3980dbe4188c219cfea",
+ "code_sha256": {
+  "final_questions.py": "48c652158a64f9d211e8f5c34ddc65b6f1d7413c753e6c5eb3cd805de034a420",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577",
+  "final_backends.py": "09f7b61292ee67e75bee4d57ecced71b252dc244a523f072711d0e500fb707c8"
+ },
+ "variant": "main",
+ "scope": "test",
+ "not_in_arm": {},
+ "answer_format": "json_schema (server-side grammar, xgrammar)",
+ "backend_identity": {
+  "provider": "local-vllm",
+  "model": "glm46v_flash",
+  "stage": "q",
+  "reasoning_cap": 22000,
+  "effort": null,
+  "answer_format": "json_schema (server-side grammar, xgrammar)"
+ },
+ "context": {
+  "free_text": false,
+  "has_thinking": true,
+  "can_disable": true
+ },
+ "free_choice_parse": null,
+ "data": "data/benchmark/questions",
+ "parts": [
+  {
+   "date_started": "2026-12-15 09:00:50",
+   "prompt_sha256": "a13b64bfb46ddd42a7830a90e36fd232e566bcdb2a9011394069d2f237ebd8d7",
+   "items": 414,
+   "requests": 1242,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "glm46v_flash",
+    "served_model": "zai-org/GLM-4.6V-Flash",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "request_extra": {
+      "chat_template_kwargs": {
+       "enable_thinking": true
+      }
+     },
+     "sampling": {
+      "temperature": 0.8,
+      "top_p": 0.6,
+      "top_k": 2
+     },
+     "allowance": 22000,
+     "parser": "server"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}; source: card 'Evaluation Settings' = generation_config.json (the registry's thinking sampling; the card also lists repetition_penalty 1.1, which the registry omits for thinking too)",
+     "thinking_requests": "model card {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "processor default -> about 1702 tokens per frame",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "1"
+    ],
+    "port": 8803,
+    "engine": {
+     "model": "zai-org/GLM-4.6V-Flash",
+     "tag": "glm46v_flash",
+     "engine": "vllm",
+     "checkpoint_revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+     "server_version": "0.32.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "zai-org/GLM-4.6V-Flash",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--max-model-len",
+      "90112",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--reasoning-parser",
+      "glm45"
+     ],
+     "nothink": {
+      "chat_template_kwargs": {
+       "enable_thinking": false
+      }
+     },
+     "thinking": {
+      "request_extra": {
+       "chat_template_kwargs": {
+        "enable_thinking": true
+       }
+      },
+      "sampling": {
+       "temperature": 0.8,
+       "top_p": 0.6,
+       "top_k": 2
+      },
+      "allowance": 22000,
+      "parser": "server"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "processor default -> about 1702 tokens per frame",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 90112)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  },
+  {
+   "date_started": "2026-12-15 10:21:29",
+   "prompt_sha256": "7b7a100de9cc03b9f57a59887c1d32986c6d4286b80689666cbba0039b21afb1",
+   "items": 346,
+   "requests": 1038,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "glm46v_flash",
+    "served_model": "zai-org/GLM-4.6V-Flash",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "request_extra": {
+      "chat_template_kwargs": {
+       "enable_thinking": true
+      }
+     },
+     "sampling": {
+      "temperature": 0.8,
+      "top_p": 0.6,
+      "top_k": 2
+     },
+     "allowance": 22000,
+     "parser": "server"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}; source: card 'Evaluation Settings' = generation_config.json (the registry's thinking sampling; the card also lists repetition_penalty 1.1, which the registry omits for thinking too)",
+     "thinking_requests": "model card {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "processor default -> about 1702 tokens per frame",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "7"
+    ],
+    "port": 8802,
+    "engine": {
+     "model": "zai-org/GLM-4.6V-Flash",
+     "tag": "glm46v_flash",
+     "engine": "vllm",
+     "checkpoint_revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+     "server_version": "0.32.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "zai-org/GLM-4.6V-Flash",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--max-model-len",
+      "90112",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--reasoning-parser",
+      "glm45"
+     ],
+     "nothink": {
+      "chat_template_kwargs": {
+       "enable_thinking": false
+      }
+     },
+     "thinking": {
+      "request_extra": {
+       "chat_template_kwargs": {
+        "enable_thinking": true
+       }
+      },
+      "sampling": {
+       "temperature": 0.8,
+       "top_p": 0.6,
+       "top_k": 2
+      },
+      "allowance": 22000,
+      "parser": "server"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "processor default -> about 1702 tokens per frame",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 90112)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  },
+  {
+   "date_started": "2026-12-15 10:48:32",
+   "prompt_sha256": "3b2c9eaa19750c3b32bab85a3ea42caf0777f2f582d98ac2d3cb1de46c2e49bd",
+   "items": 341,
+   "requests": 1023,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "glm46v_flash",
+    "served_model": "zai-org/GLM-4.6V-Flash",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "request_extra": {
+      "chat_template_kwargs": {
+       "enable_thinking": true
+      }
+     },
+     "sampling": {
+      "temperature": 0.8,
+      "top_p": 0.6,
+      "top_k": 2
+     },
+     "allowance": 22000,
+     "parser": "server"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}; source: card 'Evaluation Settings' = generation_config.json (the registry's thinking sampling; the card also lists repetition_penalty 1.1, which the registry omits for thinking too)",
+     "thinking_requests": "model card {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "processor default -> about 1702 tokens per frame",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "4"
+    ],
+    "port": 8805,
+    "engine": {
+     "model": "zai-org/GLM-4.6V-Flash",
+     "tag": "glm46v_flash",
+     "engine": "vllm",
+     "checkpoint_revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+     "server_version": "0.32.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "zai-org/GLM-4.6V-Flash",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--max-model-len",
+      "90112",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--reasoning-parser",
+      "glm45"
+     ],
+     "nothink": {
+      "chat_template_kwargs": {
+       "enable_thinking": false
+      }
+     },
+     "thinking": {
+      "request_extra": {
+       "chat_template_kwargs": {
+        "enable_thinking": true
+       }
+      },
+      "sampling": {
+       "temperature": 0.8,
+       "top_p": 0.6,
+       "top_k": 2
+      },
+      "allowance": 22000,
+      "parser": "server"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "processor default -> about 1702 tokens per frame",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 90112)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  },
+  {
+   "date_started": "2026-12-15 10:16:24",
+   "prompt_sha256": "f3999bf2fb5051b30073624609bf19ca3570b40df3298183776136d7fff912fc",
+   "items": 368,
+   "requests": 1104,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "glm46v_flash",
+    "served_model": "zai-org/GLM-4.6V-Flash",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "request_extra": {
+      "chat_template_kwargs": {
+       "enable_thinking": true
+      }
+     },
+     "sampling": {
+      "temperature": 0.8,
+      "top_p": 0.6,
+      "top_k": 2
+     },
+     "allowance": 22000,
+     "parser": "server"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}; source: card 'Evaluation Settings' = generation_config.json (the registry's thinking sampling; the card also lists repetition_penalty 1.1, which the registry omits for thinking too)",
+     "thinking_requests": "model card {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "processor default -> about 1702 tokens per frame",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "1"
+    ],
+    "port": 8806,
+    "engine": {
+     "model": "zai-org/GLM-4.6V-Flash",
+     "tag": "glm46v_flash",
+     "engine": "vllm",
+     "checkpoint_revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+     "server_version": "0.32.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "zai-org/GLM-4.6V-Flash",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--max-model-len",
+      "90112",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--reasoning-parser",
+      "glm45"
+     ],
+     "nothink": {
+      "chat_template_kwargs": {
+       "enable_thinking": false
+      }
+     },
+     "thinking": {
+      "request_extra": {
+       "chat_template_kwargs": {
+        "enable_thinking": true
+       }
+      },
+      "sampling": {
+       "temperature": 0.8,
+       "top_p": 0.6,
+       "top_k": 2
+      },
+      "allowance": 22000,
+      "parser": "server"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "processor default -> about 1702 tokens per frame",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 90112)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  },
+  {
+   "date_started": "2026-12-15 10:50:33",
+   "prompt_sha256": "a43aad7f103a096a7ba9e10df99f8c75d14245bc58cd1e1ff7ca904721aea4c3",
+   "items": 319,
+   "requests": 957,
+   "settings": {
+    "provider": "local-vllm",
+    "model": "glm46v_flash",
+    "served_model": "zai-org/GLM-4.6V-Flash",
+    "stage": "q",
+    "reasoning_cap": 22000,
+    "effort": null,
+    "answer_format": "json_schema (server-side grammar, xgrammar)",
+    "thinking": "per request (thinking=True uses the model's thinking mode)",
+    "thinking_mode": {
+     "request_extra": {
+      "chat_template_kwargs": {
+       "enable_thinking": true
+      }
+     },
+     "sampling": {
+      "temperature": 0.8,
+      "top_p": 0.6,
+      "top_k": 2
+     },
+     "allowance": 22000,
+     "parser": "server"
+    },
+    "temperature": {
+     "greedy": 0.0,
+     "default": 0.8
+    },
+    "sampling": {
+     "greedy": "greedy (temperature 0, seed 0)",
+     "default": "model card (non-thinking) {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}; source: card 'Evaluation Settings' = generation_config.json (the registry's thinking sampling; the card also lists repetition_penalty 1.1, which the registry omits for thinking too)",
+     "thinking_requests": "model card {\"temperature\": 0.8, \"top_k\": 2, \"top_p\": 0.6}"
+    },
+    "max_tokens_rule": "answer_tokens (+ the reasoning allowance on thinking requests)",
+    "image_resolution": "processor default -> about 1702 tokens per frame",
+    "cache": "server prefix caching (automatic); cache_prefix_blocks ignored",
+    "batch": "synchronous, workers at a time",
+    "gpus": [
+     "6"
+    ],
+    "port": 8800,
+    "engine": {
+     "model": "zai-org/GLM-4.6V-Flash",
+     "tag": "glm46v_flash",
+     "engine": "vllm",
+     "checkpoint_revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+     "server_version": "0.32.0",
+     "server_args": [
+      "vllm serve",
+      "--served-model-name",
+      "zai-org/GLM-4.6V-Flash",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "0",
+      "--dtype",
+      "bfloat16",
+      "--max-model-len",
+      "90112",
+      "--limit-mm-per-prompt",
+      "{\"image\":12,\"video\":0}",
+      "--reasoning-parser",
+      "glm45"
+     ],
+     "nothink": {
+      "chat_template_kwargs": {
+       "enable_thinking": false
+      }
+     },
+     "thinking": {
+      "request_extra": {
+       "chat_template_kwargs": {
+        "enable_thinking": true
+       }
+      },
+      "sampling": {
+       "temperature": 0.8,
+       "top_p": 0.6,
+       "top_k": 2
+      },
+      "allowance": 22000,
+      "parser": "server"
+     },
+     "phases": [
+      "blind",
+      "vision",
+      "memory",
+      "thinking"
+     ],
+     "image_policy": "processor default -> about 1702 tokens per frame",
+     "notes": "",
+     "overlay": null,
+     "think_all": true,
+     "output_cap": 22700,
+     "output_cap_note": "context-limited: 22000 reasoning tokens + the answer budget (window 90112)",
+     "reasoning_allowance_final": 22000
+    }
+   }
+  }
+ ]
+}

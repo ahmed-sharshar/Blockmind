@@ -1,0 +1,95 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "stage1",
+ "model": "baseline:majority",
+ "model_version": "most common test-key value per field",
+ "provider": "local",
+ "date_started": "2026-12-09T21:54:54.035581+00:00",
+ "temperature": null,
+ "sampling": "deterministic",
+ "thinking": false,
+ "reasoning_cap": 0,
+ "effort": null,
+ "answer_budgets": null,
+ "image_resolution": null,
+ "dataset_sha256": null,
+ "prompt_sha256": null,
+ "code_sha256": "f7d3b7d5c1f88497eae0616fe0f292feec66e487aa36316f0ff0b397e8f0a677",
+ "key_source": [
+  "final keys"
+ ],
+ "split": "test (majorities and lookup tables from the test key)",
+ "majority_values": {
+  "material": "plaster or drywall",
+  "reflectance": "non_reflective",
+  "thermal_mass": "high",
+  "porosity": "non-porous",
+  "heat_capacity_estimate": 2.225
+ },
+ "lookup_tables": {
+  "thermal": {
+   "glass": "medium",
+   "textile": "low",
+   "plaster or drywall": "low",
+   "brick": "medium",
+   "wood": "medium",
+   "stone or stone composite": "high",
+   "metal": "high",
+   "concrete": "medium",
+   "ceramic": "high"
+  },
+  "porosity": {
+   "glass": "non-porous",
+   "textile": "porous",
+   "stone or stone composite": "non-porous",
+   "metal": "non-porous",
+   "wood": "porous",
+   "concrete": "semi-porous",
+   "ceramic": "non-porous",
+   "brick": "porous"
+  },
+  "heat_capacity_geomean": {
+   "glass": 2.225000000000014,
+   "wood": 1.0684539526615473,
+   "concrete": 1.5692573028011327,
+   "textile": 0.3534894020243532,
+   "stone or stone composite": 1.8960967344983484,
+   "plaster or drywall": 1.2369673920918678,
+   "ceramic": 1.7001806132740898,
+   "brick": 1.5382260585659742,
+   "plastic": 0.9585614221321448,
+   "metal": 2.9016835830111023
+  }
+ },
+ "heat_capacity_numbers": {
+  "band_representative": {
+   "low": 0.397,
+   "medium": 1.2369673920918736,
+   "high": 2.225
+  },
+  "overall_median": 1.2369673920918736,
+  "object_geomean": {
+   "window": 2.1595840377580378,
+   "door": 1.4923198570345177,
+   "floor": 1.2144171405307935,
+   "mirror": 2.2250000000000005,
+   "wall": 1.310923650538611,
+   "ceiling": 1.2025343610073722,
+   "curtain": 0.16899999999999996,
+   "blinds": 0.5287610419045431,
+   "column": 1.939248850425186,
+   "balcony handrail": 1.29427758778658,
+   "beam": 1.131837544396439,
+   "chimney": 2.037,
+   "cabinet": 1.4216242229031757,
+   "object": 2.117923511366735,
+   "stairs": 2.105,
+   "furniture": 0.653,
+   "countertop": 1.176,
+   "fireplace": 2.47,
+   "rail": 2.421
+  },
+  "rule": "label / object value, else its band's representative, else the overall median"
+ },
+ "note": "most common test-key value per field"
+}

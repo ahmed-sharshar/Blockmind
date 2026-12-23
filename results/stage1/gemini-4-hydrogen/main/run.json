@@ -1,0 +1,201 @@
+{
+ "protocol": "final-20261209",
+ "experiment_set": "Stage 1 (S1-A, S1-P, S1-A2, S1-P2)",
+ "model": "gemini-4-hydrogen",
+ "model_version": "gemini-4-hydrogen",
+ "provider": "gemini",
+ "date_started": "2026-12-16T20:37:28.042349+00:00",
+ "temperature": null,
+ "sampling": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+ "thinking": "always on (adaptive; the provider cannot switch it off), effort low",
+ "reasoning_cap": 16384,
+ "effort": "low",
+ "answer_budgets": {
+  "S1-A": 256,
+  "S1-P": 256
+ },
+ "image_resolution": "inlineData, media resolution not set (Gemini default)",
+ "dataset_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+ "prompt_sha256": "e0b5aa0bf1ca5a4a668f63bdb62a0f16bce893a7d8ade0bbcd249ad180b0c94c",
+ "code_sha256": {
+  "final_s1.py": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8",
+  "final_backends.py": "9ca6b4ee409d636a27057e89f22b57589ab8de129daee4a8a8b1af826f08cc64",
+  "final_common.py": "054b38b7ff636bf94ef9f5d2acd913a693e0a92378bf14acd1dcb498f0ee9577"
+ },
+ "variant": {
+  "name": "main",
+  "label": "main",
+  "sampling": "greedy",
+  "substitutions": {
+   "S1-A": [],
+   "S1-P": []
+  },
+  "paraphrase": {},
+  "format_texts": {},
+  "regex_substitutions": [],
+  "answer_format": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "parse": {
+   "S1-A": "json",
+   "S1-P": "json"
+  },
+  "answer_tokens": {
+   "S1-A": 256,
+   "S1-P": 256
+  },
+  "alt_images": null,
+  "source": {}
+ },
+ "dataset": {
+  "items": "data/benchmark/stage1/items.jsonl",
+  "items_sha256": "84eba1c63c2175e283c56f6330c3bfd738d26e89cbc32dff500882f38fa8cd0f",
+  "source": "final (data/benchmark/stage1)",
+  "qc_removed": 14,
+  "points": 1920,
+  "second_views_from": "data/stage2_walks/episodes.json"
+ },
+ "settings": {
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "stage": "s1",
+  "reasoning_cap": 16384,
+  "effort": "low",
+  "answer_format": "json_schema (provider structured outputs)",
+  "thinking": "always on (adaptive; the provider cannot switch it off), effort low",
+  "temperature": {
+   "greedy": null,
+   "default": null
+  },
+  "sampling": {
+   "greedy": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)",
+   "default": "provider fixed (no temperature sent; the provider rejects or ignores it with reasoning)"
+  },
+  "max_tokens_rule": "answer_tokens + 16384 (reasoning cap) when the model thinks, else answer_tokens",
+  "rates_usd_per_million": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_write": 1.5,
+   "cache_read": 0.075
+  },
+  "batch_discount": 0.5,
+  "model_max_output": 65536,
+  "image_resolution": "inlineData, media resolution not set (Gemini default)",
+  "cache": "automatic provider prefix caching (cache_prefix_blocks ignored)",
+  "batch": "Gemini Batch API (50%), batch ids in <log_dir>/batches.json",
+  "thinking_request": "thinkingConfig.thinkingLevel = low",
+  "identity": {
+   "provider": "gemini",
+   "model": "gemini-4-hydrogen",
+   "stage": "s1",
+   "reasoning_cap": 16384,
+   "effort": "low",
+   "answer_format": "json_schema (provider structured outputs)"
+  }
+ },
+ "invocations": [
+  {
+   "date": "2026-12-16T20:37:28.042018+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 300,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 600,
+   "batch": true,
+   "max_cost": 88.2,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-16T20:41:19.069572+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 600,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 1200,
+   "batch": true,
+   "max_cost": 177.74,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-16T20:46:07.950148+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 900,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 1800,
+   "batch": true,
+   "max_cost": 267.26,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-16T20:50:07.710622+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 1200,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 2400,
+   "batch": true,
+   "max_cost": 356.79,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-16T20:54:04.928896+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": 1500,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 3108,
+   "batch": true,
+   "max_cost": 446.32,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  },
+  {
+   "date": "2026-12-16T20:59:27.009174+00:00",
+   "split": "test",
+   "subset": null,
+   "ids": null,
+   "limit": null,
+   "conditions": [
+    "A",
+    "P",
+    "A2",
+    "P2"
+   ],
+   "requests": 4016,
+   "batch": true,
+   "max_cost": 533.25,
+   "code_sha256": "a37b0a9a742275a8cc9d8b94921a1e7f770846487f2aecf5bb4ba443745ca3c8"
+  }
+ ]
+}

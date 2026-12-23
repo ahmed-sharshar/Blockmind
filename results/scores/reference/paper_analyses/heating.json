@@ -1,0 +1,3019 @@
+{
+ "split": "test",
+ "heating_sameside": {
+  "presentations": {
+   "two_bin1": 52,
+   "clear": 278,
+   "two_bin0": 48,
+   "two_bin2": 14,
+   "one_material": 52,
+   "two_bin3": 28
+  },
+  "bins": [
+   [
+    1.0,
+    1.1
+   ],
+   [
+    1.1,
+    1.25
+   ],
+   [
+    1.25,
+    1.6
+   ],
+   [
+    1.6,
+    null
+   ]
+  ],
+  "clear_pairs": 139,
+  "clear_pairs_buildings": 22,
+  "clear_pair_types": {
+   "metal / wood_bamboo": 12,
+   "plaster_gypsum / stone": 31,
+   "metal / plaster_gypsum": 22,
+   "brick_fired_clay / metal": 1,
+   "concrete_cement / wood_bamboo": 9,
+   "brick_fired_clay / wood_bamboo": 1,
+   "glass / wood_bamboo": 16,
+   "ceramic_tile / wood_bamboo": 5,
+   "textile_soft / wood_bamboo": 7,
+   "glass / textile_soft": 6,
+   "plaster_gypsum / textile_soft": 12,
+   "stone / wood_bamboo": 7,
+   "concrete_cement / metal": 1,
+   "concrete_cement / stone": 1,
+   "ceramic_tile / plaster_gypsum": 7,
+   "ceramic_tile / metal": 1
+  },
+  "always_about_the_same": {
+   "benchmark_key": 0.5,
+   "typical_10": 0.5,
+   "typical_25": 0.5
+  },
+  "typical_key_classes": {
+   "typical_10": {
+    "second": 186,
+    "first": 186,
+    "about_the_same": 100
+   },
+   "typical_25": {
+    "about_the_same": 158,
+    "first": 157,
+    "second": 157
+   }
+  },
+  "configs": {
+   "claude-fable-5-2": {
+    "clear_right": {
+     "share": 0.9304556354916067,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.03237410071942446,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.6923076923076923,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.2136150234741784,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.3611111111111111,
+      "answers": 144
+     },
+     {
+      "share": 0.16666666666666666,
+      "answers": 156
+     },
+     {
+      "share": 0.16666666666666666,
+      "answers": 42
+     },
+     {
+      "share": 0.07142857142857142,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.7386018237082067,
+     "answers": 329
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.7209302325581395,
+      "answers": 86
+     },
+     {
+      "share": 0.5230769230769231,
+      "answers": 130
+     },
+     {
+      "share": 1.0,
+      "answers": 35
+     },
+     {
+      "share": 1.0,
+      "answers": 78
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.6174689114687633,
+     "ci": [
+      0.49594056507114137,
+      0.6954460214047954
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.669605734767025,
+     "ci": [
+      0.5321471972119005,
+      0.7740361559829433
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.6463893144131796,
+     "ci": [
+      0.5220879824277656,
+      0.7222277594597974
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.9256594724220625,
+     "ci": [
+      0.769583769508301,
+      0.958921450583543
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.2973621103117506,
+     "ci": [
+      0.22594405108891275,
+      0.39278838555799056
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "claude-sonnet-5-5": {
+    "clear_right": {
+     "share": 0.919664268585132,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.0407673860911271,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.8461538461538461,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.27699530516431925,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.3888888888888889,
+      "answers": 144
+     },
+     {
+      "share": 0.32051282051282054,
+      "answers": 156
+     },
+     {
+      "share": 0.14285714285714285,
+      "answers": 42
+     },
+     {
+      "share": 0.07142857142857142,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.7649006622516556,
+     "answers": 302
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.573170731707317,
+      "answers": 82
+     },
+     {
+      "share": 0.6792452830188679,
+      "answers": 106
+     },
+     {
+      "share": 0.9444444444444444,
+      "answers": 36
+     },
+     {
+      "share": 1.0,
+      "answers": 78
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.6334890850206433,
+     "ci": [
+      0.47620880528539217,
+      0.7009518817078538
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.6846236559139784,
+     "ci": [
+      0.5391185901954721,
+      0.7710028006321491
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.6811389717541454,
+     "ci": [
+      0.5281220459348409,
+      0.7467028237444303
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.8992805755395683,
+     "ci": [
+      0.6930222666214017,
+      0.916251625253169
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.0935251798561151,
+     "ci": [
+      0.05853570550076917,
+      0.17867427494224392
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "gemini-4-hydrogen": {
+    "clear_right": {
+     "share": 0.9460431654676259,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.04436450839328537,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.8269230769230769,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.352112676056338,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.5,
+      "answers": 144
+     },
+     {
+      "share": 0.3974358974358974,
+      "answers": 156
+     },
+     {
+      "share": 0.21428571428571427,
+      "answers": 42
+     },
+     {
+      "share": 0.08333333333333333,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.8075471698113208,
+     "answers": 265
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.7272727272727273,
+      "answers": 66
+     },
+     {
+      "share": 0.7340425531914894,
+      "answers": 94
+     },
+     {
+      "share": 1.0,
+      "answers": 33
+     },
+     {
+      "share": 0.8888888888888888,
+      "answers": 72
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.6800044500482089,
+     "ci": [
+      0.5594878456502841,
+      0.7525818662683041
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.7235842293906811,
+     "ci": [
+      0.5931899127740012,
+      0.8141449860620323
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.7128114165927597,
+     "ci": [
+      0.5903563553786458,
+      0.7855795131032666
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.9304556354916068,
+     "ci": [
+      0.796156597759716,
+      0.9536998953900706
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.01199040767386091,
+     "ci": [
+      0.006812263997926585,
+      0.08581072900328537
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "gemini-4-neon": {
+    "clear_right": {
+     "share": 0.9556354916067147,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.03836930455635491,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.8461538461538461,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.2746478873239437,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.4236111111111111,
+      "answers": 144
+     },
+     {
+      "share": 0.27564102564102566,
+      "answers": 156
+     },
+     {
+      "share": 0.16666666666666666,
+      "answers": 42
+     },
+     {
+      "share": 0.07142857142857142,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.7821782178217822,
+     "answers": 303
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.7402597402597403,
+      "answers": 77
+     },
+     {
+      "share": 0.6460176991150443,
+      "answers": 113
+     },
+     {
+      "share": 1.0,
+      "answers": 35
+     },
+     {
+      "share": 0.9230769230769231,
+      "answers": 78
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.6804865386041681,
+     "ci": [
+      0.5632582899782214,
+      0.7520563338569933
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.747921146953405,
+     "ci": [
+      0.6146268418952024,
+      0.8323593410418096
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.7160633180144589,
+     "ci": [
+      0.5949877421289517,
+      0.7861212219552988
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.9520383693045562,
+     "ci": [
+      0.8231800618731466,
+      0.9722289172595175
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.014388489208633094,
+     "ci": [
+      0.006809853181664376,
+      0.09588690895355897
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "glm46v_flash": {
+    "clear_right": {
+     "share": 0.6354916067146283,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.0803357314148681,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.8205128205128205,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.16901408450704225,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.1875,
+      "answers": 144
+     },
+     {
+      "share": 0.1987179487179487,
+      "answers": 156
+     },
+     {
+      "share": 0.14285714285714285,
+      "answers": 42
+     },
+     {
+      "share": 0.09523809523809523,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5584045584045584,
+     "answers": 351
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.39473684210526316,
+      "answers": 114
+     },
+     {
+      "share": 0.616,
+      "answers": 125
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 36
+     },
+     {
+      "share": 0.6578947368421053,
+      "answers": 76
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.3664738312442829,
+     "ci": [
+      0.2737911639682916,
+      0.4760262174958767
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.42684587813620073,
+     "ci": [
+      0.3112741948231394,
+      0.5422650070733649
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.38965035340912146,
+     "ci": [
+      0.29165090699491725,
+      0.4991574686149405
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.4580335731414868,
+     "ci": [
+      0.35069385076418386,
+      0.5414319510733402
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.21342925659472423,
+     "ci": [
+      0.14834616510644774,
+      0.29800293114256693
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "gpt-6.2-astra": {
+    "clear_right": {
+     "share": 0.9448441247002398,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.046762589928057555,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.8589743589743589,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.2323943661971831,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.3472222222222222,
+      "answers": 144
+     },
+     {
+      "share": 0.23717948717948717,
+      "answers": 156
+     },
+     {
+      "share": 0.14285714285714285,
+      "answers": 42
+     },
+     {
+      "share": 0.07142857142857142,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.8073394495412844,
+     "answers": 327
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.7872340425531915,
+      "answers": 94
+     },
+     {
+      "share": 0.6890756302521008,
+      "answers": 119
+     },
+     {
+      "share": 1.0,
+      "answers": 36
+     },
+     {
+      "share": 0.9230769230769231,
+      "answers": 78
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.6538727780662069,
+     "ci": [
+      0.5408700547264582,
+      0.7265487852637352
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.7161290322580645,
+     "ci": [
+      0.5865280128974188,
+      0.808578938154997
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.6780483216426134,
+     "ci": [
+      0.5547079836413438,
+      0.7506902237746949
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.9400479616306956,
+     "ci": [
+      0.8108572136272593,
+      0.9644942924224584
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.2877697841726618,
+     "ci": [
+      0.2098833374219286,
+      0.3845455574462688
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "gpt-6.2-sol": {
+    "clear_right": {
+     "share": 0.935251798561151,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.03836930455635491,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.7564102564102564,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.19718309859154928,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.3263888888888889,
+      "answers": 144
+     },
+     {
+      "share": 0.16025641025641027,
+      "answers": 156
+     },
+     {
+      "share": 0.14285714285714285,
+      "answers": 42
+     },
+     {
+      "share": 0.07142857142857142,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.7741935483870968,
+     "answers": 341
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.7291666666666666,
+      "answers": 96
+     },
+     {
+      "share": 0.6564885496183206,
+      "answers": 131
+     },
+     {
+      "share": 1.0,
+      "answers": 36
+     },
+     {
+      "share": 0.9230769230769231,
+      "answers": 78
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.623822591411407,
+     "ci": [
+      0.5137024446120954,
+      0.70179461576509
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.6810035842293906,
+     "ci": [
+      0.556732477279596,
+      0.7825357126712378
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.642143029912118,
+     "ci": [
+      0.5215968996229366,
+      0.7196294700916389
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.9280575539568345,
+     "ci": [
+      0.7922167026199709,
+      0.9522935933062123
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.4004796163069544,
+     "ci": [
+      0.31072090220799076,
+      0.4984504712897
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "gpt-6.3-astra": {
+    "clear_right": {
+     "share": 0.947242206235012,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.04316546762589928,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.8269230769230769,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.2535211267605634,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.4513888888888889,
+      "answers": 144
+     },
+     {
+      "share": 0.21153846153846154,
+      "answers": 156
+     },
+     {
+      "share": 0.14285714285714285,
+      "answers": 42
+     },
+     {
+      "share": 0.047619047619047616,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.7830188679245284,
+     "answers": 318
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.7721518987341772,
+      "answers": 79
+     },
+     {
+      "share": 0.6341463414634146,
+      "answers": 123
+     },
+     {
+      "share": 1.0,
+      "answers": 36
+     },
+     {
+      "share": 0.925,
+      "answers": 80
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.6682983510099136,
+     "ci": [
+      0.5512149408605111,
+      0.7464659895203682
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.7521505376344086,
+     "ci": [
+      0.6193213101385943,
+      0.8447655207626754
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.6980972345400306,
+     "ci": [
+      0.5682393869906918,
+      0.7706860351160684
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.9448441247002397,
+     "ci": [
+      0.8101678335988975,
+      0.9683470645489293
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.3621103117505995,
+     "ci": [
+      0.2756495691245705,
+      0.45848494827240743
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "internvl35_14b": {
+    "clear_right": {
+     "share": 0.4784172661870504,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.08513189448441247,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.5769230769230769,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.13145539906103287,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.041666666666666664,
+      "answers": 144
+     },
+     {
+      "share": 0.1987179487179487,
+      "answers": 156
+     },
+     {
+      "share": 0.21428571428571427,
+      "answers": 42
+     },
+     {
+      "share": 0.11904761904761904,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5111731843575419,
+     "answers": 358
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.5348837209302325,
+      "answers": 129
+     },
+     {
+      "share": 0.5528455284552846,
+      "answers": 123
+     },
+     {
+      "share": 0.6060606060606061,
+      "answers": 33
+     },
+     {
+      "share": 0.3561643835616438,
+      "answers": 73
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.1838735197409083,
+     "ci": [
+      0.12512841124576016,
+      0.2894300750242294
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.20408602150537633,
+     "ci": [
+      0.13105631994044437,
+      0.3287413739623717
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.186272138461125,
+     "ci": [
+      0.12589939983896417,
+      0.3002949643659635
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.20623501199040767,
+     "ci": [
+      0.14642259167462002,
+      0.2996295433400027
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.16067146282973624,
+     "ci": [
+      0.11059528471288575,
+      0.2508944684784979
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "kimivl_a3b_thinking2506_freetext": {
+    "clear_right": {
+     "share": 0.2733812949640288,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.42805755395683454,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.6987179487179487,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.45774647887323944,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.3541666666666667,
+      "answers": 144
+     },
+     {
+      "share": 0.532051282051282,
+      "answers": 156
+     },
+     {
+      "share": 0.5952380952380952,
+      "answers": 42
+     },
+     {
+      "share": 0.42857142857142855,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5,
+     "answers": 222
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.5057471264367817,
+      "answers": 87
+     },
+     {
+      "share": 0.4444444444444444,
+      "answers": 72
+     },
+     {
+      "share": 0.5625,
+      "answers": 16
+     },
+     {
+      "share": 0.5531914893617021,
+      "answers": 47
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.21070978268931245,
+     "ci": [
+      0.1533639348325511,
+      0.3081651513354522
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.22161290322580643,
+     "ci": [
+      0.14446458915504065,
+      0.3325081580685334
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.2228089978231073,
+     "ci": [
+      0.16114683847730027,
+      0.3246995431757494
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.07434052757793765,
+     "ci": [
+      0.045228219644118384,
+      0.1496868696181747
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.13189448441247,
+     "ci": [
+      0.08433052417483189,
+      0.2095717681282209
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "minicpmv47_35b_a3b_fp8": {
+    "clear_right": {
+     "share": 0.8501199040767387,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.07793764988009592,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.7948717948717948,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.19483568075117372,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.2152777777777778,
+      "answers": 144
+     },
+     {
+      "share": 0.22435897435897437,
+      "answers": 156
+     },
+     {
+      "share": 0.30952380952380953,
+      "answers": 42
+     },
+     {
+      "share": 0.047619047619047616,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.6588921282798834,
+     "answers": 343
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.5752212389380531,
+      "answers": 113
+     },
+     {
+      "share": 0.5289256198347108,
+      "answers": 121
+     },
+     {
+      "share": 0.9310344827586207,
+      "answers": 29
+     },
+     {
+      "share": 0.875,
+      "answers": 80
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5382951370862074,
+     "ci": [
+      0.3970351776768561,
+      0.6133497768824567
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.5781720430107526,
+     "ci": [
+      0.4160734439287968,
+      0.676610213723482
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.5626192587814776,
+     "ci": [
+      0.4194829883850614,
+      0.6398466475471803
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.7913669064748202,
+     "ci": [
+      0.5983485441232678,
+      0.830091311415371
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.22302158273381295,
+     "ci": [
+      0.16311382532942917,
+      0.3236622492494875
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "ovis25_9b": {
+    "clear_right": {
+     "share": 0.35731414868105515,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.2146282973621103,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.6923076923076923,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.29107981220657275,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.2013888888888889,
+      "answers": 144
+     },
+     {
+      "share": 0.30128205128205127,
+      "answers": 156
+     },
+     {
+      "share": 0.35714285714285715,
+      "answers": 42
+     },
+     {
+      "share": 0.39285714285714285,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.4637096774193548,
+     "answers": 248
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.5652173913043478,
+      "answers": 92
+     },
+     {
+      "share": 0.3617021276595745,
+      "answers": 94
+     },
+     {
+      "share": 0.5416666666666666,
+      "answers": 24
+     },
+     {
+      "share": 0.42105263157894735,
+      "answers": 38
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.2090410146109916,
+     "ci": [
+      0.14471672185371018,
+      0.314036906809333
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.23476702508960567,
+     "ci": [
+      0.15399655038581278,
+      0.34757128651808433
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.21250235158160657,
+     "ci": [
+      0.14354482459478232,
+      0.3164566292584108
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.15347721822541965,
+     "ci": [
+      0.10408809154783906,
+      0.24126532822289803
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.10551558752997602,
+     "ci": [
+      0.06652349116747634,
+      0.1871653895918266
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "qwen36_27b_fp8": {
+    "clear_right": {
+     "share": 0.907673860911271,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.04436450839328537,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.7243589743589743,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.18309859154929578,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.22916666666666666,
+      "answers": 144
+     },
+     {
+      "share": 0.17307692307692307,
+      "answers": 156
+     },
+     {
+      "share": 0.14285714285714285,
+      "answers": 42
+     },
+     {
+      "share": 0.14285714285714285,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.6956521739130435,
+     "answers": 345
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.6481481481481481,
+      "answers": 108
+     },
+     {
+      "share": 0.5038759689922481,
+      "answers": 129
+     },
+     {
+      "share": 0.9722222222222222,
+      "answers": 36
+     },
+     {
+      "share": 0.9722222222222222,
+      "answers": 72
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5584810502113773,
+     "ci": [
+      0.45119983583174905,
+      0.642438613193017
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.586200716845878,
+     "ci": [
+      0.4542179433193281,
+      0.6926850919247683
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.5828697358166034,
+     "ci": [
+      0.4796405932700161,
+      0.6677813993794494
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.8489208633093526,
+     "ci": [
+      0.7142192454516091,
+      0.8953126187253246
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.02398081534772182,
+     "ci": [
+      0.012432317607795935,
+      0.09723780370991277
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   },
+   "qwen36_35b_a3b_fp8": {
+    "clear_right": {
+     "share": 0.907673860911271,
+     "answers": 834
+    },
+    "clear_about_the_same": {
+     "share": 0.03117505995203837,
+     "answers": 834
+    },
+    "one_material_about_the_same": {
+     "share": 0.7948717948717948,
+     "answers": 156
+    },
+    "two_materials_about_the_same": {
+     "share": 0.14788732394366197,
+     "answers": 426
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.20833333333333334,
+      "answers": 144
+     },
+     {
+      "share": 0.1346153846153846,
+      "answers": 156
+     },
+     {
+      "share": 0.16666666666666666,
+      "answers": 42
+     },
+     {
+      "share": 0.05952380952380952,
+      "answers": 84
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.7033898305084746,
+     "answers": 354
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.6727272727272727,
+      "answers": 110
+     },
+     {
+      "share": 0.5615384615384615,
+      "answers": 130
+     },
+     {
+      "share": 0.9714285714285714,
+      "answers": 35
+     },
+     {
+      "share": 0.8607594936708861,
+      "answers": 79
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5557244925708917,
+     "ci": [
+      0.4403407125183475,
+      0.6339462910413926
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_10": {
+     "value": 0.6004301075268816,
+     "ci": [
+      0.45852870300583753,
+      0.6996151590700411
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_typical_25": {
+     "value": 0.5733424709075761,
+     "ci": [
+      0.4431048466842022,
+      0.6526979350221841
+     ],
+     "n": 236,
+     "clusters": 23
+    },
+    "pair_clear_only": {
+     "value": 0.853717026378897,
+     "ci": [
+      0.7044762282115826,
+      0.8945472447494198
+     ],
+     "n": 139,
+     "clusters": 22
+    },
+    "pair_clear_only_text": {
+     "value": 0.11510791366906473,
+     "ci": [
+      0.07335317449010642,
+      0.1945821521636494
+     ],
+     "n": 139,
+     "clusters": 22
+    }
+   }
+  }
+ },
+ "warm_after_dark": {
+  "presentations": {
+   "clear": 122,
+   "two_bin1": 22,
+   "two_bin2": 6,
+   "two_bin0": 26,
+   "two_bin3": 6,
+   "one_material": 14
+  },
+  "bins": [
+   [
+    1.0,
+    1.1
+   ],
+   [
+    1.1,
+    1.25
+   ],
+   [
+    1.25,
+    1.6
+   ],
+   [
+    1.6,
+    null
+   ]
+  ],
+  "clear_pairs": 61,
+  "clear_pairs_buildings": 18,
+  "clear_pair_types": {
+   "brick_fired_clay / wood_bamboo": 2,
+   "brick_fired_clay / concrete_cement": 1,
+   "brick_fired_clay / metal": 1,
+   "concrete_cement / wood_bamboo": 9,
+   "metal / plaster_gypsum": 12,
+   "metal / wood_bamboo": 5,
+   "plaster_gypsum / textile_soft": 5,
+   "plaster_gypsum / stone": 18,
+   "textile_soft / wood_bamboo": 1,
+   "stone / textile_soft": 1,
+   "stone / wood_bamboo": 2,
+   "concrete_cement / metal": 1,
+   "ceramic_tile / wood_bamboo": 1,
+   "ceramic_tile / plaster_gypsum": 2
+  },
+  "always_about_the_same": {
+   "benchmark_key": 0.5,
+   "typical_10": 0.5,
+   "typical_25": 0.5
+  },
+  "typical_key_classes": {
+   "typical_10": {
+    "second": 78,
+    "first": 78,
+    "about_the_same": 40
+   },
+   "typical_25": {
+    "second": 66,
+    "first": 66,
+    "about_the_same": 64
+   }
+  },
+  "configs": {
+   "claude-fable-5-2": {
+    "clear_right": {
+     "share": 0.8114754098360656,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.06557377049180328,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.6428571428571429,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.17777777777777778,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.24358974358974358,
+      "answers": 78
+     },
+     {
+      "share": 0.18181818181818182,
+      "answers": 66
+     },
+     {
+      "share": 0.05555555555555555,
+      "answers": 18
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5878378378378378,
+     "answers": 148
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.3389830508474576,
+      "answers": 59
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 54
+     },
+     {
+      "share": 0.7647058823529411,
+      "answers": 17
+     },
+     {
+      "share": 1.0,
+      "answers": 18
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5150642445724413,
+     "ci": [
+      0.3527397438102631,
+      0.649189879214907
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.5532051282051282,
+     "ci": [
+      0.37229586046308033,
+      0.7208772751962748
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.5421401515151515,
+     "ci": [
+      0.37294286994718934,
+      0.6782378592491122
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.7868852459016393,
+     "ci": [
+      0.5758200361752503,
+      0.8683668753499769
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.33333333333333337,
+     "ci": [
+      0.2234985405282324,
+      0.48813545675897135
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "claude-sonnet-5-5": {
+    "clear_right": {
+     "share": 0.8333333333333334,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.03825136612021858,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.7142857142857143,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.14444444444444443,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.1794871794871795,
+      "answers": 78
+     },
+     {
+      "share": 0.18181818181818182,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5855263157894737,
+     "answers": 152
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.45161290322580644,
+      "answers": 62
+     },
+     {
+      "share": 0.5370370370370371,
+      "answers": 54
+     },
+     {
+      "share": 0.7777777777777778,
+      "answers": 18
+     },
+     {
+      "share": 1.0,
+      "answers": 18
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5005907546891154,
+     "ci": [
+      0.33713304162681995,
+      0.6214651750206491
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.5237179487179487,
+     "ci": [
+      0.3556177902972354,
+      0.6787372669742807
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.5266729797979799,
+     "ci": [
+      0.3628180287080122,
+      0.6490129819503659
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.7759562841530057,
+     "ci": [
+      0.5607850094641993,
+      0.8441499582447424
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.0273224043715847,
+     "ci": [
+      0.011845332844614821,
+      0.16624901910841322
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "gemini-4-hydrogen": {
+    "clear_right": {
+     "share": 0.7868852459016393,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.040983606557377046,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.7857142857142857,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.17777777777777778,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.23076923076923078,
+      "answers": 78
+     },
+     {
+      "share": 0.12121212121212122,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.3333333333333333,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5405405405405406,
+     "answers": 148
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.36666666666666664,
+      "answers": 60
+     },
+     {
+      "share": 0.5862068965517241,
+      "answers": 58
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 18
+     },
+     {
+      "share": 1.0,
+      "answers": 12
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5121843154630039,
+     "ci": [
+      0.3432088962365067,
+      0.6396816902603366
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.5547008547008547,
+     "ci": [
+      0.36316215503550575,
+      0.7118665698547476
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.5194128787878788,
+     "ci": [
+      0.34046357196559124,
+      0.6451597282451178
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.7540983606557377,
+     "ci": [
+      0.5447864652997344,
+      0.8341628192485736
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.00546448087431694,
+     "ci": [
+      0.004362455109651966,
+      0.14653862548409843
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "gemini-4-neon": {
+    "clear_right": {
+     "share": 0.8360655737704918,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.06830601092896176,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.8571428571428571,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.19444444444444445,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.21794871794871795,
+      "answers": 78
+     },
+     {
+      "share": 0.18181818181818182,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.3333333333333333,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.6413793103448275,
+     "answers": 145
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.4918032786885246,
+      "answers": 61
+     },
+     {
+      "share": 0.7222222222222222,
+      "answers": 54
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 18
+     },
+     {
+      "share": 1.0,
+      "answers": 12
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5702259636685867,
+     "ci": [
+      0.3908836455660538,
+      0.6981002189279097
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.6055555555555555,
+     "ci": [
+      0.3931834787336649,
+      0.759007061691353
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.5782828282828283,
+     "ci": [
+      0.3900625434512044,
+      0.7051711649916197
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.825136612021858,
+     "ci": [
+      0.5991170797567227,
+      0.8950727610731645
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.09289617486338798,
+     "ci": [
+      0.0487097896575409,
+      0.22804560815803485
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "glm46v_flash": {
+    "clear_right": {
+     "share": 0.6010928961748634,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.01912568306010929,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.19047619047619047,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.05,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.02564102564102564,
+      "answers": 78
+     },
+     {
+      "share": 0.10606060606060606,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5389221556886228,
+     "answers": 167
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.3888888888888889,
+      "answers": 72
+     },
+     {
+      "share": 0.4915254237288136,
+      "answers": 59
+     },
+     {
+      "share": 0.8888888888888888,
+      "answers": 18
+     },
+     {
+      "share": 0.9444444444444444,
+      "answers": 18
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.2666518977994388,
+     "ci": [
+      0.17218467755268607,
+      0.42128965382678174
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.2645299145299146,
+     "ci": [
+      0.17988397337994044,
+      0.4473499980042292
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.288510101010101,
+     "ci": [
+      0.187810459337362,
+      0.438905326341983
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.4972677595628416,
+     "ci": [
+      0.33125758136987826,
+      0.6392027830870263
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.09289617486338797,
+     "ci": [
+      0.05364000622962497,
+      0.2721963125133473
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "gpt-6.2-astra": {
+    "clear_right": {
+     "share": 0.7759562841530054,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.07650273224043716,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.7142857142857143,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.2111111111111111,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.23076923076923078,
+      "answers": 78
+     },
+     {
+      "share": 0.18181818181818182,
+      "answers": 66
+     },
+     {
+      "share": 0.1111111111111111,
+      "answers": 18
+     },
+     {
+      "share": 0.3333333333333333,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5915492957746479,
+     "answers": 142
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.4,
+      "answers": 60
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 54
+     },
+     {
+      "share": 0.75,
+      "answers": 16
+     },
+     {
+      "share": 1.0,
+      "answers": 12
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5338945502879929,
+     "ci": [
+      0.3435810838801203,
+      0.6640979058267102
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.5653846153846154,
+     "ci": [
+      0.34399335870125153,
+      0.7202435067074479
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.5426136363636364,
+     "ci": [
+      0.34134095704833955,
+      0.6703636133318656
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.7704918032786885,
+     "ci": [
+      0.5205776750175671,
+      0.8489366730662753
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.31693989071038253,
+     "ci": [
+      0.21333505427038713,
+      0.47706835775489537
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "gpt-6.2-sol": {
+    "clear_right": {
+     "share": 0.7404371584699454,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.05191256830601093,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.7142857142857143,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.17222222222222222,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.16666666666666666,
+      "answers": 78
+     },
+     {
+      "share": 0.18181818181818182,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.3333333333333333,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5973154362416108,
+     "answers": 149
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.4461538461538462,
+      "answers": 65
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 54
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 18
+     },
+     {
+      "share": 1.0,
+      "answers": 12
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.49852311327721166,
+     "ci": [
+      0.32282706072072387,
+      0.6299949936608583
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.5232905982905983,
+     "ci": [
+      0.3224889222662648,
+      0.6772188057508667
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.5067866161616161,
+     "ci": [
+      0.3201052036743773,
+      0.6359608420751829
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.726775956284153,
+     "ci": [
+      0.5048024052957918,
+      0.815041699399857
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.07650273224043715,
+     "ci": [
+      0.039693337397360945,
+      0.21207077769463217
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "gpt-6.3-astra": {
+    "clear_right": {
+     "share": 0.8087431693989071,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.05191256830601093,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.8095238095238095,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.17222222222222222,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.16666666666666666,
+      "answers": 78
+     },
+     {
+      "share": 0.18181818181818182,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.3333333333333333,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.6040268456375839,
+     "answers": 149
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.47692307692307695,
+      "answers": 65
+     },
+     {
+      "share": 0.6481481481481481,
+      "answers": 54
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 18
+     },
+     {
+      "share": 1.0,
+      "answers": 12
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.5358145030276177,
+     "ci": [
+      0.34975260034468086,
+      0.6579625175773641
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.5551282051282052,
+     "ci": [
+      0.33971256034661845,
+      0.704336327134082
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.5422979797979797,
+     "ci": [
+      0.34586263556937047,
+      0.6636588473820096
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.7923497267759562,
+     "ci": [
+      0.5473607733933251,
+      0.860645388327856
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.366120218579235,
+     "ci": [
+      0.2517424753533682,
+      0.5107127159725207
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "internvl35_14b": {
+    "clear_right": {
+     "share": 0.40437158469945356,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.0,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.023809523809523808,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.016666666666666666,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.01282051282051282,
+      "answers": 78
+     },
+     {
+      "share": 0.030303030303030304,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.38953488372093026,
+     "answers": 172
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.3472222222222222,
+      "answers": 72
+     },
+     {
+      "share": 0.453125,
+      "answers": 64
+     },
+     {
+      "share": 0.2777777777777778,
+      "answers": 18
+     },
+     {
+      "share": 0.4444444444444444,
+      "answers": 18
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.1284153005464481,
+     "ci": [
+      0.08189698507652142,
+      0.2774201065946312
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.1282051282051282,
+     "ci": [
+      0.08227598768805233,
+      0.30029658618613936
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.13131313131313133,
+     "ci": [
+      0.08351213305323049,
+      0.27245564849459186
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.2568306010928962,
+     "ci": [
+      0.16449980689386465,
+      0.40562936257375654
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.12568306010928962,
+     "ci": [
+      0.07475461902653215,
+      0.28033812748944664
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "kimivl_a3b_thinking2506_freetext": {
+    "clear_right": {
+     "share": 0.40437158469945356,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.2568306010928962,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.40476190476190477,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.3388888888888889,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.2948717948717949,
+      "answers": 78
+     },
+     {
+      "share": 0.3939393939393939,
+      "answers": 66
+     },
+     {
+      "share": 0.5,
+      "answers": 18
+     },
+     {
+      "share": 0.16666666666666666,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5225225225225225,
+     "answers": 111
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.46938775510204084,
+      "answers": 49
+     },
+     {
+      "share": 0.5263157894736842,
+      "answers": 38
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 9
+     },
+     {
+      "share": 0.6,
+      "answers": 15
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.18859843450007385,
+     "ci": [
+      0.11050867045278642,
+      0.35131804421853086
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.17542735042735041,
+     "ci": [
+      0.09787098266295317,
+      0.3698261726867262
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.17881944444444448,
+     "ci": [
+      0.1036271939535104,
+      0.34338308084523805
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.22404371584699456,
+     "ci": [
+      0.13997613917281132,
+      0.36808894004035675
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.09289617486338797,
+     "ci": [
+      0.04920148115930149,
+      0.2237476793481166
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "minicpmv47_35b_a3b_fp8": {
+    "clear_right": {
+     "share": 0.680327868852459,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.0273224043715847,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.30952380952380953,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.07777777777777778,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.05128205128205128,
+      "answers": 78
+     },
+     {
+      "share": 0.12121212121212122,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.1111111111111111,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5828220858895705,
+     "answers": 163
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.4084507042253521,
+      "answers": 71
+     },
+     {
+      "share": 0.6379310344827587,
+      "answers": 58
+     },
+     {
+      "share": 0.8333333333333334,
+      "answers": 18
+     },
+     {
+      "share": 0.875,
+      "answers": 16
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.3602126716880816,
+     "ci": [
+      0.23518354841100036,
+      0.5028350503155742
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.3514957264957265,
+     "ci": [
+      0.24328148502570388,
+      0.5271813890807545
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.3699494949494949,
+     "ci": [
+      0.24618271405168674,
+      0.5102474081700855
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.639344262295082,
+     "ci": [
+      0.44080245795530937,
+      0.756423259835303
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.2349726775956284,
+     "ci": [
+      0.1492069845334494,
+      0.38859347444534803
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "ovis25_9b": {
+    "clear_right": {
+     "share": 0.366120218579235,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.2540983606557377,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.38095238095238093,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.22777777777777777,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.21794871794871795,
+      "answers": 78
+     },
+     {
+      "share": 0.25757575757575757,
+      "answers": 66
+     },
+     {
+      "share": 0.16666666666666666,
+      "answers": 18
+     },
+     {
+      "share": 0.2222222222222222,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.456,
+     "answers": 125
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.42857142857142855,
+      "answers": 56
+     },
+     {
+      "share": 0.4418604651162791,
+      "answers": 43
+     },
+     {
+      "share": 0.5333333333333333,
+      "answers": 15
+     },
+     {
+      "share": 0.5454545454545454,
+      "answers": 11
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.145177964850096,
+     "ci": [
+      0.08224219957214708,
+      0.3172515712016481
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.15427350427350428,
+     "ci": [
+      0.08483245509785318,
+      0.3592855870584965
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.14299242424242423,
+     "ci": [
+      0.07779597244705837,
+      0.3089466634147495
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.19125683060109286,
+     "ci": [
+      0.11316529342521028,
+      0.32917915395559444
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.13661202185792348,
+     "ci": [
+      0.07169214964778034,
+      0.2675474947210212
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "qwen36_27b_fp8": {
+    "clear_right": {
+     "share": 0.7595628415300546,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.00819672131147541,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.14285714285714285,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.03333333333333333,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.038461538461538464,
+      "answers": 78
+     },
+     {
+      "share": 0.045454545454545456,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5321637426900585,
+     "answers": 171
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.4305555555555556,
+      "answers": 72
+     },
+     {
+      "share": 0.6031746031746031,
+      "answers": 63
+     },
+     {
+      "share": 0.6666666666666666,
+      "answers": 18
+     },
+     {
+      "share": 0.5555555555555556,
+      "answers": 18
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.35053906365381776,
+     "ci": [
+      0.25525727576428625,
+      0.4879164448626594
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.3329059829059829,
+     "ci": [
+      0.2520754960324486,
+      0.5169718075934527
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.35132575757575757,
+     "ci": [
+      0.26426772246409586,
+      0.4965586016015599
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.6830601092896175,
+     "ci": [
+      0.5022308287740649,
+      0.789044237135788
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.2622950819672131,
+     "ci": [
+      0.16815104028931294,
+      0.4063700675158754
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   },
+   "qwen36_35b_a3b_fp8": {
+    "clear_right": {
+     "share": 0.7459016393442623,
+     "answers": 366
+    },
+    "clear_about_the_same": {
+     "share": 0.00819672131147541,
+     "answers": 366
+    },
+    "one_material_about_the_same": {
+     "share": 0.16666666666666666,
+     "answers": 42
+    },
+    "two_materials_about_the_same": {
+     "share": 0.05555555555555555,
+     "answers": 180
+    },
+    "two_materials_about_the_same_by_bin": [
+     {
+      "share": 0.02564102564102564,
+      "answers": 78
+     },
+     {
+      "share": 0.10606060606060606,
+      "answers": 66
+     },
+     {
+      "share": 0.0,
+      "answers": 18
+     },
+     {
+      "share": 0.05555555555555555,
+      "answers": 18
+     }
+    ],
+    "committed_follow_midpoints": {
+     "share": 0.5432098765432098,
+     "answers": 162
+    },
+    "committed_follow_midpoints_by_bin": [
+     {
+      "share": 0.36764705882352944,
+      "answers": 68
+     },
+     {
+      "share": 0.5932203389830508,
+      "answers": 59
+     },
+     {
+      "share": 0.7222222222222222,
+      "answers": 18
+     },
+     {
+      "share": 0.8823529411764706,
+      "answers": 17
+     }
+    ],
+    "pair_benchmark_key": {
+     "value": 0.32321665928223303,
+     "ci": [
+      0.23160989129372503,
+      0.4689796374867551
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_10": {
+     "value": 0.3074786324786325,
+     "ci": [
+      0.2334324493873831,
+      0.4864525879780583
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_typical_25": {
+     "value": 0.33112373737373735,
+     "ci": [
+      0.2416605960304224,
+      0.4793914597901339
+     ],
+     "n": 98,
+     "clusters": 20
+    },
+    "pair_clear_only": {
+     "value": 0.628415300546448,
+     "ci": [
+      0.454817562111816,
+      0.751038133185417
+     ],
+     "n": 61,
+     "clusters": 18
+    },
+    "pair_clear_only_text": {
+     "value": 0.13114754098360656,
+     "ci": [
+      0.0756760206040141,
+      0.27278731358569885
+     ],
+     "n": 61,
+     "clusters": 18
+    }
+   }
+  }
+ }
+}
